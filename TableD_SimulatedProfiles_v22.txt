@@ -1,0 +1,7 @@
+Bảng D. Tổng hợp 4 profile mô phỏng
+===================================
+         profile  TOD (NM)  duration (min)  fuel index (lbs)  mean VS (fpm)                          note
+  CDO calibrated      63.5            13.9             596.0        -1153.0 Hồ sơ chính thức của Chương 4
+   CDO optimized      62.0            13.5             580.0        -1184.0    Nghiệm tối ưu có ràng buộc
+SDA median delay      67.8            21.5            1108.0        -1008.0 Hồ sơ chính thức của Chương 4
+   SDA P75 delay      69.0            21.8            1166.0        -1185.0              Kịch bản trễ P75

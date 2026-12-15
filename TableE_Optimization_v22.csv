@@ -1,0 +1,9 @@
+﻿Thành phần,Giá trị,Đơn vị
+Decision variable,TOD distance,NM
+Objective,Minimize estimated comparative fuel index,
+Constraint 1,Gradient nằm trong miền observed CDO,
+Constraint 2,Mean VS nằm trong miền observed CDO,
+Optimum TOD,62.0,NM
+Optimum fuel index,580.0,lbs
+Optimum near observed CDO,NO,
+Sensitivity 60.0-65.0 NM,60.0 NM: 558.9 lbs | 60.5 NM: 564.2 lbs | 61.0 NM: 569.7 lbs | 61.5 NM: 575.0 lbs | 62.0 NM: 580.3 lbs | 62.5 NM: 585.8 lbs | 63.0 NM: 591.1 lbs | 63.5 NM: 596.4 lbs | 64.0 NM: 601.7 lbs | 64.5 NM: 607.2 lbs | 65.0 NM: 612.7 lbs,

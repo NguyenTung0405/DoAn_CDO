@@ -1,0 +1,30 @@
+A320 CDO - SDA tại VVTS | Tóm tắt final V22
+====================================================================
+Số chuyến bay ban đầu: 27
+Số chuyến bay hợp lệ: 23
+Số chuyến bay bị loại: 4
+
+Observed calibration inputs
+  Hold share: 30.4%
+  CDO TOD median: 63.5 NM
+  CDO time median: 14.4 min
+  CDO mean VS median: -944 fpm
+  SDA TOD median: 67.8 NM
+  SDA time median: 23.1 min
+  FL090 hold median / P75: 245 / 351 s
+
+4 profile mô phỏng chính thức
+  CDO calibrated: 63.5 NM | 13.9 min | 596 lbs
+  CDO optimized: 62.0 NM | 13.5 min | 580 lbs
+  SDA median delay: 67.8 NM | 21.5 min | 1108 lbs
+  SDA P75 delay: 69.0 NM | 21.8 min | 1166 lbs
+
+Kết luận headline
+  CDO calibrated giảm estimated comparative fuel index 46.2% so với SDA median delay.
+  Optimized CDO cải thiện thêm 2.7% so với calibrated CDO.
+  Optimum TOD: 62.0 NM | nằm ngoài observed CDO IQR.
+
+Ghi chú
+  Fuel index trong mô hình là estimated comparative fuel index, không phải absolute fuel burn đã được chứng nhận.
+  KML tĩnh: OK | KML động: OK
+  REPORT-READY: YES

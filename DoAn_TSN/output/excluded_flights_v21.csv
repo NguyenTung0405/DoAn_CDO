@@ -1,0 +1,5 @@
+flight_id,callsign,source_file,source_type,tod_dist_nm,tod_alt_ft,vs_mean_fpm,t_descent_min,n_points,reason
+VJ843_3dbb1b69,VJ843,VJ843-3dbb1b69.kml,kml,67.3,15900.0,,0.0,390,không đủ timestamp tin cậy để tính VS trung bình
+VN678_3dbde7f8,HVN678,VN678_3dbde7f8.csv,csv,35.1,4925.0,-624.0,11.6,144,TOD=35.1 NM < 40 NM
+VN812_3ec734a7,HVN812,VN812_3ec734a7.csv,csv,24.3,7425.0,-743.0,10.2,132,TOD=24.3 NM < 40 NM
+VU685_3daee209,VAG685,VU685_3daee209.csv,csv,68.0,14225.0,-766.0,16.2,114,TOD alt=14225 ft < 15000 ft

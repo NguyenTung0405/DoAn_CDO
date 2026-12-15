@@ -1,0 +1,12 @@
+A320 CDO vs SDA Simulation Summary (V18)
+Wind + ATC Events + Speed Schedule
+==================================================
+
+Start Distance (NM): CDO(V17)=57.8, CDO(real)=70.0, SDA(real)=79.6, SDA(worst)=86.6
+Flight Time (min): CDO(V17)=10.7, CDO(real)=13.2, SDA(real)=14.6, SDA(worst)=15.9
+Fuel Burned (lbs): CDO(V17)=494, CDO(real)=549, SDA(real)=798, SDA(worst)=862
+Avg Fuel Flow (lbs/min): CDO(V17)=46.4, CDO(real)=41.5, SDA(real)=54.9, SDA(worst)=54.3
+
+Fuel Savings CDO vs SDA: 31.2%
+Fuel Savings CDO vs Worst SDA: 36.3%
+Wind effect on CDO: +55 lbs

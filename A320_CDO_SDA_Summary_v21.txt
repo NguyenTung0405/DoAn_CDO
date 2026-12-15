@@ -1,0 +1,37 @@
+A320 CDO so với SDA - Tóm tắt V21
+Hiệu chỉnh theo dữ liệu tại C:\DoAn_TSN\output
+============================================================
+Số chuyến bay thực hợp lệ được sử dụng: 23
+Tỷ lệ chuyến có level-off: 30.4%
+
+Trung vị dữ liệu quan sát
+  TOD CDO: 63.5 NM
+  Thời gian CDO: 14.4 phút
+  VS trung bình CDO: -944 fpm
+  TOD SDA: 67.8 NM
+  Thời gian SDA: 23.1 phút
+  Giữ FL090 trung vị / P75: 245 / 351 s
+
+Các hồ sơ mô phỏng V21
+  CDO hiệu chỉnh: TOD=63.5 NM | thời gian=13.9 phút | nhiên liệu=596 lbs
+  CDO tối ưu    : TOD=62.0 NM | thời gian=13.5 phút | nhiên liệu=580 lbs
+  SDA trung vị  : TOD=67.8 NM | thời gian=21.5 phút | nhiên liệu=1108 lbs
+  SDA trễ P75   : TOD=69.0 NM | thời gian=21.8 phút | nhiên liệu=1166 lbs
+
+Sai lệch so với trung vị quan sát
+  Sai lệch TOD CDO : +0.00 NM
+  Sai lệch thời gian CDO: -0.57 phút
+  Sai lệch TOD SDA : +0.00 NM
+  Sai lệch thời gian SDA: -1.64 phút
+
+Kết quả nổi bật
+  CDO hiệu chỉnh giúp giảm chỉ số nhiên liệu ước tính 46.2% so với SDA trễ trung vị
+  CDO tối ưu chọn TOD=62.0 NM
+  CDO tối ưu cải thiện thêm 2.7% so với CDO hiệu chỉnh
+
+Ghi chú mô hình
+  Nhiên liệu được báo cáo dưới dạng chỉ số ước tính để so sánh, không phải giá trị tiêu thụ tuyệt đối đã được chứng nhận.
+  V21 liên kết trực tiếp động học và thời gian kịch bản với thống kê ADS-B thực tế, thay cho các khoản phạt gán tay.
+
+Đánh giá chung
+  Mức sẵn sàng để đưa vào báo cáo: CÓ

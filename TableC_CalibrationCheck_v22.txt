@@ -1,0 +1,8 @@
+Bảng C. Calibration check
+=========================
+        Chỉ tiêu  Observed CDO  V22 CDO  Observed SDA  V22 SDA
+        TOD (NM)          63.5     63.5          67.8     67.8
+      Time (min)          14.4     13.9          23.1     21.5
+   Mean VS (fpm)        -944.0  -1153.0        -768.0  -1008.0
+        Hold (s)           0.0      0.0         245.0    335.0
+Fuel index (lbs)           NaN    596.0           NaN   1108.0

@@ -1,0 +1,2436 @@
+Total pages: 78
+
+=== PAGE 1 ===
+BỘ XÂY DỰNG
+HỌC VIÊN HÀNG KHÔNG VIÊT NAM
+KHOA KHAI THÁC HÀNG KHÔNG
+BÁO CÁO ĐỒ ÁN MÔN HỌC 1
+PHƯƠNG THỨC HẠ CÁNH LIÊN TỤC CDO VÀ KHẢ
+NĂNG TRIỂN KHAI TRONG ĐIỀU KIỆN KHAI THÁC
+TẠI CẢNG HKQT TÂN SƠN NHẤT
+GVHD : ThS. Lâm Văn Việt
+Nhóm TH : Nhóm 10
+Lớp : 23ĐHKL01
+TP. HỒ CHÍ MINH - NĂM 2026
+
+=== PAGE 2 ===
+Báo cáo Đồ án môn học 1
+DANH SÁCH NHÓM 10
+STT Họ và tên Lớp MSSV Ghi chú
+1 Nguyễn Sơn Tùng 23ĐHKL01 2331710005 Nhóm trưởng
+2 Nguyễn Bùi Thảo Trang 23ĐHKL01 2331710043 Thành viên
+3 Lê Nguyễn Phương 23ĐHKL01 2331710047 Thành viên
+Uyên
+Cán bộ chấm thi 1 Cán bộ chấm thi 2
+(ký và ghi rõ họ tên) (ký và ghi rõ họ tên)
+Cán bộ chấm thi phúc khảo 1 Cán bộ chấm thi phúc khảo 2
+(ký và ghi rõ họ tên) (ký và ghi rõ họ tên)
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+i
+
+=== PAGE 3 ===
+Báo cáo Đồ án môn học 1
+LỜI CẢM ƠN
+Để hoàn thành báo cáo nghiên cứu về đề tài: Phương thức hạ cánh liên tục
+(CDO) và khả năng triển khai trong điều kiện khai thác tại Cảng HKQT Tân Sơn Nhất,
+tập thể nhóm 10 đã nỗ lực hết mình trong việc tổng hợp và vận dụng các nền tảng kiến
+thức chuyên môn đã được học tập tại trường. Trước hết, chúng em xin bày tỏ lòng biết
+ơn sâu sắc tới Ban giám hiệu Học viện Hàng không Việt Nam cùng các thầy cô tại
+Khoa Khai thác Hàng không đã tạo điều kiện tối ưu về môi trường học tập và tài liệu
+để nhóm có thể tiếp cận môn học một cách hiệu quả.
+Đặc biệt, nhóm xin gửi lời tri ân chân thành nhất tới thầy Lâm Văn Việt. Chính
+những hướng dẫn tận tâm cùng những chia sẻ kinh nghiệm quý báu của thầy đã giúp
+chúng em định hình được phương pháp nghiên cứu và hoàn thiện các nội dung trọng
+tâm của đề tài này.
+Một lần nữa, xin trân trọng cảm ơn những đóng góp tích cực của tất cả các
+thành viên đã cùng nhau hoàn thiện một bài báo cáo hoàn chỉnh, chỉn chu trong kỳ thi
+kết thúc học phần này và xin chân thành cảm ơn những người đã quan tâm đến đề tài
+của nhóm.
+Trân trọng!
+TP Hồ Chí Minh, tháng 03 năm 2026
+Đại diện nhóm 10
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+ii
+
+=== PAGE 4 ===
+Báo cáo Đồ án môn học 1
+LỜI CAM ĐOAN
+Nhóm 10 xin cam đoan rằng bài nghiên cứu “Phương thức hạ cánh liên tục
+(CDO) và khả năng triển khai trong điều kiện khai thác tại Cảng HKQT Tân Sơn
+Nhất” là kết quả của quá trình nghiên cứu độc lập và làm việc nghiêm túc của tập thể
+nhóm, dưới sự hướng dẫn của thầy Lâm Văn Việt.
+Các số liệu, biểu đồ cùng nội dung phân tích trong báo cáo (bao gồm số liệu,
+nguồn cung, các chuyến bay thử nghiệm, v.v.) đều được tổng hợp từ những nguồn tài
+liệu chính thống, có độ tin cậy cao và được trích dẫn rõ ràng. Những phần tham khảo
+từ các báo cáo của IATA, ICAO cũng như các nghiên cứu trước đây đều đã được
+nhóm chú thích đầy đủ, tuân thủ đúng quy định về đạo đức học thuật. Nhóm cam kết
+chịu hoàn toàn trách nhiệm về tính chính xác và trung thực của toàn bộ nội dung trong
+báo cáo.
+Chúng em đồng thời khẳng định bài báo cáo này được thực hiện độc lập, không
+sao chép nguyên văn từ bất kỳ đồ án, luận văn hay công trình nghiên cứu nào khác.
+Trong trường hợp phát hiện có hành vi sao chép hoặc gian lận, nhóm xin hoàn toàn
+chịu trách nhiệm trước nhà trường theo các quy định hiện hành.
+Nhóm trưởng
+Nguyễn Sơn Tùng
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+iii
+
+=== PAGE 5 ===
+Báo cáo Đồ án môn học 1
+BẢNG PHÂN CÔNG NHIỆM VỤ
+STT Họ và tên Nhiệm vụ
+1 Nguyễn Sơn Tùng - Đóng góp ý kiến xây dựng bố cục;
+- Tìm kiếm, tổng hợp, chỉnh sửa nội
+dung các chương 1,2,3,4,5;
+- Xây dựng và hoàn thiện code, mô
+phỏng code;
+- Chỉnh sửa và hoàn thiện Canva;
+2 Nguyễn Bùi Thảo Trang - Đóng góp ý kiến xây dựng bố cục;
+- Tìm kiếm, xây dựng và hoàn thiện nội
+dung chương 2,3,4;
+- Tổng hợp danh mục từ viết tắt, các
+phần giới thiệu;
+- Chỉnh sửa và hoàn thiện toàn bộ file
+Word
+3 Lê Nguyễn Phương Uyên - Đóng góp ý kiến xây dựng bố cục;
+- Tìm kiếm, xây dựng và hoàn thiện nội
+dung chương 2,3,4,5;
+- Chỉnh sửa và hoàn thiện toàn bộ file
+Word;
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+iv
+
+=== PAGE 6 ===
+Báo cáo Đồ án môn học 1
+NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN
+..........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+..........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+..........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+..........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+...........................................................................................................................................
+Ngày ....... tháng ….... năm 2026
+Giảng viên hướng dẫn
+Lâm Văn Việt
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+v
+
+=== PAGE 7 ===
+Báo cáo Đồ án môn học 1
+TÓM TẮT
+Ngày nay, ngành hàng không ngày càng chú trọng đến hiệu quả khai thác, tiết
+kiệm nhiên liệu và giảm tác động môi trường, phương thức hạ cánh liên tục (CDO)
+đang được nhiều quốc gia và tổ chức hàng không áp dụng rộng rãi. Việc triển khai
+CDO không chỉ giúp giảm tiêu hao nhiên liệu, giảm phát thải khí và tiếng ồn mà còn
+nâng cao hiệu quả khai thác vùng trời và tối ưu hóa hoạt động điều hành bay.
+Bài đồ án này tập trung làm rõ cơ sở lý luận của phương thức hạ cánh liên tục
+CDO, bao gồm khái niệm, đặc điểm hoạt động, các yêu cầu kỹ thuật cũng như những
+lợi ích của phương thức này so với phương thức hạ cánh bậc thang truyền thống. Trên
+cơ sở đó, đồ án tiến hành phân tích và so sánh hai phương thức hạ cánh CDO và SDA
+thông qua các tiêu chí như thời gian hạ cánh, quãng đường bay, dòng nhiên liệu và
+lượng nhiên liệu tiêu hao. Kết quả phân tích giúp làm rõ những ưu điểm nổi bật của
+CDO trong việc nâng cao hiệu quả khai thác và giảm chi phí nhiên liệu.
+Từ các phân tích và số liệu mô phỏng, đồ án tiếp tục đánh giá khả năng triển
+khai phương thức CDO trong điều kiện khai thác thực tế tại Cảng hàng không quốc tế
+Tân Sơn Nhất, xem xét các yếu tố như mật độ hoạt động bay, cấu trúc vùng trời, điều
+kiện điều hành bay và các yêu cầu phối hợp giữa kiểm soát không lưu và tổ lái. Trên
+cơ sở đó, đồ án đưa ra một số nhận định và định hướng nhằm tăng cường khả năng áp
+dụng CDO tại Tân Sơn Nhất, góp phần nâng cao hiệu quả khai thác, tiết kiệm nhiên
+liệu và hướng tới phát triển hàng không bền vững trong tương lai.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+vi
+
+=== PAGE 8 ===
+Báo cáo Đồ án môn học 1
+MỤC LỤC
+DANH SÁCH NHÓM 10 ................................................................................................ i
+LỜI CẢM ƠN ................................................................................................................. ii
+LỜI CAM ĐOAN .......................................................................................................... iii
+BẢNG PHÂN CÔNG NHIỆM VỤ ............................................................................... iv
+NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN ............................................................ v
+TÓM TẮT ...................................................................................................................... vi
+MỤC LỤC ..................................................................................................................... vii
+DANH MỤC CÁC HÌNH VÀ BIỂU ĐỒ ....................................................................... x
+DANH MỤC BẢNG BIỂU ........................................................................................... xi
+DANH MỤC TỪ VIẾT TẮT ....................................................................................... xii
+CHƯƠNG 1 MỞ ĐẦU ............................................................................................. 1
+1.1 Lý do chọn đề tài ............................................................................................... 1
+1.1.1 Tính cấp thiết của đề tài .............................................................................. 1
+1.1.2 Cơ sở lý luận và thực tiễn ........................................................................... 2
+1.1.3 Ý nghĩa khoa học và ý nghĩa thực tiễn ....................................................... 2
+1.1.4 Sự phù hợp với định hướng và năng lực thực hiện .................................... 2
+1.2 Mục tiêu nghiên cứu .......................................................................................... 3
+1.2.1 Mục đích của đề tài ..................................................................................... 3
+1.2.2 Mục tiêu cụ thể ........................................................................................... 3
+1.3 Đối tượng nghiên cứu ........................................................................................ 3
+1.4 Phạm vi nghiên cứu ........................................................................................... 4
+1.5 Phương pháp nghiên cứu ................................................................................... 4
+1.6 Bố cục báo cáo................................................................................................... 4
+CHƯƠNG 2 TỔNG QUAN VỀ ĐỀ TÀI NGHIÊN CỨU ....................................... 5
+2.1 Giới thiệu tổng quan về đề tài ........................................................................... 5
+2.1.1 Bối cảnh và xu hướng chung ...................................................................... 5
+2.1.2 Định hướng nội dung của đồ án ................................................................. 6
+2.2 Các nghiên cứu ngoài nước ............................................................................... 7
+2.2.1. Tổng quan về các nghiên cứu-triển khai chính ......................................... 7
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+vii
+
+=== PAGE 9 ===
+Báo cáo Đồ án môn học 1
+2.2.2. Phân tích các sân bay điển hình ................................................................ 9
+2.2.3. Kết luận rút ra từ nghiên cứu quốc tế...................................................... 20
+2.3 Các nghiên cứu trong nước ............................................................................. 20
+2.3.1 Thực trạng hướng nghiên cứu và triển khai liên quan tại Việt Nam ........ 20
+2.3.2 Khoảng trống và hướng tiếp cận của đồ án .............................................. 21
+CHƯƠNG 3 CƠ SỞ LÝ LUẬN VỀ PHƯƠNG THỨC HẠ CÁNH LIÊN TỤC ... 23
+3.1 Tìm hiểu về CDO ............................................................................................ 23
+3.1.1 Định nghĩa CDO ....................................................................................... 23
+3.1.2 Đặc điểm của phương thức CDO ............................................................. 24
+3.1.3 So sánh CDO với phương thức hạ cánh truyền thống .............................. 25
+3.2 Cơ sở kỹ thuật, thiết kế quỹ đạo, khả năng của CDO ..................................... 30
+3.2.1 Quỹ đạo CDO ........................................................................................... 30
+3.2.2 Điều kiện kỹ thuật và trang bị để thực hiện CDO .................................... 31
+3.2.2.1 Hệ thống dẫn đường và trang bị cần thiết để thực hiện CDO............ 31
+3.2.2.2 Liên hệ với dẫn đường dựa trên tính năng (PBN) ............................. 33
+3.2.2.3 Hạn chế kỹ thuật và điều kiện khai thác ............................................ 33
+3.2.3 Thiết kế vùng trời và phương thức phục vụ CDO .................................... 34
+3.2.3.1 Nguyên tắc và thủ tục thiết kế ........................................................... 34
+3.2.3.2 Kỹ thuật Point Merge trong phục vụ CDO ........................................ 34
+3.2.3.3 Thiết kế quỹ đạo CDO theo phương thức đến tiêu chuẩn: Closed-path
+và Open-path. .................................................................................................... 35
+3.2.4 Vai trò và kỹ thuật của Kiểm soát viên không lưu (ATC) trong hỗ trợ
+CDO 36
+3.2.4.1 Quản lý luồng đến (Arrival Flow Management) ............................... 36
+3.2.4.2 Kỹ thuật điều hành ATC hỗ trợ CDO ................................................ 37
+3.2.4.3 Công cụ hỗ trợ ATC trong quản lý CDO ........................................... 39
+3.2.4.4 Nguyên tắc phối hợp chuyển giao giữa ACC và APP ....................... 40
+3.3 Các tiêu chí đánh giá hiệu quả của CDO......................................................... 41
+3.3.1 Tiêu chí về kỹ thuật hình học và hiệu quả bay dọc (Vertical Flight
+Efficiency -VFE) ................................................................................................... 41
+3.3.2 Tiêu chí về môi trường: Tiếng ồn và khí thải ........................................... 42
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+viii
+
+=== PAGE 10 ===
+Báo cáo Đồ án môn học 1
+3.3.2.1 Tiết kiệm nhiên liệu và giảm khí thải (Fuel & Emissions) ................ 43
+3.3.2.2 Giảm ô nhiễm tiếng ồn (Noise Reduction) ........................................ 43
+3.3.3 Tiêu chí kinh tế: Mức tiêu thụ nhiên liệu thặng dư (kg/chuyến) .............. 44
+3.3.4 Tiêu chí về năng suất và năng lực (Capacity) .......................................... 44
+3.3.5 Tiêu chí an toàn ........................................................................................ 45
+CHƯƠNG 4 MÔ PHỎNG VÀ ĐÁNH GIÁ HIỆU QUẢ CDO SO VỚI STEP
+DESCENT ĐỐI VỚI A320 TẠI VVTS ....................................................................... 47
+4.1 Xây dựng bộ dữ liệu tiếp cận thực tế tại VVTS .............................................. 47
+4.2 Hiệu chỉnh mô hình V22 bằng dữ liệu ADS-B thực tế ................................... 50
+4.3 Xây dựng các kịch bản mô phỏng ................................................................... 52
+4.4 Kết quả đối chiếu giữa dữ liệu thực và mô hình mô phỏng ............................ 53
+4.5 Tối ưu hóa TOD có ràng buộc và ý nghĩa khai thác ....................................... 55
+4.6 Hạn chế của mô hình và hướng phát triển ....................................................... 57
+4.7 Kết luận của chương 4 ..................................................................................... 59
+CHƯƠNG 5 KẾT LUẬN - KIẾN NGHỊ ................................................................ 60
+5.1 Kết luận ........................................................................................................... 60
+5.2 Kiến nghị ở mức tham khảo ............................................................................ 62
+TÀI LIỆU THAM KHẢO............................................................................................. 64
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+ix
+
+=== PAGE 11 ===
+Báo cáo Đồ án môn học 1
+DANH MỤC CÁC HÌNH VÀ BIỂU ĐỒ
+Hình II.1: Mô tả tác động của ngành hàng không tới môi trường .................................. 5
+Hình II.2: Minh họa tuyến bay được sử dụng trong mô phỏng .................................... 10
+Hình II.3: Minh họa kết quả mô phỏng của thí nghiệm ................................................ 10
+Hình II.4: Phương pháp tính toán lượng nhiên liệu tiêu hao và quãng đường bay dựa
+trên điều kiện ISA và điều kiện không có gió ............................................................... 13
+Hình II.5: Hạ cánh bình thường so với CDA tối ưu cho máy bay 737-700 xuống YOW
+(Runway 07), ISA không có gió ................................................................................... 14
+Hình II.6: Đường bay trên mặt đất, quá trình hạ cánh và tiếp cận từ YWG đến YOW
+(Runway 07) .................................................................................................................. 17
+Hình II.7: Độ cao bay, hạ độ cao và tiếp cận từ YWG đến YOW (Runway 07) .......... 17
+Hình III.1: Minh họa bước giảm độ cao thông thường và giảm độ cao theo CDO ...... 23
+Hình III.2: So sánh quỹ đạo tiếp cận bậc thang và quỹ đạo hạ cánh liên tục (CDO) ... 27
+Hình III.3: Mô tả sự khác nhau giữa phương thức hạ cánh truyền thống với phương
+thức CDO ...................................................................................................................... 27
+Hình III.4: Mô tả giữa quỹ đạo bay theo phương thức hạ cánh truyền thống và phương
+thức CDO ...................................................................................................................... 28
+Hình III.5: Minh họa các giai đoạn điển hình của quỹ đạo hạ cánh liên tục (CDO) .... 31
+Hình III.6: Mô tả đường bay khép kín .......................................................................... 35
+Hình III.7: Mô tả đường bay mở ................................................................................... 36
+Hình III.8: Sơ đồ minh hoạ so sánh hai kiểu tiếp cận cuối (FAF): cách truyền thống với
+giai đoạn bay bằng (màu lam) so với tiếp cận độ cao không đổi/CDFA (màu đỏ) ...... 45
+Hình IV.1: Ground track dữ liệu thực và bốn profile mô phỏng JSBSim V22. ........... 49
+Hình IV.2: Boxplot dữ liệu thực và các mốc tham chiếu mô phỏng V22. ................... 50
+Hình IV.3: Dashboard so sánh dữ liệu thực và mô phỏng JSBSim V22 cho A320 tại
+VVTS. ........................................................................................................................... 54
+Hình IV.4: Kết quả tối ưu hóa TOD cho profile CDO trong V22. ............................... 56
+Hình IV.5: Minh họa hình học 3D của các profile V22 dùng cho xuất KML. ............. 57
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+x
+
+=== PAGE 12 ===
+Báo cáo Đồ án môn học 1
+DANH MỤC BẢNG BIỂU
+Bảng 2.1: Tóm tắt lợi ích của CDO .............................................................................. 11
+Bảng 2.2: Các tuyến đường và các phương pháp tiếp cận hạ cánh tiêu chuẩn của YOW
+....................................................................................................................................... 13
+Bảng 2.3: Kết quả mô phỏng theo chiều dọc ................................................................ 15
+Bảng 2.4: Kết quả mô phỏng theo phương ngang ........................................................ 18
+Bảng 3.1: Tiêu chí so sánh giữa SDA và CDO ............................................................. 29
+Bảng 3.2: Sơ lược về thông tin các công cụ cộng tác ................................................... 40
+Bảng 3.3: Những tiêu chí về kỹ thuật hình học và hiệu quả bay dọc ........................... 42
+Bảng 4.1: Tóm tắt kết quả nổi bật của Chương 4 ......................................................... 47
+Bảng 4.2: Các chuyến bay bị loại khỏi tập hiệu chỉnh V22 .......................................... 48
+Bảng 4.3: Các tham số thực tế dùng để hiệu chỉnh mô hình V22................................. 51
+Bảng 4.4: Tổng hợp các profile mô phỏng trong V22 .................................................. 53
+Bảng 4.5: Kiểm chứng hiệu chỉnh mô hình V22 so với trung vị dữ liệu quan sát ....... 55
+Bảng 4.6: Bài toán tối ưu hóa TOD có ràng buộc trong V22 ....................................... 56
+Bảng 4.7: So sánh cách tiếp cận mô phỏng ban đầu và phiên bản V22 ....................... 58
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+xi
+
+=== PAGE 13 ===
+Báo cáo Đồ án môn học 1
+DANH MỤC TỪ VIẾT TẮT
+Chữ viết tắt Tiếng Anh Tiếng Việt
+AMAN Arrival Manager Hệ thống quản lý luồng đến
+CAS Calibrated Air Speed Tốc độ không khí hiệu chỉnh
+CDA Continuous Descent Approach Tiếp cận hạ cánh liên tục
+CDO Continuous Descent Operations Phương thức hạ cánh liên tục
+FAF Final Approach Fix Điểm tiếp cận cuối
+FF Fuel Flow Lượng nhiên liệu tiêu thụ
+FMS Flight Management System Hệ thống quản lý chuyến bay
+FTS Fast-time Simulator Hệ thống mô phỏng thời gian nhanh
+IAF Initial Approach Fix Điểm bắt đầu tiếp cận
+ILS Instrument Landing System Hệ thống hạ cánh bằng thiết bị
+ISA International Standard Khí quyển tiêu chuẩn quốc tế
+Atmosphere
+KPI Key Performance Indicator Chỉ số đánh giá hiệu quả
+Mach Mach Number Số Mach (tốc độ so với tốc độ âm thanh)
+NDB Non-Directional Beacon Đài dẫn đường vô hướng
+PBN Performance Based Navigation Dẫn đường dựa trên tính năng
+RNAV Area Navigation Dẫn đường khu vực
+RNP Required Navigation Dẫn đường yêu cầu độ chính xác
+Performance
+SDA Step Descent Approach Hạ cánh theo từng bậc
+TOD Top Of Descent Điểm bắt đầu hạ độ cao
+VCAS Calibrated Air Speed Tốc độ không khí hiệu chỉnh (VCAS)
+VOR VHF Omnidirectional Range Đài dẫn đường vô tuyến VHF
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+xii
+
+=== PAGE 14 ===
+Tiểu luận Đồ án môn học 1
+CHƯƠNG 1 MỞ ĐẦU
+1.1 Lý do chọn đề tài
+1.1.1 Tính cấp thiết của đề tài
+Trong xu hướng tối ưu hóa khai thác bay gắn với phát triển bền vững, các giải
+pháp vận hành nhằm giảm tiêu thụ nhiên liệu, giảm phát thải và tiếng ồn, đồng thời
+duy trì an toàn và hiệu quả điều hành ngày càng được quan tâm. Trong các giai đoạn
+của chuyến bay, tiếp cận – giảm độ cao để hạ cánh là giai đoạn nhạy cảm do tàu bay
+hoạt động ở độ cao thấp, gần khu dân cư và thường phát sinh các đoạn bay bằng/điều
+chỉnh lực đẩy không tối ưu; vì vậy tác động môi trường – xã hội và chi phí khai thác
+thể hiện rõ.
+Tại Việt Nam, Cảng HKQT Tân Sơn Nhất là trung tâm vận tải hàng không lớn,
+có lưu lượng cất – hạ cánh cao và chịu ràng buộc bởi đặc thù sân bay nằm trong đô thị
+cùng cấu trúc vùng trời TMA phức tạp. Điều này làm bài toán tổ chức luồng tàu bay
+đến trở nên thách thức, đặc biệt ở các khung giờ cao điểm.
+Trong thực tế khai thác, phương thức tiếp cận xuống theo từng nấc (step-down
+descent) vẫn phổ biến do thuận lợi cho điều hành và kiểm soát phân cách. Tuy nhiên,
+phương thức này bộc lộ các hạn chế đáng chú ý:
+- Về kinh tế – khai thác: xuất hiện các đoạn bay bằng ở độ cao thấp, buộc tàu bay
+duy trì lực đẩy để giữ độ cao/tốc độ, làm tăng tiêu thụ nhiên liệu trong giai đoạn
+tiếp cận.
+- Về môi trường – xã hội: kéo dài thời gian bay ở độ cao thấp và thay đổi lực đẩy
+thường xuyên có thể làm tăng tiếng ồn và phát thải; với đặc thù Tân Sơn Nhất
+nằm gần khu dân cư đông, vấn đề này nhận được nhiều quan tâm.
+- Về công tác điều hành: việc phải cấp nhiều huấn lệnh độ cao/tốc độ để duy trì
+phân cách có thể làm tăng tải công việc của kiểm soát viên, đồng thời tiềm ẩn
+nguy cơ sai sót trong liên lạc/điều phối ở giai đoạn cao điểm.
+Trong bối cảnh đó, phương thức hạ cánh liên tục (CDO) cho phép tàu bay hạ
+liên tục với lực đẩy thấp trong phần lớn giai đoạn tiếp cận – được xem là hướng tiếp
+cận có tiềm năng dung hòa mục tiêu kinh tế – môi trường – điều hành. Vì vậy, việc
+triển khai một đồ án theo hướng khảo sát và đánh giá hiệu quả khai thác CDO cho
+trường hợp Tân Sơn Nhất là cần thiết và có ý nghĩa thực tiễn.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+1
+
+=== PAGE 15 ===
+Báo cáo Đồ án môn học 1
+1.1.2 Cơ sở lý luận và thực tiễn
+Về cơ sở lý luận, CDO dựa trên nguyên tắc tối ưu hóa năng lượng tàu bay,
+chuyển đổi thế năng sang động năng theo biên dạng hạ độ cao liên tục (hạn chế tối đa
+đoạn bay bằng), nhằm giảm nhu cầu sử dụng lực đẩy trong giai đoạn tiếp cận. Khái
+niệm và định hướng triển khai CDO đã được chuẩn hóa trong các tài liệu chuyên
+ngành của ICAO (ví dụ Doc 9931), tạo nền tảng lý luận để xây dựng tiêu chí đánh giá
+và điều kiện áp dụng.
+Về cơ sở thực tiễn, Tân Sơn Nhất đã có các tiền đề kỹ thuật nhất định (về
+phương thức bay và giám sát) để xem xét các giải pháp tối ưu quỹ đạo đến – tiếp cận.
+Tuy nhiên, điểm khó nằm ở điều kiện khai thác đặc thù: mật độ đến cao, vùng trời
+phức tạp, yêu cầu duy trì năng lực khai thác.
+1.1.3 Ý nghĩa khoa học và ý nghĩa thực tiễn
+a) Ý nghĩa khoa học
+Hệ thống hóa các nội dung cốt lõi của CDO dưới góc nhìn quản lý hoạt động
+bay: quỹ đạo/biên dạng hạ độ cao – điều kiện trang bị – thiết kế thủ tục – điều kiện
+khai thác.
+Đề xuất một khung chỉ tiêu/KPI để so sánh giữa CDO và tiếp cận truyền thống
+theo hướng định tính/định lượng, làm nền tảng cho phân tích trong các phần sau của đồ
+án.
+b) Ý nghĩa thực tiễn
+Cung cấp cơ sở tham khảo để xem xét khả năng áp dụng CDO tại Tân Sơn Nhất
+theo các điều kiện khai thác (khung giờ, tổ chức luồng đến, mức can thiệp điều hành).
+Gợi ý hướng tối ưu hóa trong phạm vi nguồn lực hiện có: tăng tính dự đoán quỹ
+đạo đến, giảm các đoạn bay bằng không cần thiết, qua đó hướng tới giảm tiêu thụ
+nhiên liệu và tác động tiếng ồn trong giới hạn khả thi.
+Xây dựng bộ chỉ tiêu so sánh, tạo kịch bản mô phỏng SDA/CDO cho A320 và
+rút ra gợi ý triển khai phù hợp với TSN.
+1.1.4 Sự phù hợp với định hướng và năng lực thực hiện
+Phù hợp chuyên ngành: đề tài gắn trực tiếp với nội dung cốt lõi của Quản lý
+hoạt động bay như tổ chức luồng đến, khai thác TMA, phân tích tải công việc điều
+hành và đánh giá hiệu quả khai thác vùng trời.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+2
+
+=== PAGE 16 ===
+Báo cáo Đồ án môn học 1
+Phù hợp định hướng hiện đại hóa: CDO liên hệ chặt với xu hướng tối ưu hóa
+quỹ đạo bay và khai thác theo định hướng ICAO, phù hợp mục tiêu nâng cao hiệu quả
+và giảm tác động môi trường.
+Phù hợp điều kiện thực hiện đồ án: có thể triển khai theo hướng tổng hợp tài
+liệu, phân tích trường hợp điển hình và đánh giá theo bộ chỉ tiêu; không phụ thuộc bắt
+buộc vào dữ liệu nhạy cảm như FDR, phù hợp thời gian và công cụ của sinh viên.
+1.2 Mục tiêu nghiên cứu
+1.2.1 Mục đích của đề tài
+Mục đích của đồ án là xây dựng mô hình mô phỏng và đánh giá định lượng hiệu
+quả khai thác của phương thức hạ cánh liên tục (CDO) so với phương thức truyền
+thống (SDA), để rút ra các điều kiện triển khai và bài học kinh nghiệm làm cơ sở liên
+hệ, đề xuất hướng áp dụng cho Cảng HKQT Tân Sơn Nhất.
+1.2.2 Mục tiêu cụ thể
+Để đạt được mục đích trên, đồ án đặt ra các mục tiêu:
+- Hệ thống hóa cơ sở lý thuyết về CDO theo góc độ kỹ thuật khai thác: cấu trúc
+quỹ đạo/biên dạng hạ, điều kiện trang bị và các phương án thiết kế thủ tục/vùng
+trời hỗ trợ CDO.
+- Tổng hợp yếu tố quyết định thành công và các hạn chế khi triển khai CDO từ
+các trường hợp điển hình.
+- Xây dựng mô hình mô phỏng theo các nhóm chỉ tiêu: nhiên liệu – phát thải,
+tiếng ồn, tính liên tục/ổn định quỹ đạo, ảnh hưởng đến điều hành và năng lực
+khai thác.
+- Đối chiếu điều kiện triển khai từ các trường hợp điển hình với điều kiện tại Tân
+Sơn Nhất; đề xuất hướng áp dụng theo điều kiện và khuyến nghị bước triển
+khai.
+1.3 Đối tượng nghiên cứu
+Phương thức CDO dưới góc nhìn: quỹ đạo/biên dạng hạ độ cao – điều kiện
+trang bị tàu bay – thiết kế thủ tục/vùng trời – điều kiện khai thác/điều hành.
+Các trường hợp sân bay quốc tế đã triển khai CDO có tài liệu công bố.
+Bộ chỉ tiêu/KPI đánh giá hiệu quả khai thác và các điều kiện ảnh hưởng đến khả
+năng triển khai.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+3
+
+=== PAGE 17 ===
+Báo cáo Đồ án môn học 1
+1.4 Phạm vi nghiên cứu
+Phạm vi nội dung: tập trung vào đánh giá hiệu quả khai thác dựa trên tài liệu,
+báo cáo kỹ thuật và nghiên cứu công bố; không đi sâu thiết kế chi tiết thủ tục theo
+chuẩn PANS-OPS cho Tân Sơn Nhất.
+Phạm vi không gian: Mô phỏng kịch bản tàu bay A320 trong điều kiện giả thiết
+tại sân bay quốc tế Tân Sơn Nhất.
+Giới hạn: kết quả đánh giá mang tính tổng hợp/so sánh theo tài liệu công bố và
+phân tích theo bộ chỉ tiêu; phần liên hệ Tân Sơn Nhất trình bày theo hướng “điều kiện
+áp dụng/khả năng triển khai”.
+1.5 Phương pháp nghiên cứu
+Tổng hợp và hệ thống hóa tài liệu: thu thập tài liệu ICAO và các báo cáo/đề án
+triển khai CDO; chuẩn hóa khái niệm, yêu cầu và điều kiện áp dụng.
+Phân tích trường hợp (case study): mô tả mô hình triển khai tại 1–2 sân bay có
+tài liệu công bố; rút ra yếu tố thành công và hạn chế.
+Thiết lập kịch bản mô phỏng và Phân tích – so sánh theo khung chỉ tiêu: Đồ án
+xây dựng mô hình mô phỏng bằng Python, kết hợp logic động học/quỹ đạo trong môi
+trường JSBSim để tạo hai kịch bản SDA và CDO, từ đó trích xuất các chỉ tiêu như
+quãng đường hạ, thời gian, tốc độ dọc, lực đẩy, nhiên liệu tiêu thụ và phát thải.
+Đối chiếu điều kiện áp dụng: so sánh điều kiện rút ra từ case study với đặc thù
+khai thác tại Tân Sơn Nhất để đề xuất hướng áp dụng theo điều kiện.
+1.6 Bố cục báo cáo
+Đồ án gồm các phần chính:
+Chương 1: Mở đầu.
+Chương 2: Tổng quan về đề tài nghiên cứu và bối cảnh áp dụng CDO.
+Chương 3: Cơ sở lý luận về phương thức hạ cánh liên tục.
+Chương 4: Mô phỏng và đánh giá hiệu quả CDO tại sân bay Tân Sơn Nhất.
+Chương 5: Kết luận và kiến nghị.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+4
+
+=== PAGE 18 ===
+Báo cáo Đồ án môn học 1
+CHƯƠNG 2 TỔNG QUAN VỀ ĐỀ TÀI NGHIÊN CỨU
+2.1 Giới thiệu tổng quan về đề tài
+2.1.1 Bối cảnh và xu hướng chung
+Ngành hàng không là một trong những thành tựu lớn của thế kỷ XX và hiện
+đóng vai trò quan trọng trong nền kinh tế toàn cầu. Tuy nhiên, bên cạnh lợi ích kinh tế
+– xã hội, ngành cũng gây ra nhiều thách thức môi trường như tiếng ồn, ô nhiễm không
+khí và phát thải khí nhà kính. Điều này tạo áp lực cho các chính phủ và nhà khai thác
+phải tìm giải pháp giảm tác động tiêu cực. Vì vậy, tối ưu hóa khai thác hàng không
+hiện nay không chỉ nhằm mục tiêu kinh tế mà còn hướng tới phát triển bền vững, với
+trọng tâm là giảm tiêu thụ nhiên liệu, phát thải và tiếng ồn.
+Hình II.1: Mô tả tác động của ngành hàng không tới môi trường
+Nguồn: Federal Aviation Administration (FAA), Environmental impacts of aviation:
+Emissions and aircraft noise (n.d.).
+Nhiều biện pháp đã được đề ra nhằm cải thiện ảnh hưởng của hàng không đến
+môi trường và công nghệ hạ cánh CDO đã ra đời. Đây là một giải pháp mang tính
+chiến lược vì nó đánh trực tiếp vào các chỉ số này bằng cách tận dụng trọng lực và
+động năng thay vì sử dụng lực đẩy động cơ. Việc tối ưu hóa hiệu quả theo chiều dọc
+giúp ngành hàng không giảm đáng kể lượng carbon, đặc biệt trong tình hình bối cảnh
+các quy định về môi trường ngày càng được thắt chặt.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+5
+
+=== PAGE 19 ===
+Báo cáo Đồ án môn học 1
+Đặc biệt giai đoạn tiếp cận hạ cánh đây là giai đoạn được đánh giá là phân đoạn
+phức tạp và nhạy cảm nhất trong một chuyến bay. Khi máy bay bắt đầu hạ độ cao để
+chuẩn bị hạ cánh, nó thường bay qua các khu vực đông dân cư, nơi tiếng ồn động cơ
+gây ảnh hưởng trực tiếp đến đời sống xã hội. Ở phương thức truyền thống, việc thay
+đổi lực đẩy đột ngột và các đoạn bay bằng không chỉ gây lãng phí nhiên liệu mà còn
+tạo ra ô nhiễm tiếng ồn. CDO đã giải quyết được tình trạng này nhờ vào việc duy trì
+cấu hình máy bay ổn định và chế độ động cơ thấp nhất có thể, biến quá trình tiếp cận
+trở nên êm ái đồng thời cũng thân thiện hơn với cộng đồng xung quanh sân bay.
+2.1.2 Định hướng nội dung của đồ án
+Để làm rõ sự hiệu quả của CDO, đồ án sẽ tập trung vào tổng hợp, so sánh và
+đánh giá hiệu quả của khai thác CDO so với step-down dựa theo 3 nhóm chỉ tiêu cốt
+lõi. Đầu tiên, về Nhiên liệu và Phát thải, hiệu quả của CDO sẽ được xác định qua sự
+chênh lệch tiêu thụ giữa chế độ động cơ idle trong CDO và các đoạn phải tăng ga để
+duy trì bay bằng trong SDA. Quy đổi ra lượng khí thải CO2 được cắt giảm. Thứ hai,
+Độ liên tục quỹ đạo được đo bằng số lượng đoạn bay bằng và độ mượt của tốc độ
+thẳng, hướng tới mục tiêu tối ưu là một quỹ đạo hạ độ cao không ngắt quãng. Cuối
+cùng, chỉ số tiếng ồn, được đánh giá thông qua thời gian bay ở độ cao thấp, bằng cách
+duy trì mực bay cao lâu hơn, CDO giảm thiểu đáng kể áp lực tiếng ồn lên các khu vực
+dân cư đông đúc quanh sân bay.
+CDO chỉ phát huy hiệu quả rõ rệt khi được triển khai trong những điều kiện
+khai thác và điều hành phù hợp. Trước hết, điều kiện quan trọng nhất nằm ở yếu tố tổ
+chức luồng bay đến trong TMA, CDO sẽ hiệu quả khi luồng đến được sắp xếp ổn định,
+có khả năng dự đoán tốt và giảm nhu cầu điều chỉnh bằng radar vectoring hoặc giữ cao
+độ để duy trì phân cách. Bên cạnh đó, thiết kế thủ tục và cấu trúc đường bay đến
+STAR cũng hỗ trợ cho việc hạ cánh liên tục. Việc áp dụng CDO cũng phụ thuộc đáng
+kể vào năng lực dẫn đường và giám sát, trong đó các phương thức PBN cùng hệ thống
+radar ADS-B giúp tăng tính ổn định và dự đoán của quỹ đạo bay. Đồng thời, hiệu quả
+thực tế của CDO còn chịu ảnh hưởng bởi sự phối hợp khai thác giữa ATC và tổ lái.
+Từ các điều kiện trên, có thể liên hệ rằng việc xem xét áp dụng CDO tại Cảng
+HKQT Tân Sơn Nhất cần đặt trong điều kiện các sân bay có mật độ khai thác cao và
+vùng trời phức tạp, nên khả năng triển khai đại trà có thể gặp hạn chế trong giờ cao
+điểm do yêu cầu phân cách và điều phối luồng đến. Vì vậy, hướng tiếp cận phù hợp
+cho Tân Sơn Nhất là xem xét CDO theo điều kiện khai thác, chẳng hạn ưu tiên áp dụng
+trong các khung giờ mật độ thấp hơn, theo một số luồng đến hoặc nhóm tàu bay phù
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+6
+
+=== PAGE 20 ===
+Báo cáo Đồ án môn học 1
+hợp, đồng thời tăng tính dự đoán quỹ đạo thông qua tối ưu tổ chức luồng đến và khai
+thác hiệu quả nền tảng PBN hiện có.
+2.2 Các nghiên cứu ngoài nước
+2.2.1. Tổng quan về các nghiên cứu-triển khai chính
+Các nghiên cứu quốc tế về CDO hiện nay tập trung vào bốn nhóm chủ đạo:
+a) Nhóm nghiên cứu về hiệu quả khai thác (Operational efficiency)
+Các nghiên cứu tại Châu Âu (EUROCONTROL) và Mỹ (FAA) tập trung so
+sánh CDO với phương thức hạ cánh bậc thang (step-down) hoặc dive-and-drive truyền
+thống dựa trên các chỉ số: lượng nhiên liệu tiêu thụ (fuel burn), thời gian bay (time),
+quãng đường bay (distance) và lượng phát thải khí nhà kính.
+Các nghiên cứu này cho thấy việc duy trì hạ độ cao liên tục từ độ cao hành trình
+giúp giảm đáng kể các đoạn bay bằng ở độ cao thấp - nguyên nhân chính gây tiêu hao
+nhiên liệu thặng dư. Các phân tích dựa trên dữ liệu radar kết hợp mô hình BADA chỉ
+ra rằng mỗi chuyến bay thực hiện CDO có thể tiết kiệm trung bình từ 30–40 kg nhiên
+liệu so với phương thức truyền thống, đồng thời rút ngắn thời gian bay trong TMA. Tại
+Châu Âu, việc tối ưu hóa CDO có thể tiết kiệm tới 340.000 tấn nhiên liệu/năm (tương
+đương 1,1 triệu tấn CO2). Trung bình một chuyến bay thực hiện CDO thay vì phương
+thức truyền thống giúp tiết kiệm khoảng 46kg nhiên liệu và giảm 145kg CO2. Các mô
+hình tối ưu hóa quỹ đạo 4D hợp tác (cooperative 4D trajectory) thậm chí có thể giảm
+tới 22,9% lượng nhiên liệu và khí thải CO2.
+Hướng nghiên cứu này khẳng định CDO mang lại lợi ích kinh tế rõ rệt, đặc biệt
+tại các sân bay có mật độ trung bình đến cao, nơi việc tối ưu hóa từng pha bay có tác
+động đáng kể đến chi phí khai thác toàn mạng.
+b) Nhóm nghiên cứu về môi trường và tiếng ồn
+Một hướng nghiên cứu quan trọng khác tập trung vào lợi ích môi trường của
+CDO, đặc biệt là giảm tiếng ồn và phát thải trong giai đoạn tiếp cận. Cơ chế chính của
+lợi ích này nằm ở chỗ tàu bay duy trì độ cao lớn hơn trong thời gian dài hơn, giảm nhu
+cầu sử dụng lực đẩy động cơ và hạn chế các pha tăng lực đẩy để giữ độ cao ở các đoạn
+bay bằng trung gian.
+Các nghiên cứu tại một số sân bay lớn như Heathrow, Frankfurt và Amsterdam
+Schiphol cho thấy CDO có thể làm giảm mức ồn cảm nhận tại các khu vực dân cư
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+7
+
+=== PAGE 21 ===
+Báo cáo Đồ án môn học 1
+quanh sân bay, đồng thời góp phần thu hẹp vùng ảnh hưởng tiếng ồn. Bên cạnh đó, do
+động cơ hoạt động ở chế độ gần nhàn hơn trong phần lớn quá trình tiếp cận, lượng CO₂
+và NOₓ phát sinh cũng có xu hướng giảm, đặc biệt trong khu vực dưới 10.000 ft – nơi
+tác động môi trường là nhạy cảm nhất. Nhìn chung, nhóm nghiên cứu này khẳng định
+CDO không chỉ là giải pháp tiết kiệm nhiên liệu mà còn có ý nghĩa rõ rệt dưới góc độ
+môi trường và cộng đồng.
+c) Nhóm nghiên cứu về ATC và quản lý luồng đến
+Nhiều nghiên cứu nhấn mạnh rằng hiệu quả của CDO phụ thuộc mạnh vào vai
+trò của kiểm soát không lưu, đặc biệt trong quản lý luồng đến (arrival flow
+management). Các công trình của ICAO và EUROCONTROL chỉ ra rằng CDO chỉ đạt
+hiệu quả cao khi ATC thực hiện các kỹ thuật sắp xếp trình tự và đo lường từ sớm, điều
+phối tốc độ nhằm giảm thiểu nhu cầu dẫn radar và bay bằng ở độ cao thấp. Ngoài ra
+nghiên cứu vai trò của AMAN và dự báo quỹ đạo bằng máy học để tối ưu hóa luồng
+đến.
+Các nghiên cứu mô phỏng tại các TMA lớn cho thấy việc sử dụng speed control
+thay cho radar vectoring, kết hợp với cung cấp thông tin distance-to-go, giúp phi công
+duy trì biên dạng hạ độ cao tối ưu trong FMS. Bên cạnh đó, các hệ thống hỗ trợ như
+Arrival Manager (AMAN) và công cụ dự báo quỹ đạo đóng vai trò quan trọng trong
+việc duy trì tính dự đoán của quỹ đạo bay, giúp giảm số lần ATC phải can thiệp:
+- Giảm khối lượng công việc: CDO giúp giảm số lượng huấn lệnh vô tuyến và sai
+lỗi nghe/nhắc lại. Hệ thống En Route AMAN có thể giảm số lượng huấn lệnh
+của kiểm soát viên (ATCO) tới 20% trong giờ cao điểm và giảm thời gian bay
+trung bình khoảng 25,6 giây.
+- Dự báo quỹ đạo (Trajectory Prediction): Các mô hình học máy có thể giải thích
+tới 63-83% sự biến thiên của thời gian đến giúp ATC xác định khoảng cách
+giãn cách ban đầu chính xác hơn. Các công cụ như Arrival Manager (AMAN)
+đóng vai trò thiết lập thứ tự và hỗ trợ ATCO đưa ra quyết định chiến lược thay
+vì can thiệp thủ công,.
+Hướng nghiên cứu này khẳng định CDO không chỉ là vấn đề kỹ thuật bay, mà
+là một bài toán quản lý luồng và phối hợp ATC ở cấp hệ thống.
+d) Nhóm nghiên cứu về thiết kế thủ tục và vùng trời
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+8
+
+=== PAGE 22 ===
+Báo cáo Đồ án môn học 1
+Một hướng nghiên cứu khác tập trung vào thiết kế thủ tục bay và cấu trúc vùng
+trời nhằm hỗ trợ quỹ đạo giảm độ cao liên tục. Các nghiên cứu trong nhóm này thường
+so sánh giữa closed-path và open-path CDO, đồng thời phân tích vai trò của các kỹ
+thuật như point merge hoặc path stretching trong việc cân bằng giữa duy trì CDO và
+bảo đảm phân cách trong TMA đông đúc.
+Kết quả chung cho thấy các thiết kế có tính dự đoán cao về quãng đường bay sẽ
+hỗ trợ FMS tính toán quỹ đạo tối ưu tốt hơn, đồng thời giảm số lần can thiệp chiến
+thuật của ATC. Điều này cho thấy hiệu quả của CDO không chỉ phụ thuộc vào tàu bay
+và tổ lái, mà còn phụ thuộc rất lớn vào chất lượng thiết kế thủ tục và tổ chức vùng trời.
+2.2.2. Phân tích các sân bay điển hình
+a) Kansai International Airport
+CDO là một phương thức tiếp cận trong hàng không cho phép máy bay hạ độ
+cao liên tục từ giai đoạn hành trình đến giai đoạn tiếp cận mà không cần các đoạn bay
+bằng trung gian. Phương thức này được ICAO và nhiều tổ chức hàng không quốc tế
+khuyến khích triển khai vì mang lại lợi ích rõ rệt về tiết kiệm nhiên liệu, giảm phát thải
+và hạn chế tiếng ồn cho khu vực xung quanh sân bay. Nghiên cứu tại sân bay quốc tế
+Kansai (KIX) của Nhật Bản được thực hiện nhằm đánh giá hiệu quả của CDO thông
+qua mô phỏng quỹ đạo bay bằng Fast-Time Simulator, đồng thời so sánh với phương
+pháp hạ độ cao truyền thống.
+Tại Kansai, bốn tuyến CDO được thiết kế cho đường băng 24 (RWY24 CDO
+Number 1 đến Number 4). Trong nghiên cứu này, tuyến RWY24 CDO Number 1 được
+lựa chọn phân tích vì có lưu lượng khai thác cao nhất. Kịch bản mô phỏng giả định
+máy bay bắt đầu từ waypoint MIDAI ở độ cao 39.000 ft và thực hiện hạ độ cao đến
+khoảng 4.000 ft trước khi vào giai đoạn tiếp cận cuối. Quá trình mô phỏng được thực
+hiện trong phạm vi 250 NM tính từ MAYAH. Máy bay tuân theo đường bay được
+công bố mà không có sự điều hướng vector từ kiểm soát không lưu. Điểm kết thúc mô
+phỏng được chọn tại IAF do sai số dự đoán quỹ đạo sau điểm này tương đối nhỏ.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+9
+
+=== PAGE 23 ===
+Báo cáo Đồ án môn học 1
+Hình II.2: Minh họa tuyến bay được sử dụng trong mô phỏng
+Nguồn: Toratani et al. (2017)
+Các điều kiện mô phỏng bao gồm độ cao ban đầu 39.000 ft, độ cao cuối 4.000
+ft, số Mach hành trình 0.79 và khối lượng máy bay khoảng 122.358 lbs. Ngoài ra, mô
+hình cũng xét đến ảnh hưởng của gió ở các độ cao khác nhau để đảm bảo tính thực tế
+của kết quả mô phỏng.
+Hình II.3: Minh họa kết quả mô phỏng của thí nghiệm
+Nguồn: Toratani et al. (2017)
+Kết quả mô phỏng cho thấy sự khác biệt rõ rệt giữa CDO và phương pháp hạ độ
+cao truyền thống. Trong phương pháp truyền thống, máy bay phải bắt đầu hạ độ cao
+sớm hơn để đáp ứng các ràng buộc độ cao tại các waypoint STORK và KARIN. Điều
+này khiến máy bay phải duy trì bay bằng tại các độ cao trung gian (29.000 ft tại
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+10
+
+=== PAGE 24 ===
+Báo cáo Đồ án môn học 1
+STORK và 16.000 ft tại KARIN) trước khi tiếp tục hạ độ cao. Các đoạn bay bằng này
+làm tăng lực đẩy động cơ và dẫn đến mức tiêu thụ nhiên liệu cao hơn.
+Ngược lại, trong phương thức CDO, máy bay duy trì quỹ đạo hạ độ cao liên tục
+từ độ cao hành trình xuống gần điểm tiếp cận mà không có các đoạn bay bằng. Nhờ
+đó, động cơ hoạt động ở mức lực đẩy tối thiểu trong phần lớn thời gian hạ độ cao. Biểu
+đồ mô phỏng cho thấy lưu lượng tiêu thụ nhiên liệu trong CDO luôn thấp và ổn định
+hơn so với phương pháp truyền thống, đặc biệt khi phương pháp truyền thống phải
+tăng lực đẩy để duy trì các đoạn bay bằng hoặc thay đổi độ dốc hạ độ cao.
+Sự khác biệt này thể hiện rõ trong kết quả của thí nghiệm. Thời gian bay khi sử
+dụng CDO là khoảng 2195 giây, trong khi phương pháp truyền thống là 2259 giây.
+Tổng lượng nhiên liệu tiêu thụ trong CDO là 1745.76 lbs, thấp hơn so với 1917.53 lbs
+của phương pháp truyền thống. Như vậy, CDO giúp giảm khoảng 171.77 lbs nhiên liệu
+cho mỗi chuyến bay trong kịch bản mô phỏng.
+Ngoài lợi ích về nhiên liệu, CDO còn góp phần đáng kể vào việc giảm tiếng ồn
+môi trường xung quanh sân bay. Trong phương pháp truyền thống, các đoạn bay bằng
+ở độ cao thấp buộc động cơ phải tăng lực đẩy, từ đó làm gia tăng tiếng ồn lan truyền
+xuống khu dân cư. Trong khi đó, CDO duy trì quỹ đạo giảm liên tục với lực đẩy thấp,
+giúp hạn chế các nguồn phát sinh tiếng ồn mạnh ở tầng khí quyển thấp. Các nghiên
+cứu của EUROCONTROL và ICAO tại nhiều sân bay lớn trên thế giới cho thấy CDO
+có thể giảm mức ồn trung bình từ 1–5 dB tại các khu vực dân cư gần sân bay, và trong
+một số trường hợp có thể đạt tới 7 dB ở khoảng cách 15–25 km từ điểm hạ cánh.
+Từ kết quả mô phỏng tại Kansai, có thể thấy rằng CDO không chỉ mang lại lợi
+ích kinh tế thông qua việc giảm tiêu thụ nhiên liệu và tối ưu thời gian bay, mà còn góp
+phần giảm phát thải và cải thiện môi trường âm thanh xung quanh sân bay. Điều này
+nhằm khẳng định vai trò quan trọng của CDO trong môi trường hàng không.
+Bảng 2.1: Tóm tắt lợi ích của CDO
+Lợi ích của CDO Kết quả trong nghiên Ý nghĩa trong khai thác hàng không
+cứu
+Tiết kiệm nhiên liệu CDO là 1745.76 lbs Giảm chi phí khai thác cho các hãng và
+Phương pháp truyền tăng hiệu quả kinh tế cho chuyến bay
+thống là 1917.53 lbs
+Tiết kiệm 171.77 lbs
+mỗi chuyến bay
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+11
+
+=== PAGE 25 ===
+Báo cáo Đồ án môn học 1
+Giảm thời gian bay CDO là 2195s Tăng hiệu quả khai thác, giảm thời gian
+Phương pháp truyền tiếp cận, nâng cao khả năng điều phối
+thống là 2259s luồng bay
+Giảm lực đẩy của Máy bay hạ độ cao liên Động cơ hoạt động ở mức thấp hơn,
+tục từ 39.000ft xuống giúp tối ưu hiệu suất bay
+động cơ trong quá
+4.000ft mà không có
+trình hạ độ cao
+đoạn bay bằng
+Giảm tiêu thụ nhiên FF duy trì mở mức độ Giảm tiêu thụ nhiên liệu cho toàn bộ
+thấp và ổn định hơn
+liệu tức thời (lbs/s) chuyến
+trong quá trình hạ độ cao
+Giảm tiếng ồn CDO hạn chế việc tăng Theo các nghiên cứu ICAO và
+lực đẩy ở độ cao thấp -
+EUROCONTROL, có thể giảm 1–5 dB,
+nguyên nhân chính gây
+thậm chí 7 dB tại các khu vực dân cư
+ra tiếng ồn lớn
+gần sân bay
+Giảm phát thải khí Do giảm nhiên liệu tiêu Giảm phát thải CO₂ và phát triển hàng
+thụ và hạn chế lực đẩy ở
+không bền vững
+mức cao
+Tối ưu quỹ đạo bay Quỹ đạo hạ độ cao được Giúp dự đoán chính xác hơn quỹ đạo và
+tính toán bởi FMS để
+thời gian đến của máy bay
+đảm bảo quỹ đạo tối ưu
+b) Ottawa Macdonald-Cartier International Airport
+Sự phát triển không ngừng của ngành hàng không dân dụng toàn cầu mang lại
+những thách thức to lớn về mặt kinh tế và môi trường, đặc biệt là trong bối cảnh giá
+nhiên liệu biến động mạnh và áp lực giảm thiểu khí thải nhà kính (GHG) ngày càng đè
+nặng lên các nhà khai thác. Tại Canada, Sân bay Quốc tế Ottawa Macdonald-Cartier
+(YOW) đóng vai trò là một cửa ngõ quan trọng, nơi các giải pháp tối ưu hóa chuyến
+bay như tiếp cận hạ cánh liên tục (Continuous Descent Approach - CDA) đang được
+nghiên cứu và triển khai nhằm cải thiện hiệu quả vận hành vượt xa các phương thức
+truyền thống. Việc tổng hợp các thông số kỹ thuật, dữ liệu mô phỏng và thực tế tại
+Ottawa để chứng minh rằng CDA không chỉ là một thay đổi về quy trình bay mà còn là
+một cuộc cách mạng về hiệu suất năng lượng và trách nhiệm môi trường.
+Dựa trên các nghiên cứu mô phỏng cho dòng máy bay Boeing 737-700NG tại
+sân bay Ottawa, các chuyên gia đã thiết lập hai kịch bản điển hình để so sánh hiệu quả
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+12
+
+=== PAGE 26 ===
+Báo cáo Đồ án môn học 1
+giữa CDA và hạ cánh truyền thống dưới điều kiện khí quyển tiêu chuẩn (ISA) và điều
+kiện không có gió.
+Hình II.4: Phương pháp tính toán lượng nhiên liệu tiêu hao và quãng đường bay dựa
+trên điều kiện ISA và điều kiện không có gió
+Nguồn: Specific Range Solutions Ltd. (2010)
+b.1) Nghiên cứu trường hợp tối ưu hóa CDA theo chiều dọc (Vertical Optimization)
+trên đường bay Toronto - Ottawa
+Kịch bản đầu tiên mô phỏng chuyến bay từ Toronto (YYZ) đến Ottawa (YOW)
+hạ cánh tại đường băng 07. Để hạ cánh xuống khu vực nhà ga của sân bay Ottawa có
+bốn tuyến đường hạ cánh tiêu chuẩn (STAR), bốn tuyến đường hạ cánh tiêu chuẩn sử
+dụng điều hướng khu vực (RNAV) theo Canada Air Pilot và năm phương pháp tiếp
+cận đường băng đã được công bố tóm tắt trong bảng sau:
+Bảng 2.2: Các tuyến đường và các phương pháp tiếp cận hạ cánh tiêu chuẩn của
+YOW
+Nguồn: Specific Range Solutions Ltd. (2010)
+STAR STAR (RNAV) Runway Approaches
+CYRIL EIGHT CAPITAL NINE NDB RWY 25
+LANRK THREE DEANS FOUR VOR RWY 14
+OTTAWA SIX MEECH SIX LOC (BC) RWY 25
+THURO ONE RIVER SIX ILS or NDB RWY 07
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+13
+
+=== PAGE 27 ===
+Báo cáo Đồ án môn học 1
+ILS or NDB RWY 32
+Trong phương thức tiếp cận truyền thống theo tuyến đường hạ cánh tiêu chuẩn
+STAR (Standard Terminal Arrival Route) thường sử dụng tuyến đường CAPITAL
+NINE STAR (RNAV) kết hợp với phương pháp tiếp cận ILS đến đường băng 07 yêu
+cầu máy bay hạ độ cao xuống 10.000 ft so với mực nước biển (ASL) tại điểm LANRK
+và tiếp tục bay 25,6 NM đến VISOL là điểm định vị đường tiếp cận cuối cùng (FACF),
+sau đó thực hiện một đoạn bay bằng khoảng 10,2 NM ở độ cao 3.000 ft so với mực
+nước biển cho đến khi gặp đường trượt hạ cánh (Glide Slope). Trong khi đó, phương
+thức CDA tối ưu hóa cho phép máy bay trì hoãn điểm TOD và hạ độ cao liên tục từ độ
+cao hành trình đến điểm VISOL, chỉ để lại khoảng 2,0 NM bay bằng để ổn định trước
+khi hạ cánh. Tổng khoảng cách từ điểm TOD đến khi chạm đất trên đường băng 07
+khoảng 104 hải lý, trước khi đạt đến VISOL có một đoạn bay ổn định ở độ cao 3.000 ft
+so với mực nước biển với khoảng cách xấp xỉ 10,3 hải lý.
+Hình II.5: Hạ cánh bình thường so với CDA tối ưu cho máy bay 737-700 xuống YOW
+(Runway 07), ISA không có gió
+Nguồn: Specific Range Solutions Ltd. (2010)
+Để đánh giá khả năng cải thiện, nghiên cứu đã mô phỏng hai quỹ đạo hạ cánh
+khác nhau bằng máy bay 737-700 nặng 135.700 lb, tốc độ bay khi hạ cánh và tiếp cận
+dựa trên danh sách kiểm tra của 737NG. Đường bay đầu tiên đóng vai trò là đường bay
+tham chiếu và là đường tiếp cận hạ cánh thông thường theo hệ thống STAR (RNAV)
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+14
+
+=== PAGE 28 ===
+Báo cáo Đồ án môn học 1
+với độ cao ổn định 10,3 hải lý ở độ cao 3.000 ft so với mực nước biển trước khi tiếp
+cận đường trượt ILS theo đường màu đỏ trong Hình II.5. Đường bay thứ hai được hiển
+thị màu xanh lá cây trong Hình II.5 là một phương pháp tiếp cận hạ cánh liên tục được
+tối ưu hóa, hạ độ cao trực tiếp xuống VISOL và duy trì độ cao ổn định ở 3.000 ft so
+với mực nước biển trong 2,0 NM trước khi tiếp cận ILS. Điều này có thể đạt được
+bằng cách sử dụng các chức năng RNAV và VNAV hiện có của máy bay và cho phép
+duy trì độ cao ổn định trong 2,0 NM trước khi tiếp cận mặt đất/mặt phẳng. Quy trình
+này không tuân thủ các quy trình kiểm soát không lưu hiện hành vì máy bay sẽ bay qua
+LANRK ở độ cao lớn hơn 10.000 ft so với mực nước biển, nhưng mục đích của đường
+bay này là để hạn chế việc duy trì độ cao ổn định trong quá trình hạ cánh. Trong toàn
+bộ quá trình CDA, động cơ nên được giữ ở chế độ không tải càng lâu càng tốt. Giai
+đoạn hạ xuống 10.000 ft được thực hiện với tỷ lệ lực nâng/lực cản tối ưu, còn từ
+10.000 ft xuống 3.000 ft vẫn duy trì chế độ không tải nhưng chịu giới hạn tốc độ 250
+KIAS nên hiệu quả khí động học giảm. Việc kéo dài thời gian bay ở cấu hình “sạch”,
+tức là chưa sử dụng cánh tà và càng giúp hạn chế lực cản và tránh phải tăng lực đẩy
+trong giai đoạn cuối. Vì vậy, CDA tối ưu hóa không chỉ rút ngắn đoạn bay bằng mà
+còn giúp giảm đáng kể nhiên liệu tiêu thụ, phát thải và tiếng ồn so với phương thức
+tiếp cận truyền thống.
+Bảng 2.3: Kết quả mô phỏng theo chiều dọc
+Nguồn: Specific Range Solutions Ltd. (2010)
+Độ cao so với mực nước biển (ASL) FL290 FL310 FL330
+(29.000 ft) (31.000 ft) (33.000 ft)
+Tổng quãng đường từ TOD đến chạm 92,1 98,0 103,9
+đất (NM)
+Nhiên liệu tiêu thụ – hạ cánh tiêu chuẩn 310,7 314,4 317,8
+(kg)
+Nhiên liệu tiêu thụ – CDA tối ưu (kg) 283,6 283,0 282,1
+Nhiên liệu tiết kiệm được (kg/chuyến) 27,1 31,4 35,7
+Tỷ lệ tiết kiệm nhiên liệu (%) 8,7% ≈ 10,0% 11,2%
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+15
+
+=== PAGE 29 ===
+Báo cáo Đồ án môn học 1
+Giảm phát thải CO₂/chuyến (kg) ≈ 84,7 98,1 111,5
+Giảm phát thải NOx/chuyến (kg) 0,03 0,04 ≈ 0,05
+Chi phí tiết kiệm được/chuyến (CAD, ≈ 47,6 55,14 ≈ 62,7
+Jet-A = 1,44 CAD/L)
+Nhiên liệu tiết kiệm được hàng năm ≈ 9,892 11,461 ≈ 13,031
+(kg)
+Giảm CO₂ hàng năm (kg) ≈ 30,916 35,818 ≈ 40,698
+Giảm NOx hàng năm (kg) 13,7 15,89 ≈ 18,1
+Chi phí tiết kiệm hàng năm (CAD) 17,374 20,125 ≈ 22,886
+Kết quả cho thấy độ cao hành trình càng lớn thì hiệu quả của CDA càng cao, do
+máy bay duy trì bay ở độ cao lớn lâu hơn và giảm thời gian bay ở độ cao thấp, từ đó
+giảm đáng kể nhiên liệu tiêu thụ, chi phí vận hành và phát thải CO₂.
+b.2) Nghiên cứu trường hợp tối ưu hóa CDA theo phương ngang (Lateral
+Optimization) trên đường bay Winnipeg - Ottawa
+Kịch bản thứ hai đánh giá tác động của việc rút ngắn quỹ đạo bay mặt đất
+(ground track) thông qua công nghệ RNAV/RNP kết hợp với CDA. Trên đường bay từ
+Winnipeg Richardson (YWG) đến Ottawa Macdonald-Cartier (YOW) bằng máy bay
+737-700, quá trình hạ cánh và tiếp cận từ hướng tây bắc bao gồm hạ độ cao xuống đài
+dẫn đường VOR YOW, tiếp theo là điều hướng đến điểm tham chiếu MODON và
+điểm định vị đường tiếp cận cuối cùng VISOL theo lộ trình MEECH SIX STAR
+RNAV, sau đó là tiếp cận ILS và hạ cánh trên đường băng 07. Việc tối ưu hóa bằng
+cách bay trực tiếp hơn có thể rút ngắn quỹ đạo khoảng 8,0 NM.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+16
+
+=== PAGE 30 ===
+Báo cáo Đồ án môn học 1
+Hình II.6: Đường bay trên mặt đất, quá trình hạ cánh và tiếp cận từ YWG đến YOW
+(Runway 07)
+Nguồn: Specific Range Solutions Ltd. (2010)
+Hình II.7: Độ cao bay, hạ độ cao và tiếp cận từ YWG đến YOW (Runway 07)
+Nguồn: Specific Range Solutions Ltd. (2010)
+Hình này thể hiện đồ thị độ cao cho các chuyến bay thực tế và chuyến tối ưu
+hóa. Đối với chuyến bay thực tế, khoảng cách từ điểm bắt đầu hạ cánh (TOD) đến khi
+chạm đất trên đường băng 07 là khoảng 161 hải lý (NM) với độ cao ổn định nhẹ ở
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+17
+
+=== PAGE 31 ===
+Báo cáo Đồ án môn học 1
+khoảng 10.000 ft so với mực nước biển (ASL) và 4.000 ft so với mực nước biển . Đối
+với chuyến bay tối ưu hóa không có gió và trong điều kiện ISA, khoảng cách từ TOD
+đến khi chạm đất là khoảng 112 hải lý (NM) với độ cao ổn định 2,0 hải lý ngay trước
+khi chạm đất (VISOL). Ảnh hưởng của gió xuôi chiều có thể giải thích thời điểm bắt
+đầu hạ cánh sớm hơn và đường bay hạ cánh dài hơn trong chuyến bay thực tế. Các
+thành phần gió xuôi chiều được ước tính là 49 kts ở độ cao 39.000 ft và 25 kts ở độ cao
+20.000 ft cho chuyến bay thực tế dựa trên tốc độ bay giả định. Hình dạng của đường
+bay thực tế dường như bị ảnh hưởng mạnh mẽ bởi gió ở tầng cao, đặc biệt khi so sánh
+với đường bay tối ưu theo tiêu chuẩn ISA khi không có gió. Gió ở tầng cao rõ ràng có
+ảnh hưởng quan trọng đến việc tính toán thời điểm bắt đầu hạ cánh (TOD).
+Bảng 2.4: Kết quả mô phỏng theo phương ngang
+Nguồn: Specific Range Solutions Ltd. (2010)
+Độ cao so với mực nước biển (ASL) FL370 FL390 FL410
+(37.000 ft) (39.000 ft) (41.000 ft)
+Quãng đường CDA thực tế (NM) 123,8 129,7 135,6
+Quãng đường CDA tối ưu (NM) 115,8 121,7 127,6
+Nhiên liệu tiêu thụ – CDA thực tế (kg) 367,1 366,0 365,1
+Nhiên liệu tiêu thụ – CDA tối ưu (kg) 324,1 327,0 329,6
+Nhiên liệu tiết kiệm được (kg/chuyến) 43,0 39,0 35,5
+Tỷ lệ tiết kiệm nhiên liệu (%) 11,7% ≈ 10,7% 9,7%
+Giảm phát thải CO₂/chuyến (kg) ≈ 134,4 ≈ 122,0 ≈ 111,0
+Giảm phát thải NOx/chuyến (kg) 0,54 0,49 ≈ 0,45
+Chi phí tiết kiệm được/chuyến (CAD, 75,5 ≈ 68,5 62,3
+Jet-A = 1,44 CAD/L)
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+18
+
+=== PAGE 32 ===
+Báo cáo Đồ án môn học 1
+Nhiên liệu tiết kiệm được hàng năm 15,695 14,235 ≈ 12,956
+(kg)
+Giảm CO₂ hàng năm (kg) 49,056 44,530 40,515
+Giảm NOx hàng năm (kg) 197,1 ≈ 179,0 ≈ 164,3
+Chi phí tiết kiệm hàng năm (CAD) ≈ 27,558 ≈ 25,003 ≈ 22,740
+Về khía cạnh tiếng ồn, case study tại Ottawa cung cấp thêm bằng chứng thực
+nghiệm thông qua chỉ số thời gian bay ở tầng thấp – một trong các proxy được ICAO
+khuyến nghị để đánh giá gián tiếp tác động âm thanh của phương thức tiếp cận. Trong
+kịch bản Vertical Optimization, CDA tối ưu hóa rút ngắn đáng kể đoạn bay bằng trước
+điểm VISOL từ 10,3 NM xuống còn 2,0 NM ở độ cao 3.000 ft – tức là máy bay đi qua
+vùng không phận nhạy cảm dưới 10.000 ft trong thời gian ngắn hơn và với lực đẩy
+động cơ thấp hơn. Tại kịch bản Lateral Optimization, quỹ đạo được rút ngắn 8,0 NM,
+trực tiếp thu hẹp hành lang bay qua khu vực đông dân cư. Hai kịch bản bổ trợ nhau cho
+thấy tối ưu hóa quỹ đạo theo cả chiều dọc lẫn phương ngang đều đồng thời mang lại
+lợi ích kép: tiết kiệm nhiên liệu và giảm thiểu phạm vi ảnh hưởng tiếng ồn – một đặc
+tính quan trọng của CDO mà các phương thức tiếp cận truyền thống không thể đạt
+được đồng thời.
+c) Kết luận
+Từ hai case study trên, có thể xác định ba điều kiện tiên quyết để CDO phát huy
+hiệu quả đồng thời trên cả ba nhóm KPI:
+Thứ nhất, về thiết kế thủ tục và vùng trời: cả hai sân bay đều áp dụng cấu trúc
+STAR/RNAV dạng closed-path với waypoint xác định rõ ràng, cho phép FMS tự tính
+toán quỹ đạo tối ưu mà không phụ thuộc vào sự can thiệp liên tục của ATC. Đây là nền
+tảng kỹ thuật không thể thiếu để duy trì profile hạ cao liên tục và đảm bảo tính dự đoán
+quỹ đạo.
+Thứ hai, về mật độ luồng đến: hiệu quả CDO tại cả Kansai lẫn Ottawa được ghi
+nhận chủ yếu trong điều kiện mật độ trung bình–thấp, nơi ATC có đủ dư địa để hạn
+chế radar vectoring và không phải can thiệp làm gián đoạn profile hạ cao. Ngược lại,
+trong điều kiện cao điểm, yêu cầu phân cách an toàn giữa các luồng đến dày đặc sẽ
+buộc ATC phải yêu cầu bay bằng hoặc cắt cao sớm, phá vỡ tính liên tục của CDO.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+19
+
+=== PAGE 33 ===
+Báo cáo Đồ án môn học 1
+Thứ ba, về năng lực phối hợp ATC – tổ lái: sự phối hợp chặt chẽ giữa kiểm soát
+không lưu và phi công thông qua thông tin distance-to-go, speed control và các công
+cụ hỗ trợ như AMAN là yếu tố quyết định duy trì profile CDO trong thực tế khai thác.
+Đối chiếu với bối cảnh Cảng HKQT Tân Sơn Nhất, điều kiện thứ nhất đang dần
+được hình thành thông qua lộ trình triển khai PBN/RNAV hiện có của Việt Nam; tuy
+nhiên, điều kiện thứ hai là thách thức lớn nhất khi Tân Sơn Nhất là một trong những
+sân bay có mật độ khai thác cao nhất khu vực, đặc biệt trong các khung giờ cao điểm.
+Điều này cho thấy việc áp dụng CDO đại trà trong mọi điều kiện khai thác tại Tân Sơn
+Nhất là không khả thi trong ngắn hạn. Thay vào đó, kinh nghiệm quốc tế gợi mở
+hướng tiếp cận phù hợp hơn là triển khai CDO có chọn lọc theo khung giờ thấp điểm
+hoặc theo nhóm luồng đến cụ thể, kết hợp với các công cụ quản lý luồng hiện đại như
+AMAN và Point Merge, nhằm từng bước nâng tỷ lệ CDO thành công mà không ảnh
+hưởng đến năng lực và an toàn khai thác tổng thể của sân bay.
+2.2.3. Kết luận rút ra từ nghiên cứu quốc tế
+Từ tổng quan các nghiên cứu và trường hợp điển hình ngoài nước, có thể rút ra
+một số nhận định chính. Thứ nhất, CDO nhìn chung mang lại lợi ích rõ rệt về hiệu quả
+năng lượng và thời gian tiếp cận nhờ giảm các đoạn bay bằng ở độ cao thấp. Thứ hai,
+lợi ích môi trường của CDO thể hiện thông qua xu hướng giảm phát thải và giảm tiếng
+ồn, đặc biệt khi tàu bay duy trì được quỹ đạo giảm độ cao liên tục với lực đẩy thấp.
+Thứ ba, hiệu quả của CDO phụ thuộc rất mạnh vào công tác tổ chức luồng đến, khả
+năng dự đoán quỹ đạo và mức độ hỗ trợ của ATC. Thứ tư, thiết kế thủ tục bay và vùng
+trời có vai trò nền tảng trong việc quyết định CDO có thể được duy trì ổn định hay
+không.
+Như vậy, nghiên cứu quốc tế cho thấy CDO không nên được nhìn nhận đơn
+thuần như một kỹ thuật hạ độ cao, mà là một giải pháp khai thác tổng hợp, đòi hỏi sự
+phối hợp đồng thời giữa tàu bay, thủ tục bay, tổ chức vùng trời và điều hành không
+lưu. Đây cũng là cơ sở quan trọng để xem xét khả năng áp dụng CDO trong điều kiện
+đặc thù của Tân Sơn Nhất.
+2.3 Các nghiên cứu trong nước
+2.3.1 Thực trạng hướng nghiên cứu và triển khai liên quan tại Việt Nam
+Hiện nay tại Việt Nam, các hướng nghiên cứu và triển khai trong lĩnh vực hiện
+đại hóa điều hành bay, chủ yếu tập trung vào những nội dung như triển khai PBN, áp
+dụng RNAV/RNP trong khu vực TMA. Việc thiết lập và áp dụng các biện pháp này
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+20
+
+=== PAGE 34 ===
+Báo cáo Đồ án môn học 1
+giúp tối ưu hóa cấu trúc vùng trời và quản lý luồng bay linh hoạt hơn, từ đó nhằm nâng
+cao năng lực khai thác và giảm ùn tắc. Đây chính là một nền tảng cực kỳ quan trọng, vì
+không có cấu trúc STAR dựa trên PBN chuẩn, việc thực hiện CDO sẽ gần như không
+thể khả thi về mặt kỹ thuật điều hành. Tại Việt Nam, các nghiên cứu và triển khai hiện
+nay tập trung nhiều vào PBN vì đây là nền tảng hiện đại hóa quản lý không lưu dễ
+chuẩn hóa, dễ thiết kế thủ tục và có thể áp dụng đồng bộ để nâng cao an toàn, tính dự
+đoán và năng lực khai thác.
+Trong khi đó, nhìn chung tại Việt Nam, mặc dù thuật ngữ CDO đã xuất hiện
+trong các tài liệu định hướng Cục Hàng không và Tổng công ty Quản lý bay Việt Nam
+nhưng thực trạng triển khai vẫn còn những khoảng trống đáng kể, CDO chỉ mới được
+trao đổi chuyên môn ở mức khái niệm, định hướng về triển khai trên lý thuyết, chưa
+được phát triển thành các nghiên cứu chuyên sâu có hệ thống. Hiện tại, có rất ít các
+nghiên cứu hoặc báo cáo chính thức công bố số liệu đánh giá chi tiết dựa trên một bộ
+KPI cụ thể, ví dụ như lượng nhiên liệu thực tế tiết kiệm được trên mỗi chuyến bay hay
+số phút giảm thiểu tiếng ồn, số lần level-off…cũng như chưa có nhiều nghiên cứu đối
+chiếu giữa CDO và phương thức tiếp cận step-down trong điều kiện khai thác mật độ
+cao. Ngoài ra, tại các sân bay có mật độ quá tải như Tân Sơn Nhất, việc ưu tiên phân
+cách an toàn giữa các luồng tàu bay thường khiến ATC phải yêu cầu máy bay bay
+bằng hoặc cắt độ cao sớm, làm ngắt quãng profile CDO lý tưởng làm giảm hiệu quả
+của phương pháp. Những khoảng trống này cho thấy sự cần thiết của việc xây dựng
+một khung đánh giá thống nhất và có thể áp dụng trong điều kiện Việt Nam, làm cơ sở
+rút ra các điều kiện triển khai CDO hiệu quả và liên hệ khả năng áp dụng tại các sân
+bay có đặc thù phức tạp như Tân Sơn Nhất.
+2.3.2 Khoảng trống và hướng tiếp cận của đồ án
+Từ tổng quan các nghiên cứu ngoài nước và thực trạng trong nước, có thể nhận
+diện một số khoảng trống chính. Thứ nhất, tại Việt Nam hiện chưa có nhiều nghiên
+cứu đánh giá mức độ liên tục của quỹ đạo hạ độ cao trong điều kiện khai thác mật độ
+cao. Thứ hai, vẫn thiếu một bộ chỉ tiêu gọn và đủ rõ để so sánh giữa CDO và SDA
+dưới góc độ quản lý hoạt động bay. Thứ ba, các tài liệu trong nước chủ yếu tập trung
+vào PBN/RNAV/RNP và thiết kế thủ tục, trong khi các nghiên cứu đối chiếu trực tiếp
+giữa CDO và phương thức tiếp cận truyền thống trong bối cảnh khai thác thực tế còn
+ít. Thứ tư, chưa có nhiều nghiên cứu liên hệ cụ thể giữa điều kiện triển khai CDO trên
+thế giới với bối cảnh khai thác đặc thù tại Tân Sơn Nhất.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+21
+
+=== PAGE 35 ===
+Báo cáo Đồ án môn học 1
+Từ những khoảng trống trên, đồ án lựa chọn hướng tiếp cận là xây dựng một
+khung đánh giá tương đối gọn, kết hợp tổng quan tài liệu, phân tích trường hợp điển
+hình và mô phỏng đối chiếu giữa CDO và SDA cho A320 tại Tân Sơn Nhất. Cách tiếp
+cận này nhằm tạo ra một nền tảng đánh giá ban đầu có thể sử dụng để liên hệ khả năng
+áp dụng CDO trong điều kiện khai thác của Việt Nam.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+22
+
+=== PAGE 36 ===
+Báo cáo Đồ án môn học 1
+CHƯƠNG 3 CƠ SỞ LÝ LUẬN VỀ PHƯƠNG THỨC HẠ
+CÁNH LIÊN TỤC
+3.1 Tìm hiểu về CDO
+3.1.1 Định nghĩa CDO
+CDO được định nghĩa là một kỹ thuật vận hành tàu bay được hỗ trợ bởi thiết kế
+airspace và các quy trình cho phép tàu bay thực hiện một quỹ đạo bay tối ưu, phù hợp
+với hiệu suất của tàu bay đó. Trong quá trình này tàu bay sẽ hạ độ cao liên tục từ điểm
+bắt đầu giảm độ cao - Top of Descent đến điểm đầu tiếp cận FAF hoặc FAP trong đó
+máy bay duy trì cấu hình khí động học hiệu quả, lực đẩy tối thiểu và giảm tối đa việc
+bay ngang hoặc giữ độ cao trung gian.
+Hình III.1: Minh họa bước giảm độ cao thông thường và giảm độ cao theo CDO
+Nguồn: Federal Aviation Administration (2011)
+Đây cũng là một kỹ thuật khai thác bay được hỗ trợ bởi thiết kế phù hợp của
+vùng trời và phương thức bay kết hợp với các huấn lệnh thích hợp từ kiểm soát viên
+không lưu. Kỹ thuật này cho phép thực hiện một hồ sơ bay được tối ưu theo khả năng
+khai thác của tàu bay cùng với lực đẩy của động cơ thấp, cấu hình lực cản thấp, qua đó
+giảm mức tiêu thụ nhiên liệu và lượng phát thải trong giai đoạn hạ độ cao. Hồ sơ thẳng
+đứng tối ưu có dạng một quỹ đạo hạ độ cao liên tục, với số đoạn bay bằng tối thiểu, chỉ
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+23
+
+=== PAGE 37 ===
+Báo cáo Đồ án môn học 1
+áp dụng khi cần thiết giảm tốc, thiết lập cấu hình tàu bay hoặc để tiếp cận theo hệ
+thống dẫn đường hạ cánh.
+Mục tiêu chính: tối thiểu hóa lực đẩy, tối thiểu hóa các đoạn bay bằng, tối ưu
+hóa quản lý năng lượng tổng thể:
+- Tối thiểu hóa lực đẩy: CDO cho phép máy bay hạ độ cao từ TOD đến giai đoạn
+tiếp cận cuối với lực đẩy gần như ở chế độ idle, giữ cấu hình khí động học ở
+trạng thái chưa thả càng và flap càng lâu càng tốt. Điều này giúp giảm tiêu thụ
+nhiên liệu, giảm phát thải CO₂/NOx và giảm tiếng ồn dưới đường bay.
+- Tối thiểu hóa các đoạn bay bằng: CDO duy trì quỹ đạo hạ liên tục, chỉ cho phép
+bay bằng khi cần thiết (giảm tốc, thiết lập cấu hình, hoặc theo yêu cầu ATC).
+Việc giảm các đoạn bay bằng giúp tránh tăng thrust không cần thiết, tiết kiệm
+năng lượng và giảm tiếng ồn mặt đất.
+- Tối ưu hóa năng lượng: FMS sử dụng dữ liệu gió, nhiệt độ và trọng lượng máy
+bay để tính toán quỹ đạo hạ tối ưu, chuyển đổi dần thế năng thành động năng.
+Điều này giúp duy trì tốc độ ổn định, hạn chế dùng phanh khí hoặc tăng thrust,
+đồng thời làm quỹ đạo bay dễ dự báo hơn cho phi công và ATC, góp phần nâng
+cao an toàn bay.Đặc điểm của hệ thống CDO
+Phân biệt CDO, CDA, OPD:
+- CDO (Continuous Descent Operations): Là một khái niệm vận hành tổng thể
+bao quát từ thiết kế không phận, phương thức bay đến kỹ thuật điều hành của
+ATC và phi công. Sự phối hợp giữa Mặt đất (ATC) và Tàu bay để duy trì hạ độ
+cao liên tục.
+- CDA (Continuous Descent Arrival): Là một quy trình/thủ tục cụ thể. Thường
+chỉ giới hạn trong giai đoạn tiếp cận tại một sân bay cụ thể. Giảm thiểu các
+đoạn bay bằng để giảm tiếng ồn ở độ cao thấp.
+- OPD (Optimized Profile Descent): Là một biên dạng bay được tối ưu hóa. Tập
+trung vào tính toán kỹ thuật của hệ thống FMS để đạt được đường hạ cánh xuôi
+nhất có thể. Tối ưu hóa năng lượng dựa trên hiệu suất thực tế của từng loại tàu
+bay.
+3.1.2 Đặc điểm của phương thức CDO
+Duy trì độ dốc hạ độ cao đều đặn và tối ưu: nhờ vào năng lực lập hồ sơ bay
+VNAV của hệ thống FMS trên máy bay hiện đại. Khác với phương thức hạ độ cao
+truyền thống vốn yêu cầu phi công thực hiện nhiều bước "giữ độ cao" ở các mức trung
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+24
+
+=== PAGE 38 ===
+Báo cáo Đồ án môn học 1
+gian, gây tiêu hao nhiên liệu do phải tăng và giảm lực đẩy nhiều lần, CDO cho phép
+máy bay hạ đều từ TOD đến FAF với lực đẩy ở chế độ "idle", vừa tiết kiệm nhiên liệu,
+vừa giảm mài mòn động cơ. ICAO nhấn mạnh rằng “CDO nên được thiết kế để có thể
+thực hiện bằng lực đẩy không tải và không có các đoạn bay bằng bất kỳ khi nào có
+thể”. Ngoài ra, quỹ đạo CDO không phải là đường hình học cố định, mà được xây
+dựng dựa trên: hiệu suất tàu bay, khối lượng, gió, điều kiện khí tượng, giới hạn khai
+thác của động cơ và cấu hình. Vì vậy, CDO được xem là một hệ thống quản lý năng
+lượng và quỹ đạo, chứ không đơn thuần là việc bay xuống liên tục.
+Thiết kế phương thức đến tiêu chuẩn (STAR): phải phù hợp với khả năng hạ độ
+cao liên tục của máy bay. Cụ thể, STAR cần hạn chế tối đa số điểm đổi hướng và nên
+sử dụng các đoạn tuyến có mã hóa linh hoạt như TF (Track to Fix) hoặc RF (Radius to
+Fix), đặc biệt trong những khu vực không phận có hạn chế hoặc có địa hình phức tạp.
+Theo loại hình khai thác, STAR có thể được chia thành ba dạng chính: closed-path
+CDO (toàn tuyến được lập trình đến FAF), open-path CDO (phi công được dẫn hướng
+bằng vector trong đoạn cuối) và hybrid (kết hợp lập trình và dẫn hướng từ ATC). Thiết
+kế càng ổn định thì mức độ tiết kiệm nhiên liệu và giảm tải cho tổ lái càng cao.
+Kiểm soát tốc độ trong quá trình hạ độ cao: Máy bay sử dụng dữ liệu khoảng
+cách còn lại đến đường băng (Distance to Go) để duy trì tốc độ ổn định, nhờ đó tránh
+được các thao tác sử dụng lực đẩy hoặc phanh khí động, làm giảm tiêu hao năng lượng
+không cần thiết. CDO vì thế không chỉ là một cấu trúc đường bay, mà còn là sự tối ưu
+hóa tổng thể năng lượng trong khai thác bay, đồng thời hỗ trợ điều phối luồng đến hiệu
+quả hơn khi kết hợp với các công cụ như AMAN - Arrival Manager hoặc 4D
+Trajectory-based Management.
+3.1.3 So sánh CDO với phương thức hạ cánh truyền thống
+a) Step-down descent (SDA):
+Quỹ đạo tiếp cận bậc thang (step-down descent) là phương thức hạ cánh truyền
+thống, trong đó máy bay giảm độ cao theo từng bậc rời rạc, xen kẽ bởi các đoạn bay
+bằng nhằm đáp ứng yêu cầu phân cách và điều hành bay.
+Đặc điểm: Step-down Descent (hay còn gọi là "Dive and Drive") kỹ thuật hạ độ
+cao theo từng phân đoạn thường được áp dụng trong các phương thức tiếp cận không
+chính xác như VOR hoặc NDB. Đặc trưng của phương thức này là phi công sẽ chủ
+động cho máy bay hạ độ cao nhanh chóng ngay sau khi vượt qua một điểm mốc quy
+định cho đến khi đạt tới độ cao tối thiểu cho phép của phân đoạn đó. Tại đây, thay vì
+tiếp tục đi xuống, máy bay sẽ duy trì trạng thái bay bằng dọc theo độ cao hạ cánh tối
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+25
+
+=== PAGE 39 ===
+Báo cáo Đồ án môn học 1
+thiểu để tìm kiếm đường băng. Quá trình "xuống nhanh rồi bay bằng" này tạo thành
+một quỹ đạo hình bậc thang cho đến khi phi công nhìn thấy môi trường đường băng
+hoặc đạt đến điểm tiếp cận hụt. Quỹ đạo bậc thang có ưu điểm về mặt điều hành
+không lưu, do ATC dễ dàng kiểm soát độ cao và tốc độ của từng máy bay thông qua
+các mốc ràng buộc rõ ràng.
+Nhược điểm: kỹ thuật này tạo ra khối lượng công việc cực lớn cho phi hành
+đoàn trong giai đoạn nhạy cảm của chuyến bay. Việc liên tục thay đổi cấu hình máy
+bay từ hạ độ cao sang bay bằng ở cao độ thấp khiến phi công dễ bị mất tập trung, làm
+tăng nguy cơ va chạm địa hình và khó duy trì một sự tiếp cận ổn định. Ngoài ra, việc
+bay bằng ở độ cao thấp với công suất động cơ lớn không chỉ gây tiêu tốn nhiên liệu và
+tiếng ồn cho khu vực dân cư, mà còn khiến máy bay dễ rơi vào tình trạng quá cao hoặc
+quá nhanh khi bắt đầu hạ cánh thực tế, dẫn đến nguy cơ chạy quá đường băng hoặc hạ
+cánh cứng. Tuy nhiên, quỹ đạo bậc thang lại có ưu điểm về mặt điều hành không lưu,
+do ATC dễ dàng kiểm soát độ cao và tốc độ của từng máy bay thông qua các mốc ràng
+buộc rõ ràng.
+b) CDO (Continuous Descent Operations)
+Ngược lại, quỹ đạo CDO cho phép máy bay hạ độ cao một cách liên tục, với rất
+ít hoặc không có đoạn bay bằng. Điều này giúp hạn chế việc thay đổi lực đẩy động cơ
+và giảm số lần điều chỉnh cấu hình bay. Về mặt hình học, quỹ đạo CDO có dạng một
+đường dốc mượt, trong khi quỹ đạo bậc thang có dạng đường gấp khúc. Về mặt khai
+thác, CDO giúp máy bay duy trì ở độ cao lớn hơn trong phần lớn giai đoạn tiếp cận,
+góp phần giảm tiếng ồn tại mặt đất.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+26
+
+=== PAGE 40 ===
+Báo cáo Đồ án môn học 1
+Hình III.2: So sánh quỹ đạo tiếp cận bậc thang và quỹ đạo hạ cánh liên tục (CDO)
+Nguồn: McCollum et al. (2010)
+- Ưu điểm CDO đem lại:
+• Sử dụng không phận và tuyến đường đến hiệu quả hơn: CDO giúp cải thiện
+hiệu quả sử dụng không phận thông qua việc loại bỏ các đoạn bay ngang
+không cần thiết và rút ngắn quãng đường tiếp cận. Cấu trúc tuyến STAR
+được thiết kế tối ưu giúp quản lý lưu lượng đến hiệu quả. Nhờ đó, không
+phận được tổ chức hợp lý, giảm xung đột, tăng lưu lượng và bảo đảm an
+toàn điều hành hơn.
+Hình III.3: Mô tả sự khác nhau giữa phương thức hạ cánh truyền thống với phương
+thức CDO
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+27
+
+=== PAGE 41 ===
+Báo cáo Đồ án môn học 1
+• CDO tạo ra quỹ đạo hạ cánh liên tục và ổn định, được lập trình trong FMS,
+giúp phi công duy trì cấu hình bay ổn định từ TOD đến FAF. Việc hạn chế
+thay đổi tốc độ, hướng bay và loại bỏ các đoạn chuyển tiếp không cần thiết
+tăng độ an toàn khi tiếp cận, đặc biệt trong điều kiện thời tiết xấu. Đồng
+thời, quỹ đạo bay nhất quán cũng giúp ATC quản lý luồng tàu bay hiệu quả
+hơn với ít can thiệp hơn.
+So với phương thức hạ cánh truyền thống, quỹ đạo của SDA thường có dạng
+bậc thang với các đoạn bay bằng xen kẽ, làm phát sinh thêm nhu cầu điều chỉnh lực
+đẩy và quản lý năng lượng. Trong khi đó, CDO hướng tới một quỹ đạo liên tục và ổn
+định hơn, qua đó tối ưu hóa quá trình chuyển hóa thế năng thành động năng trong giai
+đoạn tiếp cận.
+Hình III.4: Mô tả giữa quỹ đạo bay theo phương thức hạ cánh truyền thống và phương
+thức CDO
+Nguồn: Alharbi (2022)
+Việc tối ưu hóa không phận và duy trì quỹ đạo nhất quán trong phương thức
+CDO mang lại lợi ích kép về mặt thời gian thông qua việc rút ngắn quãng đường bay
+thực tế và duy trì True Airspeed (tốc độ không khí thực) cao ở tầng cao lâu hơn trước
+khi hạ cánh. Việc loại bỏ các đoạn bay bằng, zigzag và các biến động tốc độ đột ngột,
+CDO thiết lập một hồ sơ bay dễ dự báo hơn cho hệ thống FMS, giúp cho các công cụ
+quản lý luồng tại mặt đất sắp xếp thứ tự hạ cánh chính xác hơn, góp phần giảm đáng kể
+các khoảng thời gian bay chờ không cần thiết. Ngoài ra, còn làm giảm tình trạng chậm
+chuyến dây chuyền, đảm bảo an toàn điều hành hơn đồng thời nâng cao hiệu suất khai
+thác mạng lưới bay.
+• CDO rút ngắn quãng đường bay và duy trì TAS cao ở tầng cao, tạo quỹ đạo
+ổn định và dễ dự báo, giúp FMS và hệ thống quản lý luồng sắp xếp hạ cánh
+chính xác hơn, giảm bay chờ và hạn chế chậm chuyến.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+28
+
+=== PAGE 42 ===
+Báo cáo Đồ án môn học 1
+• Giảm khối lượng công việc của phi công: Nhờ quỹ đạo hạ cánh được tự
+động hóa qua FMS, phi công chủ yếu giám sát thay vì phải liên tục điều
+chỉnh độ cao và tốc độ như phương thức hạ truyền thống.
+• Tiết kiệm chi phí và lợi ích môi trường: CDO duy trì lực đẩy động cơ thấp
+trong phần lớn quá trình hạ, giúp giảm tiêu thụ nhiên liệu, chi phí khai thác
+và phát thải CO₂, NOₓ.
+Bảng 3.1: Tiêu chí so sánh giữa SDA và CDO
+Tiêu chí SDA CDO
+Quỹ đạo Dạng bậc thang, thay đổi Dạng một đường dốc mượt.
+độ cao và bay bằng xen kẽ. Đường cong tối ưu nối thẳng từ
+Tạo ra nhiều điểm gãy quỹ TOD đến điểm tiếp cận chót.
+đạo
+Năng lượng Năng lượng bị triệt tiêu, Năng lượng được tối ưu hơn.
+phải dùng speedbrakes để Thế năng được chuyển hóa thành
+giảm độ cao rồi lại tăng ga động năng một cách tự nhiên nhờ
+để duy trì bay bằng. trọng lực.
+Điều hành - ATC phải can thiệp liên ATC ít can thiệp vô tuyến, do
+ATC tục thông qua các huấn máy bay tự vận hành theo hồ sơ
+lệnh về độ cao và tốc độ. bay đã lập trình sẵn.
+Nhiên liệu Tiêu hao nhiều do động cơ Tiết kiệm đáng kể do động cơ
+phải tăng công suất trong duy trì ở chế độ “Idle Thrust”
+các đoạn bay bằng. suốt quá trình hạ.
+Thời gian Kéo dài hơn do các đoạn Tối ưu hóa thời gian bay nhờ
+bay bay bằng và điều chỉnh đường bay trực tiếp và ổn định
+giãn cách bằng thủ công. hơn.
+Tiếng ồn Đồ ồn cao do thay đổi công Giảm thiểu tiếng ồn ở khả năng
+suất động cơ và sử dụng đáng kể vì động cơ hoạt động ở
+các thiết bị tạo lực cản. mức thấp nhất và máy bay ở độ
+cao lớn lâu hơn.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+29
+
+=== PAGE 43 ===
+Báo cáo Đồ án môn học 1
+Từ sự so sánh trên có thể thấy điểm khác biệt cốt lõi giữa SDA và CDO không
+chỉ nằm ở hình dạng quỹ đạo, mà còn nằm ở cách quản lý năng lượng của tàu bay
+trong giai đoạn tiếp cận. Nếu SDA làm xuất hiện nhiều đoạn bay bằng, kéo theo nhu
+cầu tăng lực đẩy và điều chỉnh liên tục, thì CDO hướng tới việc chuyển hóa thế năng
+thành động năng một cách liên tục và có kiểm soát. Chính khác biệt này là cơ sở để đồ
+án lựa chọn các chỉ tiêu như quãng đường hạ, thời gian hạ, trạng thái lực đẩy và nhiên
+liệu tiêu thụ để đánh giá hiệu quả ở Chương 4.
+3.2 Cơ sở kỹ thuật, thiết kế quỹ đạo, khả năng của CDO
+3.2.1 Quỹ đạo CDO
+a) Các giai đoạn điển hình của quỹ đạo CDO
+Một quỹ đạo CDO điển hình có thể được chia thành các giai đoạn sau:
+- Giai đoạn bắt đầu hạ cánh (Top of Descent – TOD): Đây là điểm mà máy bay
+rời khỏi độ cao hành trình và bắt đầu quá trình hạ. TOD thường được tính toán
+bởi hệ thống quản lý bay (FMS) dựa trên quỹ đạo tiếp cận dự kiến, các ràng
+buộc độ cao – tốc độ, điều kiện khí tượng (đặc biệt là gió) và trạng thái khai
+thác của tàu bay. Việc xác định chính xác TOD có ý nghĩa quan trọng nhằm
+đảm bảo máy bay có đủ khoảng cách để thực hiện hạ liên tục mà không cần
+tăng lực đẩy.
+- Giai đoạn hạ liên tục (Continuous Descent Segment): Sau TOD, máy bay hạ độ
+cao liên tục theo một quỹ đạo dốc tương đối ổn định. Trong giai đoạn này, các
+đoạn bay bằng được loại bỏ hoặc giảm thiểu tối đa. Động cơ hoạt động ở mức
+lực đẩy thấp, trong khi việc điều chỉnh tốc độ và độ cao chủ yếu dựa trên quản
+lý năng lượng của máy bay.
+- Giai đoạn giảm tốc và cấu hình (Deceleration and Configuration Segment): Ở
+một số phương thức CDO, đặc biệt là các STAR, tồn tại một đoạn ngắn cho
+phép máy bay giảm tốc và thay đổi cấu hình (flaps, landing gear) trước khi vào
+tiếp cận cuối. Đoạn này vẫn được thiết kế sao cho hạn chế tối đa việc bay bằng.
+- Giai đoạn tiếp cận cuối (Final Approach Segment): Máy bay ổn định trên trục
+tiếp cận cuối và kết nối với phương thức tiếp cận chính xác hoặc không chính
+xác. Tại đây, quỹ đạo CDO kết thúc và máy bay chuyển sang cấu hình tiếp cận
+chuẩn để hạ cánh an toàn.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+30
+
+=== PAGE 44 ===
+Báo cáo Đồ án môn học 1
+Hình III.5: Minh họa các giai đoạn điển hình của quỹ đạo hạ cánh liên tục (CDO)
+b) Đặc điểm hình học và động lực học của quỹ đạo CDO
+Về mặt hình học, quỹ đạo CDO có dạng một đường dốc liên tục từ TOD đến
+FAF/FAP, không bao gồm các đoạn bay bằng trung gian như trong phương thức hạ
+cánh truyền thống. Góc hạ điển hình thường nằm trong khoảng 2,5°–3,2°, tương đương
+với độ giảm cao khoảng 300–350 ft/NM. Tuy nhiên, góc hạ này không cố định mà có
+thể thay đổi tùy theo loại tàu bay, khối lượng cất hạ cánh thực tế, điều kiện khí tượng
+và thiết kế phương thức tiếp cận tại sân bay dự định hạ cánh.
+Đặc điểm nổi bật của quỹ đạo CDO là việc máy bay duy trì độ cao lớn hơn so
+với quỹ đạo hạ bậc thang trong phần lớn giai đoạn tiếp cận. Điều này làm tăng khoảng
+cách giữa máy bay và mặt đất, góp phần giảm mức ồn tại các khu vực dân cư xung
+quanh sân bay.
+Xét về động lực học trong khai thác, CDO dựa trên nguyên lý quản lý năng
+lượng của máy bay. Trong điều kiện lý tưởng, tàu bay có xu hướng thực hiện quá trình
+hạ với lực đẩy động cơ ở mức thấp, trong đó sự giảm độ cao được chuyển hóa thành
+động năng hoặc được tiêu tán thông qua lực cản khí động. Hệ thống VNAV trong FMS
+sẽ đóng vai trò then chốt trong việc tính toán và dẫn đường theo quỹ đạo thẳng đứng
+tối ưu, đảm bảo máy bay đạt được các yêu cầu độ cao và tốc độ đã công bố.
+Việc duy trì lực đẩy thấp trong phần lớn quá trình hạ cũng giúp giảm đáng kể
+tiêu thụ nhiên liệu, giảm phát thải khí và đồng thời tạo ra quỹ đạo bay ổn định, dễ dự
+đoán hơn đối với tổ lái và kiểm soát viên không lưu.
+3.2.2 Điều kiện kỹ thuật và trang bị để thực hiện CDO
+3.2.2.1 Hệ thống dẫn đường và trang bị cần thiết để thực hiện CDO
+a) Trang bị trên buồng lái
+Việc thực hiện hiệu quả CDO phụ thuộc lớn vào mức độ trang bị kỹ thuật của
+tàu bay, đặc biệt là các hệ thống dẫn đường và quản lý bay trong buồng lái. Trung tâm
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+31
+
+=== PAGE 45 ===
+Báo cáo Đồ án môn học 1
+của quá trình này là hệ thống quản lý bay (FMS), cho phép tổ lái thiết lập kế hoạch quỹ
+đạo bay tối ưu từ giai đoạn hành trình đến tiếp cận cuối.
+Chức năng dẫn đường theo phương thẳng đứng (VNAV) của FMS đóng vai trò
+then chốt trong CDO, giúp tính toán điểm TOD, góc hạ phù hợp và duy trì quỹ đạo hạ
+liên tục trong điều kiện thay đổi về gió, trọng lượng và cấu hình tàu bay. Khi kết hợp
+với hệ thống lái tự động và thiết bị định hướng,VNAV giúp giảm sai lệch quỹ đạo do
+thao tác thủ công và nâng cao độ ổn định của quá trình hạ cánh.
+Ngoài ra, khả năng RNAV và RNP của tàu bay cũng cho phép máy bay bám sát
+quỹ đạo phương ngang đã được thiết kế trước, tạo điều kiện thuận lợi cho việc kết hợp
+quỹ đạo ngang và quỹ đạo đứng trong CDO. Các trang bị này góp phần tăng tính dự
+đoán của quỹ đạo bay, hỗ trợ ATC trong việc sắp xếp và phân cách tàu bay đến.
+Để phi công giám sát được quỹ đạo CDO, trong buồng lái cũng cần phải có hệ
+thống EFIS bao gồm màn hình PFD và ND. Chỉ báo lệch dọc cũng là một yếu tố quan
+trọng, nó được xem là " một thước đo" trên màn hình PFD giúp phi công biết tàu bay
+đang nằm trên, dưới hay đúng quỹ đạo CDO đã tính toán.
+Các trang thiết bị khác như: máy đo độ cao khí áp, giúp cung cấp dữ liệu cho
+tính năng Baro-VNAV cho phép tàu bay tính toán quỹ đạo dọc dựa trên áp suất khí
+quyển, và hệ thống Autothrottle (Hệ thống ga tự động), giúp duy trì tốc độ tối ưu và
+đưa động cơ về chế độ Idle một cách mượt mà suốt quá trình hạ độ cao.
+b) Trang bị dưới mặt đất
+Để thực hiện CDO, kiểm soát viên không lưu cần biết chính xác vị trí và dự
+định của tàu bay để duy trì phân cách an toàn mà không cần can thiệp quá nhiều bằng
+lời nói. Do đó, cần phải trang bị các hệ thống giám sát không lưu như: radar thứ cấp
+(SSR) hoặc ADS-B, với mục đích cung cấp dữ liệu vị trí, độ cao và tốc độ tức thời của
+tàu bay với độ chính xác cao; hệ thống xử lý dữ liệu radar giúp ATC dự báo được quỹ
+đạo bay của tàu bay trong vài phút tới để đảm bảo không có xung đột khi tàu bay đang
+tự động hạ độ cao.
+Việc thiết kế phương thức bay (PBN Procedures) cũng là một phần không thể
+thiếu dưới mặt đất. Áp dụng sơ đồ STAR dựa trên PBN, các tuyến đường đến phải
+được thiết kế dựa trên tính năng dẫn đường RNAV1 và RNP1. Các sơ đồ này sẽ thể
+hiện các điểm waypoints và đi kèm với các hạn chế về độ cao cũng như tốc độ.
+Tại các sân bay mật độ cao, ATC cần các phần mềm hỗ trợ để sắp xếp luồng
+bay mà không phá vỡ biên dạng CDO của tàu bay như hệ thống AMAN, AMAN tính
+toán trình tự hạ cánh tối ưu và thông báo cho phi công tốc độ cần thiết từ rất sớm (ngay
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+32
+
+=== PAGE 46 ===
+Báo cáo Đồ án môn học 1
+khi còn ở giai đoạn bay bằng), giúp tàu bay bắt đầu CDO đúng thời điểm để không
+phải bay chờ.
+Hệ thống thông tin liên lạc dữ liệu CPDLC cũng quan trọng vì nó cho phép
+ATC gửi các huấn lệnh về lộ trình và mực bay trực tiếp vào hệ thống FMS của tàu bay
+thông qua dữ liệu số. Điều này giúp duy trì sự nhất quán và giảm tải cho băng tần vô
+tuyến.
+CDO sẽ phụ thuộc rất nhiều vào gió và nhiệt độ nên các hệ thống quan trắc khí
+tượng tiên tiến và hệ thống dự báo tại các tầng cao sẽ cung cấp dữ liệu gió chính xác
+theo từng mực độ cao để phi công nhập vào FMS, giúp máy tính tàu bay tính toán
+điểm TOD chính xác nhất.
+3.2.2.2 Liên hệ với dẫn đường dựa trên tính năng (PBN)
+Phương thức hạ cánh liên tục có mối liên hệ chặt chẽ với khái niệm dẫn đường
+dựa trên tính năng (Performance-Based Navigation – PBN). Thay vì phụ thuộc vào các
+đài dẫn đường mặt đất, PBN tập trung vào khả năng dẫn đường thực tế của tàu bay,
+cho phép thiết kế các phương thức bay linh hoạt và chính xác hơn.
+Đối với CDO, các STAR RNAV hoặc RNP được thiết kế theo PBN cung cấp
+quỹ đạo phương ngang xác định rõ ràng, đồng thời cho phép xây dựng các kế hoạch độ
+cao phù hợp cho việc giảm độ cao liên tục. Nhờ đó, máy bay có thể thực hiện CDO với
+mức độ can thiệp tối thiểu từ ATC, đặc biệt trong các thiết kế closed-path.
+Việc áp dụng PBN cũng giúp giảm sự phụ thuộc vào radar vector, tăng khả
+năng dự đoán quỹ đạo bay và cải thiện hiệu quả khai thác vùng trời. Tuy nhiên, để đạt
+được lợi ích tối đa, yêu cầu về trang bị và huấn luyện tổ lái cần được đáp ứng đồng bộ.
+3.2.2.3 Hạn chế kỹ thuật và điều kiện khai thác
+Mặc dù mang lại nhiều lợi ích, việc triển khai CDO trong thực tế vẫn tồn tại
+một số hạn chế về mặt kỹ thuật và khai thác. Trước hết, không phải mọi loại tàu bay
+đều có cùng mức độ trang bị hoặc khả năng thực hiện CDO tối ưu. Các tàu bay thế hệ
+cũ hoặc không được trang bị đầy đủ chức năng VNAV/RNP có thể gặp khó khăn trong
+việc duy trì quỹ đạo hạ liên tục chính xác.
+Bên cạnh đó, điều kiện khí tượng như gió mạnh, nhiễu loạn hoặc mây đối lưu
+có thể ảnh hưởng đến khả năng dự đoán quỹ đạo và buộc tổ lái hoặc ATC phải can
+thiệp. Trong điều kiện mật độ không lưu cao, yêu cầu phân cách giữa các tàu bay đến
+có thể dẫn đến việc áp dụng các đoạn bay bằng hoặc vector, làm giảm mức độ liên tục
+của CDO.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+33
+
+=== PAGE 47 ===
+Báo cáo Đồ án môn học 1
+Do đó, CDO thường được áp dụng hiệu quả nhất trong điều kiện giao thông
+trung bình vừa hoặc tại các sân bay có cấu trúc vùng trời và phương thức tiếp cận được
+thiết kế chuyên biệt để hỗ trợ hạ cánh liên tục.
+Như vậy, khả năng thực hiện CDO trong thực tế không chỉ phụ thuộc vào bản
+thân quỹ đạo lý tưởng, mà còn phụ thuộc vào mức độ đáp ứng đồng bộ của tàu bay, hệ
+thống dẫn đường, thiết kế phương thức bay và công cụ hỗ trợ điều hành không lưu.
+Trong phạm vi đồ án, các yếu tố này được xem như nền tảng lý thuyết để đánh giá tính
+khả thi triển khai, còn mô hình mô phỏng ở Chương 4 tập trung chủ yếu vào phần khác
+biệt về biên dạng hạ và trạng thái năng lượng giữa SDA và CDO
+3.2.3 Thiết kế vùng trời và phương thức phục vụ CDO
+3.2.3.1 Nguyên tắc và thủ tục thiết kế
+Thiết kế vùng trời và phương thức bay phục vụ CDO cần tuân thủ các nguyên
+tắc cơ bản khi thiết kế nhằm đảm bảo an toàn, hiệu quả và khả năng khai thác. Trước
+hết, quỹ đạo CDO phải được tích hợp hài hòa với cấu trúc vùng trời hiện hữu, đảm bảo
+phân cách an toàn với các luồng không lưu khác, đặc biệt là luồng khởi hành.
+Các thủ tục CDO cần hạn chế tối đa các ràng buộc không cần thiết về độ cao và
+tốc độ, đồng thời cho phép máy bay thực hiện hạ liên tục từ TOD đến FAF/FAP. Việc
+thiết kế cần cân nhắc đến địa hình, chướng ngại vật, khu vực dân cư nhạy cảm với
+tiếng ồn và khả năng khai thác của các loại tàu bay khác nhau.
+3.2.3.2 Kỹ thuật Point Merge trong phục vụ CDO
+Point Merge là một kỹ thuật thiết kế vùng trời tiên tiến, sử dụng các cung tròn
+hội tụ về một điểm chung (merge point) để sắp xếp thứ tự tàu bay đến mà không cần
+áp dụng radar vector phức tạp. Các tàu bay được dẫn đường theo các cung tròn có bán
+kính xác định, sau đó lần lượt được phép rời cung và bay thẳng đến merge point.
+Khi được áp dụng cho CDO, Point Merge cho phép máy bay duy trì quỹ đạo
+bay ổn định, dễ dự đoán và hạn chế việc thay đổi độ cao hoặc lực đẩy đột ngột. Điều
+này giúp nâng cao khả năng thực hiện hạ cánh liên tục ngay cả trong điều kiện mật độ
+không lưu tương đối cao.
+Tuy nhiên, việc áp dụng Point Merge đòi hỏi thiết kế vùng trời phù hợp, trang
+bị dẫn đường chính xác trên tàu bay và sự phối hợp hiệu quả giữa tổ lái và ATC. Nếu
+được triển khai đúng cách, kỹ thuật này có thể trở thành một công cụ quan trọng hỗ trợ
+mở rộng phạm vi áp dụng CDO trong thực tế khai thác.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+34
+
+=== PAGE 48 ===
+Báo cáo Đồ án môn học 1
+Bên cạnh đó, việc thực hiện CDO đòi hỏi tàu bay phải được trang bị các hệ
+thống dẫn đường và quản lý bay tiên tiến, đặc biệt là FMS, VNAV và khả năng
+RNAV/RNP theo khái niệm dẫn đường dựa trên tính năng (PBN). Đồng thời, thiết kế
+vùng trời và phương thức bay như closed-path, open-path hay kỹ thuật Point Merge
+đóng vai trò quan trọng trong việc tạo điều kiện thuận lợi cho CDO được triển khai ổn
+định và an toàn trong thực tế khai thác.
+3.2.3.3 Thiết kế quỹ đạo CDO theo phương thức đến tiêu chuẩn: Closed-
+path và Open-path.
+a) Closed- path CDO (đường bay khép kín)
+Closed- path là thiết kế trong đó toàn bộ phương thức đến được xác định trước
+từ cuối giai đoạn bay đường dài đến FAF/FAP (hoặc điểm nối vào chặng tiếp cận
+cuối), được công bố trong AIP và có thể lập trình vào FMS. Nhờ có quỹ đạo phương
+ngang “đủ kín”, hệ thống trên tàu bay có thể tính toán và duy trì quỹ đạo hạ liên tục
+với mức can thiệp chiến thuật từ ATC thấp hơn.
+Hình III.6: Mô tả đường bay khép kín
+Nguồn: Activity 7 - Airspace Design - Routes & Holds. (n.d.)
+b) Open-path CDO (đường bay mở)
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+35
+
+=== PAGE 49 ===
+Báo cáo Đồ án môn học 1
+Open- path là thiết kế trong đó tuyến đến kết thúc trước FAF/FAP, sau đó tàu
+bay thường được dẫn radar vector hoặc nhận huấn lệnh “vào final” theo tình hình thực
+tế. Vì đoạn cuối không hoàn toàn xác định trước, FMS khó duy trì tính toán distance-
+to-go ổn định, nên CDO dễ bị “đứt” (phải thay đổi độ cao hoặc dùng thrust/speedbrake
+để bắt kịp cấu hình).
+Hình III.7: Mô tả đường bay mở
+Nguồn: Activity 7 - Airspace Design - Routes & Holds. (n.d.)
+Qua các nội dung trên có thể thấy rằng CDO không chỉ là một profile hạ độ cao
+liên tục về mặt lý tưởng, mà là kết quả của sự phối hợp giữa quỹ đạo bay tối ưu, trang
+bị kỹ thuật của tàu bay, thiết kế phương thức đến và năng lực điều hành của ATC. Trên
+cơ sở đó, việc đánh giá hiệu quả CDO trong đồ án sẽ được tiếp cận thông qua các tiêu
+chí vừa có khả năng lượng hóa bằng mô hình, vừa phản ánh được bản chất quản lý
+năng lượng của phương thức này
+3.2.4 Vai trò và kỹ thuật của Kiểm soát viên không lưu (ATC) trong hỗ trợ CDO
+3.2.4.1 Quản lý luồng đến (Arrival Flow Management)
+Phân khu không phận (Sectorization): Đây là quá trình chia không phận thành
+các khu vực (sector) để phân bố khối lượng công việc và tăng khả năng kiểm soát lưu
+lượng bay. Trong quy hoạch, có thể tổ chức sector theo trục luồng đến để giảm giao
+cắt. Phương pháp này giúp cân bằng tải công việc giữa các sector và tạo không gian đủ
+cho các tàu bay duy trì lộ trình hạ cánh liên tục. Ví dụ, việc tách luồng vào các
+segment riêng biệt giúp giảm thiểu xung đột và cho phép máy bay giữ độ cao lâu hơn
+theo kế hoạch CDO.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+36
+
+=== PAGE 50 ===
+Báo cáo Đồ án môn học 1
+Thứ tự và dự định nhịp đến (Sequencing & Metering): ATC và hệ thống quản lý
+luồng sử dụng các công cụ tự động như Arrival Manager (AMAN) để sắp xếp thứ tự
+hạ cánh và điều phối thời gian đến phù hợp. Nhờ vậy, luồng đến vào sân bay luôn
+được duy trì đều đặn và các xung đột được giảm thiểu. Theo ICAO/FAA, các công cụ
+hỗ trợ phân tách, sắp xếp thứ tự và định nhịp đến có vai trò quan trọng trong việc gia
+tăng hiệu quả của CDO, đồng thời hướng tới duy trì năng lực khai thác ở mức phù hợp
+với điều kiện thực tế của sân bay.
+Kế hoạch trước chiến thuật (Pre-tactical planning): Để chuẩn bị luồng tàu bay
+đến, các trung tâm Flow Management (như hệ thống quản lý luồng mạng lưới của
+ATFM của các khu vực) sẽ thực hiện quy hoạch trước. Những thông tin này (ví dụ kế
+hoạch CTOT, slot hạ cánh) được chia sẻ giữa ATC, hãng hàng không và sân bay qua
+cơ chế CDM (Collaborative Decision-Making), giúp đồng bộ hóa nhu cầu và năng lực.
+Nhờ có kế hoạch trước, luồng đến ở mức gần tối ưu, đã tạo điều kiện thuận lợi cho các
+tàu bay thực hiện CDO.
+3.2.4.2 Kỹ thuật điều hành ATC hỗ trợ CDO
+Điều chỉnh tốc độ (Speed Control): Một trong những công cụ quan trọng của
+kiểm soát viên là yêu cầu giới hạn tốc độ bay (thường áp dụng quy định 250 kt dưới
+FL100) để duy trì khoảng cách an toàn và ổn định chuỗi hạ cánh. Nếu lộ trình đến cho
+phép CDO, ATC có thể yêu cầu phi công điều chỉnh tốc độ bay để đạt sự chênh lệch
+thời gian chính xác với máy bay phía trước mà không cần giữ ở mức độ cao (level-
+off).
+Vẽ vectơ radar (Radar Vectoring): Dịch chuyển máy bay bằng các lệnh “vectơ”
+giúp định vị vị trí và thứ tự của các chuyến bay một cách linh hoạt. Ví dụ, khi đường
+hạ cánh không phải là đường thẳng, ATC sẽ hướng dẫn tàu bay đi sang một hoặc nhiều
+điểm trung gian (điểm giao nhau, downwind, base leg) rồi mới vào final. Theo tài liệu
+CDO, thứ tự hạ cánh thường thực hiện bằng vector radar do ATC hoặc công cụ định vị
+lộ trình (như “Direct To” các waypoint). Mặc dù vectơ radar có thể gây ngắt quãng lộ
+trình CDO, nhưng khi áp dụng đúng lúc (ví dụ sau khi đã lên gần thứ tự cuối cùng) thì
+vẫn cho phép máy bay tiếp tục hạ càng sớm càng tốt sau khi quay lại final.
+Cấp phép điểm bắt đầu hạ (Top-of-Descent clearance) và “Descend When
+Ready”: Thông thường, ATC có thể cấp phép hạ độ cao từ điểm ToD hoặc cho phép
+tàu bay tự hạ khi sẵn sàng (“descend when ready”- CPDLC). Khuyến nghị của nhiều
+nhà quản lý (ví dụ MUAC/EUROCONTROL) là sử dụng hiển thị điểm bắt đầu hạ để
+trì hoãn hạ độ cao cho đến khi gần với sân bay, giúp tăng thời gian bay ở độ cao tiết
+kiệm nhiên liệu. Trong CDO việc cấp phép “descend when ready” tức cho phép máy
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+37
+
+=== PAGE 51 ===
+Báo cáo Đồ án môn học 1
+bay bắt đầu hạ khi chuẩn bị sẵn sàng cũng rất hiệu quả: các tín hiệu ADS‑C đã cho
+phép hiển thị “Descend When Ready” lên màn hình ATC. Nhờ vậy, phi công có thể tự
+do giữ cao lâu hơn nếu điều kiện cho phép, giảm đốt cháy nhiên liệu khi hạ và thực
+hiện hạ thấp liên tục khi được phép. Tuy nhiên, các chuyên gia khuyến cáo rằng ATC
+nên ưu tiên các huấn lệnh "xuống thấp khi sẵn sàng" (descend when ready) hoặc
+"xuống thấp theo quyết định của phi công" (descend at pilot's discretion) để trao quyền
+tối ưu hóa biên dạng dọc cho tổ lái.
+Quản lý khoảng cách còn lại (Distance-to-Go): Việc xác định khoảng cách còn
+lại đến đường băng (hoặc tới waypoint đích) giúp ATC và phi công dự báo thời điểm
+bắt đầu hạ. Ví dụ, trong thiết kế giải thuật Point Merge (một dạng lộ trình đến hỗ trợ
+CDO), khi máy bay được chuyển hướng bay thẳng tới điểm ghép (merge point), hệ
+thống FMS có thể tính chính xác distance-to-go còn lại đến đường băng. ATC có thể
+truyền đạt thông tin này cho phi công, từ đó cho phép phi công tiếp tục hạ không dừng
+nếu duy trì được khoảng cách an toàn: “CDO có thể tiếp tục nếu ATC cung cấp thông
+tin khoảng cách còn lại đến đường băng và cho phép máy bay tiếp tục hạ”. Kỹ thuật
+này giúp máy bay duy trì lộ trình hạ xuống chuẩn xác và hạn chế việc đốt cháy nhiên
+liệu khi leo bằng.
+Trong giai đoạn điều hành trực tiếp, vai trò của ATC được phân chia dựa trên
+loại hình quy trình CDO được áp dụng: quy trình quỹ đạo đóng (Closed-path) và quy
+trình quỹ đạo hở (Open-path).
+Trong quy trình quỹ đạo đóng, tàu bay bay theo một đường bay ngang đã được
+xác định sẵn trong Hệ thống Quản lý Bay (FMS). Khi đó, vai trò của ATC là giám sát
+và đảm bảo không có các can thiệp làm phá vỡ biên dạng dọc tối ưu. Ngược lại, trong
+quy trình quỹ đạo hở, tàu bay thường được dẫn radar (radar vectoring). Lúc này, phi
+công không biết chính xác quãng đường bay thực tế cho đến điểm chạm bánh. Do đó,
+ATC có nhiệm vụ ước tính và cung cấp thông tin "Quãng đường còn lại" (Distance-to-
+Go - DTG) một cách chính xác và kịp thời. Ngoài ra, ATC phát hành huấn lệnh bay
+(clearance) khởi hành hạ độ cao (hạ “top of descent”) đúng thời điểm và mức độ, kèm
+theo các giới hạn tốc độ/độ cao nếu cần, sao cho không gây gián đoạn quá trình hạ độ
+cao liên tục.
+Nếu thông tin DTG không được cung cấp hoặc cung cấp sai lệch, phi công sẽ
+gặp khó khăn trong việc quản lý năng lượng, dẫn đến việc tàu bay có thể quá cao hoặc
+quá nhanh khi tiếp cận, buộc phải sử dụng phanh khí động hoặc tăng lực đẩy để điều
+chỉnh, làm mất đi ý nghĩa của CDO. Sự phối hợp này đòi hỏi kiểm soát viên phải có
+khả năng dự báo tốt về quỹ đạo bay và hiểu rõ đặc tính của từng loại tàu bay.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+38
+
+=== PAGE 52 ===
+Báo cáo Đồ án môn học 1
+3.2.4.3 Công cụ hỗ trợ ATC trong quản lý CDO
+Theo ICAO và EUROCONTROL, việc khai thác các công cụ ATM chuyên
+dụng là then chốt để đồng thời tối đa hóa CDO mà không ảnh hưởng năng lực khai
+thác . Một số công cụ tiêu biểu:
+- Arrival Manager (AMAN): Hệ thống AMAN tự động lập kế hoạch thứ tự hạ
+cánh và xác định thời gian đến tối ưu cho từng chuyến bay, tận dụng toàn bộ
+năng lực đường băng. Ví dụ, AMAN của EUROCONTROL (PHARE Arrival
+Manager) tạo ra chuỗi hạ cánh tối ưu nhằm giảm sai lệch so với lịch đến ưu tiên
+của máy bay - Nhờ AMAN, kiểm soát viên có cơ sở tính toán sớm các khoảng
+cách và thời gian để duy trì CDO, đồng thời giảm nhu cầu bay chờ hoặc bay
+ngang không cần thiết.
+- Hệ thống giám sát (Radar, ADS‑B/ADS‑C): Công nghệ ADS‑B/ADS‑C cung
+cấp vị trí và lộ trình máy bay cực kỳ chính xác, hỗ trợ ATC theo dõi liên tục.
+EUROCONTROL cho biết dữ liệu ADS‑C giúp hiển thị Top-of-Climb/Top-of-
+Descent, cải thiện dự báo thời điểm và cho phép ATC tạo điều kiện hạ cánh
+sớm hơn, tăng số phút bay ở độ cao hành trình và tăng tỉ lệ thực hiện CDO. Hệ
+thống ADS‑C cũng cải thiện thuật toán XMAN (Cross-border Arrival Manager)
+tại các sân bay lớn: nó dự báo chính xác thời gian tới điểm ghép (time-over-fix),
+giúp mở rộng phạm vi hoạt động của AMAN/XMAN, nhờ đó hấp thụ trễ đường
+dài hơn và giảm lượng nhiên liệu tiêu thụ cùng CO₂ . Ngoài ra, dữ liệu ADS‑B
+từ vệ tinh (space‑based ADS‑B) và radar đa cổng cũng cho phép mở rộng tầm
+nhìn xa cho việc điều phối, đặc biệt ở khu vực lân cận sân bay (TMA).
+- CPDLC (Controller-Pilot Data Link Communications): Sử dụng để cấp các
+huấn lệnh không khẩn cấp như "Descend When Ready", cho phép phi công tự
+tối ưu hóa thời điểm hạ độ cao mà không làm nghẽn kênh thoại. Giảm thiểu sai
+sót trong việc truyền đạt các huấn lệnh tốc độ và mực bay phức tạp.
+- TBFM (Time-Based Flow Management): Hệ thống của FAA giúp quản lý
+luồng dựa trên thời gian thực, tích hợp các công cụ như GIM-S (Ground-based
+Interval Management - Spacing) để đưa ra các chỉ dẫn tốc độ chính xác trước
+khi hạ độ cao.
+- Các công cụ cộng tác (CDM, TMA Flow Manager…): Mô hình CDM sân bay
+(Airport-CDM) là ví dụ điển hình cho phối hợp dữ liệu giữa hãng và ATC, giúp
+cân bằng các hoạt động mặt đất, cất hạ cánh và luồng không lưu. Tại Tân Sơn
+Nhất (VVTS), A-CDM đang được triển khai để nâng cao tính toán và dự báo
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+39
+
+=== PAGE 53 ===
+Báo cáo Đồ án môn học 1
+(rút ngắn thời gian lăn bánh, giảm nhiên liệu) - đây là nền tảng tốt để hỗ trợ
+CDO. Ngoài ra, khái niệm “TMA Flow Manager” (được đề cập ở một số nước
+phát triển) là vai trò điều phối lưu lượng trong khu vực TMA, tối ưu thứ tự hạ
+cánh và buồng không lưu trước khi vào khu vực sân bay. Mặc dù hiện tại chưa
+có tiêu chuẩn quốc tế cụ thể cho TMA Flow Manager, việc áp dụng các công cụ
+phân tích luồng nâng cao (trong ATM Master Plan hoặc SESAR) có thể giúp
+cải thiện luồng đến tại những sân bay phức tạp như Tân Sơn Nhất. Ví dụ, khái
+niệm Point Merge của EUROCONTROL được triển khai tại nhiều sân bay
+(Oslo, Dublin,…) chứng tỏ khả năng sắp xếp luồng đến theo cấu trúc fan không
+cần vectơ liên tục, hỗ trợ CDO ngay cả khi lưu lượng cao.
+Bảng 3.2: Sơ lược về thông tin các công cụ cộng tác
+Công cụ Chức năng hỗ trợ Phạm vi hoạt động
+CDO
+AMAN/XMAN Tối ưu trình tự, giảm 100 - 550 NM
+bay chờ từ xa
+ADS-C Hiến thị ToD thực tế Chuyển giao ACC-APP
+của tàu bay
+CPDLC Huấn lệnh "Hạ khi sẵn Giai đoạn bắt đầu hạ
+sàng"
+Point Merge Cố định quãng đường TMA/ Tiếp cận
+(DtG)
+3.2.4.4 Nguyên tắc phối hợp chuyển giao giữa ACC và APP
+Sự chuyển đổi từ giai đoạn đường dài (ACC) sang giai đoạn tiếp cận (APP) đòi
+hỏi sự hiệp đồng chặt chẽ để hấp thụ các chậm trễ từ mực bay cao.
+Mở rộng phạm vi điều phối (Extended AMAN/ XMAN): ACC thực hiện các
+huấn lệnh giảm tốc sớm (từ 200 NM đến 500 NM) theo yêu cầu của hệ thống quản lý
+luồng tại sân bay đích.
+Văn bản thỏa thuận (LOA - Letter of Agreement): Xác định rõ các điểm chuyển
+giao (COP), mực bay bàn giao và khoảng cách giãn cách tối thiểu (ví dụ: 5 NM hoặc
+10 NM).
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+40
+
+=== PAGE 54 ===
+Báo cáo Đồ án môn học 1
+Phân cấp quyền hạn (Release): ACC có thể cấp quyền "Release for Descent"
+hoặc "Release for Turn" cho APP trước khi tàu bay thực sự đi vào ranh giới phân khu
+APP, giúp APP chủ động thiết lập trình tự CDO sớm.
+Chuyển giao im lặng (Silent Transfer): Nếu hệ thống dữ liệu radar và kế hoạch
+bay được đồng bộ hoàn toàn, việc chuyển giao có thể thực hiện thông qua nhãn tàu bay
+(label) mà không cần liên lạc thoại, giúp giảm khối lượng công việc cho ATCO.
+3.3 Các tiêu chí đánh giá hiệu quả của CDO
+Hiệu quả của CDO có thể được đánh giá theo nhiều nhóm tiêu chí khác nhau,
+bao gồm quỹ đạo bay, năng lượng - nhiên liệu, phát thải môi trường, tiếng ồn, năng lực
+khai thác và an toàn. Tuy nhiên, trong phạm vi của đồ án này, không phải tất cả các
+tiêu chí đều được lượng hóa trực tiếp bằng mô hình mô phỏng. Vì vậy, việc lựa chọn
+bộ chỉ tiêu đánh giá cần bảo đảm vừa bám sát cơ sở lý thuyết, vừa phù hợp với khả
+năng tính toán của mô hình SDA/CDO được xây dựng cho tàu bay A320.
+3.3.1 Tiêu chí về kỹ thuật hình học và hiệu quả bay dọc (Vertical Flight
+Efficiency -VFE)
+Sự hiện diện của các đoạn bay bằng (level segments) là thước đo phổ biến nhất
+để đánh giá tính không hiệu quả của một quá trình hạ cánh. Theo phương pháp luận
+của EUROCONTROL, một đoạn bay được coi là bay bằng nếu vận tốc thẳng tuyệt đối
+nhỏ hơn 300 feet mỗi phút.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+41
+
+=== PAGE 55 ===
+Báo cáo Đồ án môn học 1
+Bảng 3.3: Những tiêu chí về kỹ thuật hình học và hiệu quả bay dọc
+Tiêu chí Phương pháp đo lường Ý nghĩa đối với quản lý bay
+Thời gian bay Tổng thời gian các đoạn có Chỉ số proxy cho việc tiêu thụ nhiên
+bằng trung vận tốc thẳng < 300 fpm liệu thặng dư
+bình
+Số lượng Đếm số lần tàu bay phải Đánh giá mức độ phức tạp của huấn
+đoạn bay ngắt quãng quá trình xuống lệnh ATC
+bằng thấp
+Độ cao CDO Độ cao của đoạn bay bằng Phản ánh nỗ lực giữ tàu bay ở trên cao
+trung vị thấp nhất của chuyến bay của ATC
+Tỷ lệ % Tỷ số chuyến bay không có Đánh giá năng lực tổng thể của hệ
+chuyến bay đoạn bay bằng > 30s thống
+CDO
+Chỉ số ổn Đo lường "số giây/NM bay Giúp tăng khả năng dự đoán
+định bằng" kể từ điểm ToD (predictability) quỹ đạo cho cả ATC
+và phi công
+Việc phân tích các đoạn bay bằng theo từng dải độ cao 1.000 feet giúp các nhà
+quản lý ATC xác định được các điểm quan trọng trong không phận. Ví dụ, nếu các
+đoạn bay bằng thường xuyên xảy ra ở dải 5.000-6.000 feet, đó có thể là dấu hiệu của
+sự xung đột giữa luồng tàu bay đến và luồng tàu bay đi tại khu vực đó.
+3.3.2 Tiêu chí về môi trường: Tiếng ồn và khí thải
+Đánh giá hiệu quả CDO về mặt môi trường được chia làm hai giai đoạn dựa
+trên độ cao:
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+42
+
+=== PAGE 56 ===
+Báo cáo Đồ án môn học 1
+- Giai đoạn cao (Từ ToD đến 7500ft): Tập trung vào việc giảm thiểu khí thải CO₂
+thông qua việc duy trì biên dạng hạ cánh liên tục từ độ cao hành trình. Việc tối
+ưu hóa ở giai đoạn này mang lại lợi ích lớn nhất về mặt tiết kiệm nhiên liệu.
+- Giai đoạn thấp (Dưới 7500 ft): Tập trung vào việc giảm thiểu tiếng ồn (Noise
+CDO). Tại đây, tác động của lực đẩy động cơ và cấu hình máy bay (càng, cánh
+tà) đối với cộng đồng dưới mặt đất là yếu tố ưu tiên hàng đầu.
+3.3.2.1 Tiết kiệm nhiên liệu và giảm khí thải (Fuel & Emissions)
+Phát thải CO₂: CDO trực tiếp giảm lượng nhiên liệu cháy, nên giảm phát thải
+CO₂. Ví dụ, NATS (ANSP Anh) cho biết một CDO từ độ cao ~20.000 ft có thể tiết
+kiệm đến ~3 tấn CO₂ mỗi chuyến. Tính toán lớn hơn cho thấy tăng 5% CDO trên toàn
+Vương quốc Anh tiết kiệm khoảng 10.000 tấn CO₂. Ở cấp độ liên Âu, kết hợp với
+CCO, CDO có thể giảm 1,1 triệu tấn CO₂/năm.
+Phát thải NOₓ: Mặc dù ít có số liệu trực tiếp, nhưng giảm lực đẩy động cơ có
+nghĩa là giảm nhiệt độ buồng cháy và do đó giảm NOₓ. Tóm lại, các nghiên cứu
+thường đồng ý rằng CDO giảm cả CO₂ và NOₓ do động cơ hoạt động ở chế độ gần
+không tải.
+CDO hướng đến giảm mức tiêu thụ nhiên liệu và CO₂. Tương đương đó, CDO
+giảm thiểu thời gian bay ngang ở độ cao thấp - khuyến cáo của FAA cũng xác nhận
+“tăng hiệu quả nhiên liệu bằng cách giảm thiểu thời gian bay ngang ở tốc độ cao”. Các
+nghiên cứu (đặc biệt ở Á‑Âu) đều nhấn mạnh CDO đem lại lợi ích về chi phí nhiên
+liệu và khí thải lớn bao gồm:
+- Mức tiết kiệm trung bình: EUROCONTROLước tính mỗi chuyến áp dụng CDO
+triệt để có thể tiết kiệm trung bình 35 kg nhiên liệu và 110 kg CO₂ so với hạ
+cánh truyền thống.
+- Tiềm năng mạng lưới: Toàn mạng lưới ECAC có thể tiết kiệm tới 340.000 tấn
+nhiên liệu và 1,1 triệu tấn CO₂ mỗi năm nếu tối ưu hóa CDO/CCO.
+- Cơ chế: Giảm thiểu thời gian bay bằng ở độ cao thấp và tốc độ cao giúp tăng
+hiệu quả nhiên liệu rõ rệt.
+3.3.2.2 Giảm ô nhiễm tiếng ồn (Noise Reduction)
+Các chỉ tiêu đánh giá có thể bao gồm tỷ lệ chuyến bay tuân thủ quy trình CDA,
+thể hiện thông qua việc duy trì độ cao bay lớn hơn trong thời gian dài và hạn chế các
+pha tăng lực đẩy trong quá trình tiếp cận; bên cạnh đó, CDO/CDA còn được đánh giá
+thông qua mức độ suy giảm tác động tiếng ồn, thể hiện bằng sự thu hẹp “dấu hình
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+43
+
+=== PAGE 57 ===
+Báo cáo Đồ án môn học 1
+tiếng ồn” tại các khu vực dân cư xung quanh sân bay hoặc mức giảm áp suất âm thanh
+đo được (dB) so với phương thức khai thác truyền thống.
+Ví dụ thực tế: Tại sân bay Heathrow, tỷ lệ tuân thủ CDA đạt > 85% cho các
+chuyến bay đến và được đưa vào bảng xếp hạng giảm tiếng ồn của hãng hàng không.
+Sân bay Frankfurt áp dụng độ dốc ~3,2° từ 10.000 feet làm tiêu chuẩn, giúp giảm tiếng
+ồn đáng kể cho cư dân cách đường băng 30 - 75 km.
+Hiệu quả định lượng: CDO cũng giúp giảm tiếng ồn môi trường. Vì máy bay ở
+độ cao cao hơn, lâu hơn và sử dụng tốc độ thấp (~180–220 kt thay vì 250 kt dưới
+10.000 ft), động cơ và khí động học phát ra ít tiếng ồn hơn. Một nghiên cứu ECAC chỉ
+ra CDO/CCO có thể giảm mức ồn khu vực xung quanh sân bay khoảng 1–5 dB cho
+mỗi chuyến bay, giúp thu hẹp diện tích đường đẳng âm (noise contour) của sân bay tới
+20%.. Điều này cải thiện chất lượng môi trường cho khu dân cư sân bay.
+3.3.3 Tiêu chí kinh tế: Mức tiêu thụ nhiên liệu thặng dư (kg/chuyến)
+Tiêu chí này đánh giá sự chênh lệch giữa lượng nhiên liệu tiêu thụ thực tế và
+lượng nhiên liệu tiêu thụ trong một kịch bản CDO lý tưởng. Mặc dù rất khó để đo
+lường chính xác nếu không có dữ liệu từ máy ghi dữ liệu chuyến bay (FDR), các cơ
+quan không lưu thường sử dụng các mô hình tính toán dựa trên quỹ đạo radar và đặc
+tính tàu bay (BADA - Base of Aircraft Data) để ước tính.
+Mục tiêu hàng đầu là giảm lượng nhiên liệu cho mỗi hạ cánh. CDO giúp máy
+bay duy trì mức ga tối thiểu (idle) xuyên suốt đoạn hạ cánh, tiết kiệm nhiên liệu so với
+việc lên xuống độ cao. Chẳng hạn, FAA ước tính với mỗi nhóm OPD (một dạng CDO)
+áp dụng, trung bình tiết kiệm 2 triệu gallon nhiên liệu và 40 triệu pound CO₂ mỗi năm
+tại một sân bay lớn. Ở quy mô toàn châu Âu, việc áp dụng CDO/CCO đồng bộ có thể
+tiết kiệm ~340.000 tấn nhiên liệu mỗi năm, tương đương khoảng €150 triệu chi phí
+nhiên liệu. Các hãng hàng không cũng tính tỷ lệ tiết kiệm chi phí dựa trên số kg nhiên
+liệu giảm (lưu ý giá nhiên liệu, thuế môi trường, v.v).
+3.3.4 Tiêu chí về năng suất và năng lực
+Mặc dù tập trung vào môi trường, CDO phải duy trì năng lực sân bay. Hiệu quả
+CDO được đánh giá xem có giảm Arrival Rate (AAR) hay không; theo ICAO, CDO
+nên được thực hiện trong giới hạn năng suất hiện tại, không làm giảm tốc độ khai thác.
+Các chỉ số đánh giá gồm: số chuyến bay đến trung bình/ngày, thời gian chờ trước khu
+vực TMA, hoặc tỉ lệ hủy bỏ CDO để tăng lưu lượng. Nếu CDO làm giảm năng suất (ví
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+44
+
+=== PAGE 58 ===
+Báo cáo Đồ án môn học 1
+dụ do khoảng cách an toàn tăng), cần tính toán bù trừ thông qua điều phối thủ tục hoặc
+hạn chế máy bay.
+Năng lực thông qua (AAR): Số chuyến/giờ (Airport Arrival Rate) phải được
+duy trì. Theo ICAO, CDO không nên làm giảm năng lực sân bay, tức “không ảnh
+hưởng đến tốc độ hạ cánh tối đa”. Để đảm bảo, cần phối hợp xếp thứ tự (vốn có thể
+dùng path stretching hay point merge) nhằm tận dụng tốt các đường hạ cánh liên tục và
+tránh dồn ứ.
+Khối lượng công việc (pilot & ATC): Về phi công, CDO ổn định đường bay
+giúp giảm công việc thao tác liên tục (ít thay đổi độ cao và công suất), đồng thời tăng
+khả năng theo dõi quỹ đạo tự động. Doc 9931 liệt kê “giảm tải cho cả phi công và
+kiểm soát viên” là một lợi ích của CDO. Thực tế, nếu thiết kế lộ trình hợp lý (như dùng
+cửa sổ độ cao thay vì hạn chế cứng), workload phi công trong CDO sẽ ở mức bình
+thường. Về ATC, ban đầu việc chuyển sang quản lý CDO (ước tính khoảng cách, giám
+sát biên dạng) có thể tăng workload ở một số bước. Tuy nhiên, các giải pháp như sử
+dụng đường bay cố định (closed-path) giúp giảm số lần liên lạc thủ công và giúp cả
+ATC lẫn phi công giảm bớt công việc.
+3.3.5 Tiêu chí an toàn
+Hình III.8: Sơ đồ minh hoạ so sánh hai kiểu tiếp cận cuối (FAF): cách truyền thống
+với giai đoạn bay bằng (màu lam) so với tiếp cận độ cao không đổi/CDFA (màu đỏ)
+Nguồn: Continuous Descent Final Approach (CDFA). (2025, January 6)
+Ổn định tiếp cận: CDO khuyến khích máy bay bay dần liên tục đến gần đường
+hạ cánh, phù hợp với tiêu chí “tiếp cận ổn định”. Phi công sẽ băng qua các điểm đánh
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+45
+
+=== PAGE 59 ===
+Báo cáo Đồ án môn học 1
+dấu (FAF) ở đúng hoặc trên độ cao chuẩn, sau đó tiếp tục hạ ở góc hoặc tốc độ cố
+định. Cách tiếp cận này giảm nguy cơ hạ cánh gấp và CFIT (Controlled Flight Into
+Terrain), và tương tự như ưu điểm của các hạ cánh dẫn đường APV/ILS.
+Tuân thủ phân cách: Mọi CDO phải luôn đảm bảo an toàn và tuân thủ khoảng
+cách với máy bay khác. Nếu bắt buộc (do mật độ cao hoặc yếu tố an toàn), ATC sẽ can
+thiệp bằng lệnh giữ độ cao hoặc giới hạn tốc độ, tức là “chấm dứt” CDO và đưa máy
+bay vào quy trình an toàn. ICAO nhấn mạnh CDO chỉ nên đạt tới mức “có thể thực
+hiện” trong giới hạn đảm bảo an toàn và năng lực. Cuối cùng, hướng dẫn ICAO yêu
+cầu phi công không bao giờ hi sinh việc ổn định final để thực hiện CDO nếu điều đó
+tạo nguy cơ mất kiểm soát.
+Trên cơ sở các tiêu chí đã phân tích, đồ án lựa chọn nhóm KPI lượng hóa trực
+tiếp trong Chương 4 gồm: khoảng cách bắt đầu hạ, thời gian hạ, vertical speed, mức sử
+dụng lực đẩy động cơ, fuel flow, nhiên liệu tiêu thụ và phát thải CO2 tương đương.
+Bên cạnh đó, chỉ tiêu thời gian hoạt động dưới 3000 ft được sử dụng như một chỉ báo
+bổ sung liên quan đến ảnh hưởng môi trường khu vực lân cận sân bay. Các khía cạnh
+như NOx, độ ồn chi tiết, năng lực khai thác và an toàn tiếp cận vẫn được giữ vai trò là
+cơ sở phân tích định tính, nhưng không được lượng hóa trực tiếp trong mô hình hiện
+tại.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+46
+
+=== PAGE 60 ===
+Báo cáo Đồ án môn học 1
+CHƯƠNG 4 MÔ PHỎNG VÀ ĐÁNH GIÁ HIỆU QUẢ CDO
+SO VỚI STEP DESCENT ĐỐI VỚI A320 TẠI VVTS
+Chương này trình bày quá trình xây dựng và kiểm chứng mô hình so sánh giữa
+hai phương thức tiếp cận hạ cánh của tàu bay A320 gồm hạ cánh liên tục (Continuous
+Descent Operations - CDO) và hạ cánh theo từng bậc (Step Descent Approach - SDA)
+trong điều kiện khai thác tại Cảng HKQT Tân Sơn Nhất. Khác với phiên bản mô
+phỏng ban đầu chủ yếu dựa trên các giả thiết cố định, mô hình V22 được hiệu chỉnh
+trực tiếp bằng dữ liệu ADS-B thực tế tại VVTS, sử dụng cùng một bộ mô phỏng cho
+cả phần so sánh biên dạng và phần tối ưu hóa, đồng thời bổ sung trực quan hóa hình
+học 3D thông qua KML cho Google Earth. Cách tiếp cận này giúp tăng tính thực tiễn
+của mô hình và làm cho kết quả thu được phù hợp hơn với bối cảnh khai thác thực tế
+tại sân bay nghiên cứu.
+Bảng 4.1: Tóm tắt kết quả nổi bật của Chương 4
+Nội dung Kết quả chính
+27 chuyến bay ban đầu; sau lọc còn 23 chuyến hợp lệ và 4
+Tập dữ liệu hiệu chỉnh
+chuyến bị loại.
+Các tham số observed chủ CDO TOD trung vị 63,5 NM; SDA TOD trung vị 67,8
+chốt NM; hold FL090 trung vị/P75 là 245/351 giây.
+CDO calibrated cho fuel index 596 lbs; thấp hơn khoảng
+Hiệu quả mô phỏng
+46,2% so với SDA median delay (1108 lbs).
+Bài toán tối ưu hóa có ràng buộc xác định TOD tối ưu xấp
+Tối ưu hóa xỉ 62,0 NM; cải thiện thêm khoảng 2,7% so với CDO
+calibrated.
+4.1 Xây dựng bộ dữ liệu tiếp cận thực tế tại VVTS
+Để tăng độ tin cậy cho mô hình, nghiên cứu sử dụng dữ liệu tiếp cận thực tế của
+các chuyến bay A320 đến VVTS được trích xuất từ FlightRadar24 dưới dạng KML và
+CSV, sau đó xử lý lại để hình thành hai lớp dữ liệu chính: dữ liệu tổng hợp tham số
+tiếp cận của từng chuyến bay và dữ liệu quỹ đạo theo thời gian. Trên cơ sở đó, nhóm
+tiến hành lọc mẫu để chỉ giữ lại các chuyến bay có dữ liệu đủ hoàn chỉnh phục vụ hiệu
+chỉnh mô hình, cụ thể là các chuyến bay có khoảng cách bắt đầu hạ độ cao đủ lớn, độ
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+47
+
+=== PAGE 61 ===
+Báo cáo Đồ án môn học 1
+cao bắt đầu hạ phù hợp và đủ mốc thời gian để tính toán vận tốc thẳng đứng cũng như
+thời gian giảm độ cao.
+Theo tiêu chí lọc của mô hình V22, một chuyến bay chỉ được giữ lại khi thỏa
+mãn đồng thời ba điều kiện: khoảng cách bắt đầu hạ độ cao TOD không nhỏ hơn 40
+NM, độ cao tại TOD không thấp hơn 15.000 ft và có đủ timestamp tin cậy để tính được
+vertical speed trung bình cũng như thời gian giảm độ cao. Sau quá trình sàng lọc, bộ
+dữ liệu dùng cho hiệu chỉnh mô hình gồm 23 chuyến bay hợp lệ, trong đó có 10
+chuyến của Vietjet Air, 10 chuyến của Vietnam Airlines và 3 chuyến của Bamboo
+Airways.
+Bảng 4.2: Các chuyến bay bị loại khỏi tập hiệu chỉnh V22
+TOD
+Callsign Nguồn TOD alt (ft) Lý do loại
+(NM)
+không đủ timestamp tin cậy để
+VJ843 KML 67.3 15900
+tính VS trung bình
+HVN678 CSV 35.1 4925 TOD=35.1 NM < 40 NM
+HVN812 CSV 24.3 7425 TOD=24.3 NM < 40 NM
+Kết quả lọc mẫu cho thấy có bốn chuyến bay bị loại. Hai chuyến bị loại do
+TOD nhỏ hơn 40 NM, một chuyến bị loại do độ cao tại TOD thấp hơn 15.000 ft, và
+một chuyến mặc dù có TOD phù hợp nhưng không đủ timestamp tin cậy để tính
+vertical speed trung bình. Việc công bố rõ các chuyến bay bị loại và lý do loại là cần
+thiết để bảo đảm tính minh bạch của quá trình xây dựng tập hiệu chỉnh, đồng thời làm
+rõ rằng bộ dữ liệu dùng cho V22 không phải là tập dữ liệu thuần ngẫu nhiên mà là tập
+dữ liệu đã được kiểm soát chất lượng.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+48
+
+=== PAGE 62 ===
+Báo cáo Đồ án môn học 1
+Hình IV.1: Ground track dữ liệu thực và bốn profile mô phỏng JSBSim V22.
+Nguồn: Nhóm tác giả xử lý từ dữ liệu FlightRadar24 và mô phỏng JSBSim V22.
+Hình IV.1 cho thấy quỹ đạo tiếp cận thực tế của các chuyến bay trong bộ dữ
+liệu nghiên cứu có độ phân tán đáng kể, phản ánh ảnh hưởng của điều hành luồng đến,
+sequencing và các biến động trong quá trình tiếp cận. Việc V22 đã xuất được vị trí mô
+phỏng theo vĩ độ và kinh độ giúp chồng bốn profile mô phỏng lên nền dữ liệu thực,
+qua đó tăng sức thuyết phục của phần đối chiếu hình học theo phương ngang. Quan sát
+cho thấy IQR của TOD trải từ 62,2 đến 67,8 NM, phản ánh vùng khai thác thực tế của
+VVTS và xác nhận rằng các profile mô phỏng được đặt trong miền hành vi có thể quan
+sát được.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+49
+
+=== PAGE 63 ===
+Báo cáo Đồ án môn học 1
+Hình IV.2: Boxplot dữ liệu thực và các mốc tham chiếu mô phỏng V22.
+Nguồn: Nhóm tác giả xử lý từ dữ liệu FlightRadar24 và mô phỏng JSBSim V22.
+Phân bố thống kê của TOD, vertical speed trung bình, thời gian descent và
+gradient trung bình cho thấy các chuyến bay trong mẫu không hoàn toàn đồng nhất
+giữa các hãng, song vẫn tập trung trong một miền giá trị đủ rõ để dùng cho mục tiêu
+hiệu chỉnh. Việc đặt các đường tham chiếu tương ứng với CDO calibrated, CDO
+optimized, SDA median delay và SDA P75 delay lên biểu đồ hộp cho phép đánh giá
+trực quan rằng các profile mô phỏng của V22 vẫn nằm gần miền hành vi có thể quan
+sát được ở dữ liệu thực tế, thay vì là các cấu hình phi thực tế. Cụ thể, IQR của mean
+VS nằm trong khoảng −1.192 đến −818 fpm — đây chính là miền ràng buộc động học
+được áp dụng trong bài toán tối ưu tại Bảng 4.6; IQR của TOD trải từ 62,2 đến 67,8
+NM, làm cơ sở xác định miền quét trong constrained grid search.
+4.2 Hiệu chỉnh mô hình V22 bằng dữ liệu ADS-B thực tế
+Mô hình V22 được xây dựng theo hướng hiệu chỉnh dữ liệu (data-calibrated),
+nghĩa là các tham số hình học và động học của profile tiếp cận không được ấn định tùy
+ý mà được suy ra từ bộ dữ liệu ADS-B thực tế tại VVTS. Trong V22, dữ liệu thực
+được dùng để hiệu chỉnh khoảng cách bắt đầu hạ độ cao của nhóm CDO và SDA, phân
+bố vertical speed trung bình, thời gian giữ mức quanh FL090, bảng tốc độ tham chiếu
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+50
+
+=== PAGE 64 ===
+Báo cáo Đồ án môn học 1
+theo từng dải độ cao, cùng với chỉ số hiệu quả quỹ đạo (track efficiency) phản ánh mức
+độ chênh lệch giữa quãng đường thực bay và tiến triển hướng tâm về phía sân bay.
+Trong nghiên cứu này, các chuyến bay không có level-off được xem là đại diện
+cho nhóm CDO observed; các chuyến bay có level-off được xem là đại diện cho nhóm
+SDA observed. Riêng thời gian giữ mức quanh FL090 được định lượng bằng vùng
+8.500–9.500 ft với điều kiện |VS| < 200 fpm. Cách phân loại này giúp gắn các profile
+mô phỏng với đúng hành vi khai thác quan sát được từ dữ liệu thực.
+Bảng 4.3: Các tham số thực tế dùng để hiệu chỉnh mô hình V22
+Tham số Giá trị Ý nghĩa trong mô hình
+Số chuyến bay hợp lệ 23 Quy mô tập dữ liệu dùng cho hiệu chỉnh
+Phản ánh tỷ lệ chuyến tiếp cận theo
+Tỷ lệ chuyến có level-off 30,4%
+dạng SDA
+TOD trung vị của CDO 63,5 NM Làm cơ sở tạo profile CDO calibrated
+Làm cơ sở tạo profile SDA median
+TOD trung vị của SDA 67,8 NM
+delay
+Thời gian hạ trung vị của Dùng cho kiểm tra tính phù hợp về thời
+14,4 phút
+CDO gian
+Thời gian hạ trung vị của
+23,1 phút Dùng cho kiểm tra profile SDA
+SDA
+Ràng buộc động học khi tối ưu hóa
+Mean VS trung vị của CDO -944 fpm
+TOD
+Tạo các đoạn level-off đặc trưng cho
+Hold FL090 trung vị / P75 245 / 351 s
+SDA
+Về mặt điều kiện biên, mô hình giả định profile tiếp cận bắt đầu từ độ cao
+18.000 ft và được yêu cầu đạt 2.000 ft tại khoảng cách 8 NM trước ngưỡng đường
+băng. Trên cơ sở đó, profile CDO được xây dựng theo nguyên tắc giảm độ cao liên
+tục; trong khi profile SDA được xây dựng bằng cách chèn các đoạn bay bằng ở những
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+51
+
+=== PAGE 65 ===
+Báo cáo Đồ án môn học 1
+mức độ cao đặc trưng nhằm tái hiện ảnh hưởng của delay và điều hành luồng đến trong
+khai thác thực tế. Việc giữ cùng một điều kiện biên cho các profile giúp bảo đảm tính
+công bằng khi so sánh.
+Một số quan hệ được sử dụng trong quá trình hiệu chỉnh và tối ưu hóa có thể
+biểu diễn khái quát như sau:
+G = (h_TOD - h_end) / (D_TOD - D_end)
+VS̄ = Δh / Δt
+η_track = D_radial / D_path
+min F(TOD), với G_p10 ≤ G(TOD) ≤ G_p90 và VS̄_p10 ≤ VS̄(TOD) ≤ VS̄_p90
+Lưu ý học thuật: dữ liệu ADS-B phản ánh ground speed, trong khi logic khai thác thực
+tế của tàu bay thường gắn với IAS. Do đó, phần so sánh profile tốc độ trong nghiên
+cứu chủ yếu có ý nghĩa đối chiếu xu hướng động học tổng thể, không phải đối chiếu
+tuyệt đối từng điểm tốc độ.
+4.3 Xây dựng các kịch bản mô phỏng
+Trên cơ sở dữ liệu hiệu chỉnh, nghiên cứu xây dựng bốn profile mô phỏng đại
+diện. Thứ nhất là CDO calibrated, tức profile CDO cơ sở có TOD bằng trung vị quan
+sát của nhóm chuyến bay không level-off. Thứ hai là CDO optimized, tức profile CDO
+sau khi áp dụng tối ưu hóa có ràng buộc để tìm TOD cho chỉ số nhiên liệu ước tính
+thấp nhất trong miền khai thác khả thi. Thứ ba là SDA median delay, tức profile SDA
+đại diện cho mức chậm trễ trung vị quan sát được. Thứ tư là SDA P75 delay, tức
+profile SDA đại diện cho tình huống điều hành bất lợi hơn, tương ứng với mức delay
+tại phân vị 75.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+52
+
+=== PAGE 66 ===
+Báo cáo Đồ án môn học 1
+Bảng 4.4: Tổng hợp các profile mô phỏng trong V22
+Fuel
+TOD Thời gian % so với
+Profile index Ghi chú
+(NM) (phút) SDA median
+(lbs)
+CDO Bám trung vị
+63,5 13,9 596 -46,2%
+calibrated observed CDO
+CDO Nghiệm tối ưu
+62,0 13,5 580 -47,6%
+optimized có ràng buộc
+SDA
+Đại diện delay
+median 67,8 21,5 1108 Cơ sở so sánh
+trung vị
+delay
+SDA P75 Đại diện delay
+69,0 21,8 1166 +5,2%
+delay bất lợi hơn
+Các chỉ tiêu chính được dùng để so sánh trong Chương 4 gồm khoảng cách bắt
+đầu hạ độ cao (TOD), thời gian giảm độ cao, vertical speed trung bình, profile độ cao
+theo khoảng cách, profile tốc độ theo khoảng cách và chỉ số nhiên liệu ước tính. Trong
+đó, chỉ tiêu nhiên liệu cần được hiểu là estimated comparative fuel index, tức chỉ số
+ước tính phục vụ mục tiêu so sánh tương đối giữa các profile, chứ không phải giá trị
+nhiên liệu tuyệt đối đã được chứng nhận theo FCOM hoặc BADA. Việc nhấn mạnh
+giới hạn này là cần thiết để bảo đảm tính chuẩn mực học thuật của báo cáo.
+4.4 Kết quả đối chiếu giữa dữ liệu thực và mô hình mô phỏng
+Kết quả đối chiếu cho thấy profile CDO calibrated tái hiện khá sát dữ liệu thực
+tế. Cụ thể, khoảng cách bắt đầu hạ độ cao của CDO mô phỏng bằng đúng 63,5 NM,
+tức sai lệch TOD bằng 0,00 NM so với trung vị quan sát. Thời gian giảm độ cao của
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+53
+
+=== PAGE 67 ===
+Báo cáo Đồ án môn học 1
+profile này là 13,9 phút, chỉ thấp hơn dữ liệu thực tế 0,57 phút. Đối với profile SDA
+median delay, mô hình cũng tái hiện đúng TOD trung vị 67,8 NM, trong khi thời gian
+giảm độ cao đạt 21,5 phút, thấp hơn dữ liệu thực tế 1,64 phút.
+Hình IV.3: Dashboard so sánh dữ liệu thực và mô phỏng JSBSim V22 cho A320 tại
+VVTS.
+Nguồn: Nhóm tác giả xử lý từ dữ liệu FlightRadar24 và mô phỏng JSBSim V22.
+Quan sát từ dashboard tổng hợp cho thấy mô hình mô phỏng nắm bắt được xu
+hướng hình học chính của dữ liệu thực. Đường CDO có dạng hạ liên tục, ít hoặc không
+xuất hiện các đoạn bay bằng kéo dài; trong khi SDA xuất hiện rõ các đoạn giữ mức ở
+vùng độ cao trung gian, đặc biệt quanh khu vực FL090. Đồng thời, vùng median/IQR
+của dữ liệu thực cho thấy profile thực tế tại VVTS tồn tại độ phân tán đáng kể; trong
+bối cảnh đó, việc profile V22 đi gần trung vị và nằm trong miền phân tán quan sát
+được là một dấu hiệu tích cực về độ phù hợp của mô hình. Riêng chỉ tiêu Mean VS cho
+thấy sai lệch lớn hơn so với hai chỉ tiêu trên: mô hình CDO cho giá trị −1.153 fpm
+trong khi trung vị quan sát là −944 fpm (sai lệch khoảng 22%); tương tự, ở profile
+SDA, mô hình cho −1.008 fpm so với trung vị −768 fpm (sai lệch khoảng 31%).
+Nguyên nhân chủ yếu là mô hình V22 sử dụng descent profile liên tục thuần túy, trong
+khi dữ liệu ADS-B thực tế chứa các đoạn chuyển tiếp giảm tốc, thay đổi cấu hình và
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+54
+
+=== PAGE 68 ===
+Báo cáo Đồ án môn học 1
+cắt giảm lực đẩy làm giảm VS trung bình quan sát. Sai lệch này được chấp nhận trong
+phạm vi đồ án vì mục tiêu của V22 là so sánh tương đối giữa CDO và SDA trong cùng
+điều kiện biên, không phải tái hiện tuyệt đối từng điểm profile.
+Bảng 4.5: Kiểm chứng hiệu chỉnh mô hình V22 so với trung vị dữ liệu quan sát
+Chỉ tiêu Observed CDO V22 CDO Observed SDA V22 SDA
+TOD (NM) 63,5 63,5 67,8 67,8
+Thời gian hạ (phút) 14,4 13,9 23,1 21,5
+Mean VS (fpm) -944 -1153 -768 -1008
+Fuel index (lbs) n/a 596 n/a 1108
+FL090 hold 0 s 0 s 245 s 245 s
+Đối với profile tốc độ, cần lưu ý rằng dữ liệu ADS-B phản ánh ground speed,
+trong khi logic khai thác thực tế của tàu bay thường gắn với IAS. Sự khác biệt giữa hai
+đại lượng này chịu ảnh hưởng của gió và điều kiện khí quyển. Vì vậy, kết quả so sánh
+profile tốc độ trong nghiên cứu cần được hiểu là đối chiếu xu hướng động học tổng thể
+chứ không phải đối chiếu chính xác tuyệt đối tại từng điểm.
+4.5 Tối ưu hóa TOD có ràng buộc và ý nghĩa khai thác
+Sau khi xây dựng được profile cơ sở phù hợp với dữ liệu thực, nghiên cứu tiếp
+tục thực hiện tối ưu hóa TOD cho CDO bằng phương pháp quét lưới có ràng buộc. Bài
+toán tối ưu hóa được thiết kế với biến quyết định là khoảng cách bắt đầu hạ độ cao
+TOD; hàm mục tiêu là cực tiểu hóa fuel index ước tính; còn các ràng buộc được xây
+dựng từ miền gradient và mean vertical speed quan sát được của nhóm CDO thực tế.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+55
+
+=== PAGE 69 ===
+Báo cáo Đồ án môn học 1
+Bảng 4.6: Bài toán tối ưu hóa TOD có ràng buộc trong V22
+Thành phần Nội dung
+Biến quyết
+Khoảng cách bắt đầu hạ độ cao TOD
+định
+Hàm mục tiêu Tối thiểu hóa estimated comparative fuel index
+Bắt đầu từ 18.000 ft và đạt 2.000 ft tại 8 NM trước ngưỡng đường
+Điều kiện biên
+băng
+Ràng buộc 1 Gradient: 256 ft/NM ≤ G ≤ 291 ft/NM (p10–p90 observed CDO)
+Ràng buộc 2 Mean VS: −1.192 fpm ≤ V̄ S ≤ −818 fpm (p10–p90 observed CDO)
+Miền quét TOD được quét trên dải giá trị khả thi rút ra từ dữ liệu thực
+Kết quả tối ưu TOD tối ưu xấp xỉ 62,0 NM; fuel index 580 lbs
+Hình IV.4: Kết quả tối ưu hóa TOD cho profile CDO trong V22.
+Nguồn: Nhóm tác giả xử lý từ dữ liệu FlightRadar24 và mô phỏng JSBSim V22.
+Kết quả cho thấy giá trị TOD tối ưu xấp xỉ 62,0 NM. Giá trị này nằm khá gần
+median observed của nhóm CDO là 63,5 NM, nhưng theo kết quả final của V22 nó
+nằm hơi ngoài observed CDO IQR. Vì vậy, nghiệm tối ưu cần được hiểu là nghiệm tối
+ưu hóa của mô hình trong miền ràng buộc đã hiệu chỉnh, chứ không phải giá trị vận
+hành chuẩn duy nhất cho mọi trường hợp thực tế. Tuy nhiên, việc optimum vẫn nằm
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+56
+
+=== PAGE 70 ===
+Báo cáo Đồ án môn học 1
+rất gần vùng hành vi observed cho thấy kết quả tối ưu không xa rời điều kiện khai thác
+tại VVTS.
+Về hiệu quả nhiên liệu, profile CDO calibrated cho fuel index 596 lbs, trong khi
+SDA median delay cho giá trị 1108 lbs. Như vậy, trong điều kiện mô phỏng trung vị,
+CDO giúp giảm khoảng 46,2% chỉ số nhiên liệu ước tính so với SDA. Sau khi tối ưu
+hóa, profile CDO optimized tiếp tục giảm chỉ số này xuống 580 lbs, tức cải thiện thêm
+khoảng 2,7% so với CDO calibrated. Đối với kịch bản bất lợi hơn, SDA P75 delay cho
+giá trị 1166 lbs, tiếp tục củng cố nhận định rằng các đoạn level-off kéo dài trong SDA
+có thể làm gia tăng đáng kể mức tiêu hao tương đối của profile tiếp cận.
+Bên cạnh nhiên liệu, chênh lệch thời gian giảm độ cao giữa các profile cũng
+mang ý nghĩa khai thác. CDO calibrated đạt 13,9 phút và CDO optimized đạt 13,5
+phút, trong khi SDA median delay và SDA P75 delay lần lượt là 21,5 phút và 21,8
+phút. Kết quả này cho thấy việc duy trì quỹ đạo giảm liên tục không chỉ giúp giảm
+mức tiêu hao tương đối mà còn rút ngắn thời gian tàu bay hoạt động trong giai đoạn
+tiếp cận. Tuy nhiên, đây là kết quả trong mô hình đã hiệu chỉnh theo dữ liệu thực tại
+VVTS và không nên diễn giải thành kết luận tuyệt đối cho mọi điều kiện khai thác hay
+mọi loại tàu bay.
+Từ góc độ vận hành, kết quả của V22 cho thấy profile CDO có thể được xem
+như một hướng vận hành ưu tiên trong các điều kiện lưu lượng vừa hoặc thấp, hoặc
+trong những luồng đến có khả năng tổ chức phù hợp với quỹ đạo giảm liên tục. Ngược
+lại, khi xuất hiện nhu cầu delay và điều hành sequencing phức tạp, profile SDA với các
+đoạn level-off vẫn là dạng hành vi có thể quan sát được trong thực tế, nhưng phải chấp
+nhận sự gia tăng về thời gian tiếp cận và chỉ số nhiên liệu tương đối.
+Hình IV.5: Minh họa hình học 3D của các profile V22 dùng cho xuất KML.
+Nguồn: Nhóm tác giả dựng từ dữ liệu mô phỏng JSBSim V22; hình chỉ phục vụ diễn
+giải hình học, không dùng làm cơ sở hiệu chỉnh định lượng.
+4.6 Hạn chế của mô hình và hướng phát triển
+Mặc dù mô hình V22 cho kết quả khả quan và đạt mức kiểm chứng đủ tốt để
+trình bày trong đồ án, nghiên cứu vẫn tồn tại một số hạn chế cần được nêu rõ. Thứ
+nhất, chỉ tiêu nhiên liệu trong mô hình là chỉ số ước tính để so sánh tương đối, chưa
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+57
+
+=== PAGE 71 ===
+Báo cáo Đồ án môn học 1
+phải giá trị tiêu hao tuyệt đối được chuẩn hóa theo sổ tay khai thác hay mô hình hiệu
+năng chứng nhận. Vì vậy, kết quả nhiên liệu trong Chương 4 cần được hiểu theo nghĩa
+so sánh tương đối giữa các profile, không nên diễn giải thành định lượng chính xác
+tuyệt đối cho từng chuyến bay.
+Thứ hai, dữ liệu tốc độ quan sát được từ ADS-B là ground speed nên vẫn chịu
+ảnh hưởng của gió; trong khi đó, mô hình chưa mô tả đầy đủ tương tác giữa trường
+gió, IAS, khối lượng tàu bay và cấu hình khí động trong từng thời điểm tiếp cận. Ngoài
+ra, một số chỉ tiêu quan trọng như tiếng ồn chi tiết, phát thải NOx, năng lực khai thác
+của luồng đến hay tác động của điều hành radar vectoring vẫn chưa được lượng hóa
+đầy đủ trong phiên bản hiện tại. Do đó, các kết quả của Chương 4 nên được xem là
+một mô hình so sánh có hiệu chỉnh bằng dữ liệu thực, phục vụ mục tiêu đánh giá xu
+hướng và hỗ trợ lập luận triển khai, hơn là một công cụ dự báo khai thác tuyệt đối.
+Trong các nghiên cứu tiếp theo, mô hình có thể được mở rộng theo ba hướng
+chính. Thứ nhất, tích hợp thêm dữ liệu khí tượng và gió để cải thiện độ chính xác của
+profile tốc độ. Thứ hai, bổ sung mô hình nhiên liệu hoặc động cơ chi tiết hơn nhằm thu
+hẹp khoảng cách giữa chỉ số nhiên liệu tương đối và giá trị tiêu hao tuyệt đối. Thứ ba,
+kết hợp thêm dữ liệu điều hành thực tế như radar vectoring, sequencing hoặc time-
+based spacing để đánh giá sâu hơn điều kiện triển khai CDO trong môi trường khai
+thác đông đúc như Tân Sơn Nhất.
+Bảng 4.7: So sánh cách tiếp cận mô phỏng ban đầu và phiên bản V22
+Phiên bản ban đầu
+Nội dung V22 final
+của đồ án
+Chủ yếu dựa trên giả Hiệu chỉnh trực tiếp bằng ADS-B thực
+Nguồn tham số
+thiết cố định tại VVTS
+Chưa đóng vai trò hiệu 27 chuyến ban đầu, 23 chuyến hợp lệ, 4
+Tập dữ liệu thực
+chỉnh trực tiếp chuyến bị loại công khai
+Chưa có bài toán tối ưu Có constrained grid search cho TOD với
+Optimization
+hóa rõ ràng ràng buộc observed
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+58
+
+=== PAGE 72 ===
+Báo cáo Đồ án môn học 1
+Phiên bản ban đầu
+Nội dung V22 final
+của đồ án
+Thiên về minh họa so Có đối chiếu với observed median/IQR
+Kiểm chứng
+sánh và calibration check
+Trực quan hóa Chưa hoàn chỉnh cho Có ground track mô phỏng và KML 3D
+hình học mô hình final phục vụ minh họa
+4.7 Kết luận của chương 4
+Tóm lại, Chương 4 đã xây dựng được một mô hình so sánh CDO/SDA cho
+A320 tại VVTS trên cơ sở hiệu chỉnh bằng dữ liệu ADS-B thực tế. Bộ dữ liệu 23
+chuyến bay hợp lệ cho phép rút ra các tham số đại diện cho hành vi tiếp cận quan sát
+được, hình thành các profile mô phỏng phù hợp hơn với thực tế khai thác. Kết quả định
+lượng cho thấy CDO calibrated đạt fuel index 596 lbs, thấp hơn 46,2% so với SDA
+median delay (1.108 lbs) và 48,9% so với SDA P75 delay (1.166 lbs). Sau tối ưu hóa,
+CDO optimized cải thiện thêm 2,7%, đạt 580 lbs. Về thời gian, CDO rút ngắn giai
+đoạn tiếp cận còn 13,5–13,9 phút so với 21,5–21,8 phút của SDA, tương ứng giảm
+khoảng 36% thời gian hoạt động trong giai đoạn hạ độ cao. Trên nền hiệu chỉnh đó, bài
+toán tối ưu hóa có ràng buộc xác định TOD tối ưu vào khoảng 62,0 NM, cho thấy vẫn
+tồn tại dư địa nâng cao hiệu quả khai thác trong miền điều kiện khả thi tại VVTS. Tuy
+nhiên, nghiệm tối ưu cần được hiểu như kết quả của mô hình đã hiệu chỉnh, không
+phải giá trị vận hành chuẩn duy nhất cho mọi tình huống thực tế.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+59
+
+=== PAGE 73 ===
+Báo cáo Đồ án môn học 1
+CHƯƠNG 5 KẾT LUẬN - KIẾN NGHỊ
+5.1 Kết luận
+Qua quá trình hệ thống hóa cơ sở lý luận, tổng hợp các nghiên cứu và kinh
+nghiệm triển khai quốc tế, đồng thời xây dựng mô hình mô phỏng – hiệu chỉnh cho tàu
+bay A320 tại VVTS, đồ án đi đến một số kết luận chính sau đây. Nhìn tổng thể, đồ án
+đã bám đúng mục tiêu nghiên cứu đặt ra từ đầu, tức là đánh giá hiệu quả khai thác của
+phương thức hạ cánh liên tục (CDO) so với phương thức truyền thống theo từng bậc
+(SDA), từ đó liên hệ khả năng áp dụng trong điều kiện khai thác tại Cảng HKQT Tân
+Sơn Nhất.
+Thứ nhất, về mặt lý thuyết và logic khai thác, CDO thể hiện ưu thế rõ rệt hơn
+SDA trong những điều kiện luồng đến đủ ổn định để duy trì quỹ đạo giảm liên tục. So
+với phương thức tiếp cận có các đoạn level-off, CDO giúp hạn chế các pha bay bằng ở
+độ cao trung gian, giảm nhu cầu duy trì lực đẩy để giữ độ cao và tốc độ, đồng thời tạo
+ra một profile tiếp cận ổn định hơn về mặt năng lượng. Kết luận này phù hợp với nền
+tảng lý luận đã trình bày ở các chương trước và cũng nhất quán với xu hướng chung
+trong các nghiên cứu quốc tế về CDO.
+Thứ hai, đóng góp quan trọng nhất của đồ án nằm ở việc nâng cấp mô hình mô
+phỏng ban đầu thành mô hình V22 được hiệu chỉnh trực tiếp bằng dữ liệu ADS-B thực
+tế tại VVTS. Bộ dữ liệu đầu vào gồm 27 chuyến bay A320, sau khi áp dụng tiêu chí
+lọc còn 23 chuyến bay hợp lệ và 4 chuyến bị loại với lý do được công khai rõ. Từ tập
+dữ liệu này, đồ án rút ra được các tham số observed chủ chốt như CDO TOD trung vị
+63,5 NM, SDA TOD trung vị 67,8 NM và thời gian giữ mức quanh FL090 của nhóm
+SDA có trung vị/phân vị 75 là 245/351 giây. Nhờ đó, Chương 4 không còn chỉ mang
+tính minh họa mà đã có cơ sở hiệu chỉnh và đối chiếu thực tế tương đối rõ ràng.
+Thứ ba, xét về kết quả định lượng, mô hình V22 cho thấy CDO có xu hướng
+hiệu quả hơn SDA cả về chỉ số nhiên liệu tương đối lẫn thời gian tiếp cận trong miền
+điều kiện đã hiệu chỉnh. Cụ thể, profile CDO calibrated đạt fuel index 596 lbs, thấp
+hơn 46,2% so với SDA median delay là 1.108 lbs; sau tối ưu hóa, CDO optimized
+giảm tiếp xuống 580 lbs, tức cải thiện thêm 2,7% so với CDO calibrated. Về thời gian,
+CDO calibrated và CDO optimized lần lượt đạt 13,9 và 13,5 phút, trong khi SDA
+median delay và SDA P75 delay lần lượt là 21,5 và 21,8 phút. Kết quả này cho thấy,
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+60
+
+=== PAGE 74 ===
+Báo cáo Đồ án môn học 1
+trong phạm vi mô hình của đồ án, CDO có tiềm năng giúp rút ngắn giai đoạn tiếp cận
+và giảm bất lợi năng lượng do các đoạn bay bằng tạo ra.
+Thứ tư, đồ án đã đáp ứng được yêu cầu về tối ưu hóa mà phiên bản mô phỏng
+ban đầu còn thiếu. Cụ thể, bài toán tối ưu hóa TOD có ràng buộc được xây dựng với
+biến quyết định là khoảng cách bắt đầu hạ độ cao TOD, hàm mục tiêu là cực tiểu hóa
+fuel index ước tính, còn các ràng buộc được xác định từ miền gradient và mean
+vertical speed quan sát được của nhóm CDO thực tế. Kết quả cho thấy TOD tối ưu xấp
+xỉ 62,0 NM. Giá trị này nằm gần median observed của nhóm CDO là 63,5 NM, dù hơi
+nằm ngoài vùng IQR quan sát; vì vậy, nghiệm tối ưu nên được hiểu là nghiệm tối ưu
+hóa của mô hình trong miền ràng buộc đã hiệu chỉnh, không phải một giá trị vận hành
+chuẩn duy nhất cho mọi tình huống thực tế.
+Thứ năm, dưới góc độ khả năng triển khai tại Tân Sơn Nhất, kết quả của đồ án
+cho thấy CDO có tiềm năng áp dụng nhưng không nên được hiểu như một giải pháp có
+thể triển khai đại trà trong mọi điều kiện. Hiệu quả của CDO phụ thuộc chặt chẽ vào
+cấu trúc vùng trời, độ ổn định của luồng đến, khả năng hỗ trợ của PBN/RNAV, và đặc
+biệt là tải công việc điều hành của kiểm soát viên không lưu trong TMA. Đối với Tân
+Sơn Nhất, đây vừa là sân bay có tiền đề kỹ thuật nhất định để xem xét tối ưu quỹ đạo
+đến, vừa là môi trường khai thác có mật độ cao và vùng trời phức tạp; vì vậy, hướng
+tiếp cận phù hợp hơn là xem xét CDO theo điều kiện, thay vì xem như một phương
+thức có thể áp dụng đồng loạt.
+Thứ sáu, xét về giá trị tổng thể, đồ án đã nâng chất lượng nghiên cứu lên đáng
+kể nhờ kết hợp được ba thành phần có ý nghĩa học thuật tương đối rõ: dữ liệu thực
+dùng để hiệu chỉnh, kiểm chứng mô hình bằng observed median/IQR, và tối ưu hóa có
+ràng buộc. Trong phạm vi một đồ án môn học, đây là cơ sở đủ tốt để kết luận rằng
+CDO là một hướng vận hành có tiềm năng mang lại hiệu quả khai thác tốt hơn SDA
+đối với A320 tại VVTS trong các điều kiện phù hợp, đặc biệt về quỹ đạo tiếp cận ổn
+định hơn, thời gian tiếp cận ngắn hơn và chỉ số nhiên liệu tương đối thấp hơn. Tuy
+nhiên, toàn bộ kết quả vẫn cần được hiểu như kết quả mô hình hóa đã hiệu chỉnh, phục
+vụ mục tiêu so sánh và hỗ trợ lập luận triển khai, hơn là một kết luận vận hành tuyệt
+đối cho mọi điều kiện khai thác.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+61
+
+=== PAGE 75 ===
+Báo cáo Đồ án môn học 1
+5.2 Kiến nghị ở mức tham khảo
+Trên cơ sở các kết quả nghiên cứu và mô phỏng đã trình bày, đồ án đề xuất một
+số kiến nghị ở mức tham khảo nhằm từng bước hiện thực hóa khả năng áp dụng CDO
+tại Cảng HKQT Tân Sơn Nhất.
+Thứ nhất, về lộ trình triển khai, CDO nên được xem xét theo hướng triển khai
+phân đoạn và có điều kiện, không nên áp dụng đại trà ngay từ đầu. Với đặc thù mật độ
+bay cao, yêu cầu phân cách nghiêm ngặt và sự phức tạp của TMA Tân Sơn Nhất,
+hướng tiếp cận phù hợp là ưu tiên thí điểm trong các khung giờ thấp điểm, hoặc trên
+các luồng đến có cấu trúc ổn định và ít phụ thuộc vào radar vectoring. Cách triển khai
+này vừa cho phép kiểm chứng hiệu quả thực tế của CDO, vừa hạn chế rủi ro ảnh
+hưởng đến năng lực thông qua của sân bay trong giai đoạn đầu.
+Thứ hai, về mặt thiết kế vùng trời và thủ tục bay, cần tiếp tục hoàn thiện các
+phương thức PBN/RNAV theo hướng tăng tính dự đoán của quỹ đạo đến. CDO chỉ
+thực sự phát huy hiệu quả khi tàu bay có thể xác định tương đối chính xác quãng
+đường còn lại và điểm bắt đầu hạ tối ưu. Vì vậy, việc nghiên cứu các STAR có cấu
+trúc ổn định hơn, ưu tiên dạng quỹ đạo có tính dự đoán cao, sẽ là tiền đề quan trọng để
+hỗ trợ cả hệ thống FMS trên tàu bay và công tác điều hành của ATC.
+Thứ ba, về công tác điều hành bay, cần tăng cường các giải pháp quản lý luồng
+đến theo hướng hỗ trợ CDO thay vì chỉ điều chỉnh chiến thuật ở giai đoạn muộn. Điều
+đó bao gồm việc cải thiện sequencing, metering, speed control từ sớm; hạn chế tối đa
+các trường hợp phải giữ mức kéo dài hoặc vectoring rời rạc ở độ cao thấp; và từng
+bước tiếp cận các công cụ hỗ trợ như dự báo quỹ đạo đến hoặc time-based spacing
+trong điều kiện cho phép. Kiến nghị này không có nghĩa là loại bỏ vai trò của SDA, mà
+nhằm giảm bớt số trường hợp tàu bay buộc phải chuyển sang profile kém tối ưu hơn về
+năng lượng.
+Thứ tư, về phía nghiên cứu – đánh giá kỹ thuật, cần tiếp tục mở rộng bộ dữ liệu
+thực để tăng độ tin cậy của các tham số hiệu chỉnh. Mặc dù bộ 23 chuyến bay hợp lệ
+đã đủ để xây dựng mô hình ban đầu, nhưng để tiến gần hơn tới ứng dụng khai thác
+thực tế, cần mở rộng kích thước mẫu theo nhiều thời điểm khác nhau trong ngày, nhiều
+điều kiện lưu lượng và thời tiết khác nhau. Điều này sẽ giúp đánh giá tốt hơn độ ổn
+định của TOD tối ưu cũng như khả năng duy trì CDO trong các bối cảnh khai thác biến
+động.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+62
+
+=== PAGE 76 ===
+Báo cáo Đồ án môn học 1
+Thứ năm, về mặt mô hình hóa, nên tiếp tục phát triển mô hình theo hướng tăng
+độ trung thực vật lý và khai thác. Các hướng phù hợp gồm: tích hợp thêm dữ liệu khí
+tượng và gió để cải thiện độ chính xác của profile tốc độ; bổ sung mô hình động cơ
+hoặc nhiên liệu chi tiết hơn nhằm thu hẹp khoảng cách giữa fuel index tương đối và
+tiêu hao tuyệt đối; đồng thời kết hợp thêm dữ liệu điều hành thực tế như radar
+vectoring, sequencing hoặc time-based spacing để đánh giá sâu hơn điều kiện triển
+khai CDO trong môi trường đông đúc như Tân Sơn Nhất.
+Thứ sáu, về phương diện ứng dụng thực tiễn, đồ án kiến nghị xem CDO như
+một hướng tối ưu hóa khai thác cần được tiếp tục nghiên cứu ở cấp độ cao hơn, thay vì
+dừng lại ở mức mô phỏng học thuật. Nếu có điều kiện tiếp cận thêm dữ liệu thực tế từ
+cơ quan điều hành bay hoặc các bộ dữ liệu khai thác chi tiết hơn, việc phát triển nghiên
+cứu theo hướng thí điểm quy trình hoặc đánh giá khai thác theo từng luồng đến cụ thể
+sẽ có ý nghĩa thiết thực hơn cho việc triển khai trong tương lai.
+Tóm lại, các kiến nghị trên đều nhằm một mục tiêu chung: không tuyệt đối hóa
+CDO như lời giải duy nhất, mà xem đây là một hướng khai thác có tiềm năng rõ rệt
+nếu được đặt trong đúng điều kiện tổ chức luồng đến, điều hành và hỗ trợ kỹ thuật. Với
+cách tiếp cận đó, đồ án không chỉ dừng ở việc so sánh CDO với SDA, mà còn đóng vai
+trò như một bước khởi đầu để xây dựng luận cứ cho các nghiên cứu và thử nghiệm sâu
+hơn về khả năng áp dụng CDO tại Tân Sơn Nhất trong tương lai.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+63
+
+=== PAGE 77 ===
+Báo cáo Đồ án môn học 1
+TÀI LIỆU THAM KHẢO
+1. International Civil Aviation Organization. (2010). Continuous descent
+operations (CDO) manual (Doc 9931). ICAO.
+2. Trinidad and Tobago Air Traffic Controllers Association. (2021, September 7).
+Continuous climb & descent operations. TTATCA.
+https://www.ttatca.org/post/continuous-climb-descent-operations
+3. EUROCONTROL. (2020, November 6). Continuous climb and descent
+operations (CCO/CDO). https://www.eurocontrol.int/concept/continuous-
+climb-and-descent-operations
+4. Štimac, I., & Vidović, A. (2014). Ecological and operational aspects of
+continuous descent approach – Croatian case. Journal of Traffic and Logistics
+Engineering, 2(2), 120–124.
+5. Sáez, R., Polishchuk, T., Schmidt, C., Hardell, H., Smetanová, L., Polishchuk,
+V., & Prats, X. (2021). Automated sequencing and merging with dynamic
+aircraft arrival routes and speed management for continuous descent operations.
+Transportation Research Part C: Emerging Technologies, 132, 103402.
+https://doi.org/10.1016/j.trc.2021.103402
+6. Sáez, R., Prats, X., Polishchuk, T., & Polishchuk, V. (2020). Traffic
+synchronization in terminal airspace to enable continuous descent operations in
+trombone sequencing and merging procedures: An implementation study for
+Frankfurt Airport. Transportation Research Part C: Emerging Technologies,
+121, 102875. https://doi.org/10.1016/j.trc.2020.102875
+7. Attech. (2019, May 4). Tình hình triển khai áp dụng PBN của Tổng công ty
+Quản lý bay Việt Nam. https://attech.com.vn/tintuctinh-hinh-trien-khai-ap-dung-
+pbn-cua-tong-cong-ty-quan-ly-bay-viet-nam/
+8. Inaad, M. (2016, November 30). Fuel and emission benefits for continuous
+descent approaches at Schiphol.
+9. Toratani, D., Wickramasinghe, N. K., Fukushima, S., & Hirabayashi, H. (2017).
+Design methodology to simulate continuous descent operations at Kansai
+International Airport. In W. K. V. Chan, A. D’Ambrogio, G. Zacharewicz, N.
+Mustafee, G. Wainer, & E. Page (Eds.), Proceedings of the 2017 Winter
+Simulation Conference (pp. 2578–2588). IEEE.
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+64
+
+=== PAGE 78 ===
+Báo cáo Đồ án môn học 1
+10. Specific Range Solutions Ltd. (2010). Preliminary analysis of continuous
+descent approaches into Ottawa Macdonald–Cartier International Airport
+(Document Ref: SRS-TSD-003 Rev. 1). Specific Range Solutions Ltd.
+11. Federal Aviation Administration. (2011). SatNav News (Vol. 40, Summer
+2011).
+https://www.faa.gov/sites/faa.gov/files/about/office_org/headquarters_offices/at
+o/SatNavNews_Summer2011_final.pdf
+12. Alharbi, E. A. (2022). Analytical model for enhancing the adoptability of
+continuous descent approach in air traffic management. Applied Sciences, 12(3),
+1506. https://doi.org/10.3390/app12031506
+13. Federal Aviation Administration. (n.d.). Environmental impacts of aviation:
+Emissions and aircraft noise. Federal Aviation Administration, in collaboration
+with NASA Aeronautics Research Mission Directorate.
+14. McCollum, D. L., Gould, G., & Greene, D. L. (2010). Greenhouse Gas
+Emissions from Aviation and Marine Transportation: Mitigation Potential and
+Policies. http://escholarship.org/uc/item/5nz642qb
+15. Continuous Descent Final Approach (CDFA). (2025, January 6). SKYbrary
+Aviation Safety. https://skybrary.aero/articles/continuous-descent-final-
+approach-cdfa
+16. Activity 7 - Airspace Design - Routes & Holds. (n.d.).
+https://pbnportal.eu/epbn/main/Implementing-PBN/Implementation-Work-
+cycle---Methodology/Design/Activity7.html
+Phương thức hạ cánh liên tục (CDO) và khả năng triển khai trong điều kiện khai thác
+tại Cảng HKQT Tân Sơn Nhất
+65

@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>A320 CDO vs SDA - VVTS Approach</name>
+        <description>
+Mô phỏng so sánh Continuous Descent Operations (CDO) vs Step-Down Approach (SDA)
+Sân bay: Tân Sơn Nhất (VVTS) - Runway 25R
+Aircraft: Airbus A320
+Initial: FL200 (20,000 ft)
+Final: 1,500 ft AGL
+</description>
+        <Folder id="2">
+            <Style id="5">
+                <LineStyle id="6">
+                    <color>ffff0000</color>
+                    <colorMode>normal</colorMode>
+                    <width>4</width>
+                </LineStyle>
+                <PolyStyle id="7">
+                    <color>32ff0000</color>
+                    <colorMode>normal</colorMode>
+                    <fill>1</fill>
+                    <outline>1</outline>
+                </PolyStyle>
+            </Style>
+            <Style id="10">
+                <IconStyle id="11">
+                    <color>ffff0000</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="12">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/airports.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="15">
+                <IconStyle id="16">
+                    <color>ffff0000</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="17">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>CDO - Continuous Descent</name>
+            <description>Idle thrust descent, fuel efficient</description>
+            <Placemark id="4">
+                <name>CDO Flight Path</name>
+                <styleUrl>#5</styleUrl>
+                <LineString id="3">
+                    <extrude>1</extrude>
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.28382797365975,11.048819469282213,6093.671712268209 107.2429511332874,11.034206346303119,6069.507802656006 107.218425029064,11.025438472515662,6042.374008796742 107.19403518097515,11.016719309138136,6003.385884765687 107.17754818869163,11.010825349536567,5968.132468849445 107.1531583406028,11.002106186159043,5900.81602686647 107.13667134831928,10.996212226557475,5842.6977867893265 107.11214524409587,10.98744435277002,5735.80603239401 107.07126840372352,10.972831229790927,5506.800621588855 107.03039156335116,10.958218106811835,5226.965609707415 106.98951472297881,10.943604983832742,4898.952224129537 106.94863788260646,10.92899186085365,4515.725989238691 106.90776104223411,10.914378737874557,4077.616218128607 106.86688420186175,10.899765614895465,3587.1538480402623 106.8260073614894,10.88515249191637,3047.0737315817228 106.78513052111705,10.870539368937278,2460.597683288097 106.7442536807447,10.855926245958186,1831.4146529042473 106.70337684037234,10.841313122979093,1163.6929233600883 106.6625,10.8267,462.0639309963881</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="9">
+                <name>CDO Start (FL200)</name>
+                <description>Altitude: 19992 ft
+Speed: 249 kts</description>
+                <styleUrl>#10</styleUrl>
+                <Point id="8">
+                    <coordinates>107.28382797365975,11.048819469282213,6093.671712268209</coordinates>
+                    <altitudeMode>absolute</altitudeMode>
+                </Point>
+            </Placemark>
+            <Placemark id="14">
+                <name>CDO End (1500 ft)</name>
+                <styleUrl>#15</styleUrl>
+                <Point id="13">
+                    <coordinates>106.6625,10.8267,462.0639309963881</coordinates>
+                    <altitudeMode>absolute</altitudeMode>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="18">
+            <Style id="21">
+                <LineStyle id="22">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>4</width>
+                </LineStyle>
+                <PolyStyle id="23">
+                    <color>320000ff</color>
+                    <colorMode>normal</colorMode>
+                    <fill>1</fill>
+                    <outline>1</outline>
+                </PolyStyle>
+            </Style>
+            <Style id="26">
+                <LineStyle id="27">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="30">
+                <LineStyle id="31">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="34">
+                <LineStyle id="35">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="38">
+                <LineStyle id="39">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="42">
+                <LineStyle id="43">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="46">
+                <LineStyle id="47">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="50">
+                <LineStyle id="51">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="54">
+                <LineStyle id="55">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="58">
+                <LineStyle id="59">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="62">
+                <LineStyle id="63">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="66">
+                <LineStyle id="67">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="70">
+                <LineStyle id="71">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="74">
+                <LineStyle id="75">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="78">
+                <LineStyle id="79">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="82">
+                <LineStyle id="83">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="86">
+                <LineStyle id="87">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="90">
+                <LineStyle id="91">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="94">
+                <LineStyle id="95">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="98">
+                <LineStyle id="99">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="102">
+                <LineStyle id="103">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="106">
+                <LineStyle id="107">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <width>2</width>
+                </LineStyle>
+            </Style>
+            <Style id="110">
+                <IconStyle id="111">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="112">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/airports.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="115">
+                <IconStyle id="116">
+                    <color>ff0000ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="117">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>SDA - Step-Down Approach</name>
+            <description>Traditional step-down with level-offs</description>
+            <Placemark id="20">
+                <name>SDA Flight Path</name>
+                <styleUrl>#21</styleUrl>
+                <LineString id="19">
+                    <extrude>1</extrude>
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.29570114074367,11.049489110592749,6093.671712268209 107.25946851628183,11.036536255325727,6069.505093599911 107.23772894160471,11.028764542165515,6042.329652721534 107.21611014234249,11.021036005189526,6004.723512477368 107.20149631714288,11.015811686898493,5972.22789363309 107.17987751788064,11.008083149922504,5911.1261813649635 107.16526369268104,11.002858831631473,5859.0200119125775 107.14352411800392,10.995087118471261,5761.428196945046 107.10729149354209,10.982134263204241,5547.720105632193 107.07105886908025,10.96918140793722,5294.306574295964 107.0348262446184,10.9562285526702,5006.551965532488 106.99859362015657,10.94327569740318,4682.441956237714 106.96236099569472,10.93032284213616,4320.571933995417 106.92612837123289,10.91736998686914,3924.6099063577462 106.88989574677105,10.904417131602122,3497.585870759629 106.8536631223092,10.891464276335102,3042.275708461554 106.81743049784737,10.878511421068081,2563.8796879159913 106.78119787338552,10.865558565801061,2066.007333698975 106.74496524892368,10.852605710534041,1554.285084911941 106.70873262446185,10.83965285526702,1033.0655060527865 106.6725,10.8267,508.8533128452361</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="25">
+                <styleUrl>#26</styleUrl>
+                <LineString id="24">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.29570114074367,11.049489110592749,0 107.29570114074367,11.049489110592749,6093.671712268209</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="29">
+                <styleUrl>#30</styleUrl>
+                <LineString id="28">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.25946851628183,11.036536255325727,0 107.25946851628183,11.036536255325727,6069.505093599911</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="33">
+                <styleUrl>#34</styleUrl>
+                <LineString id="32">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.23772894160471,11.028764542165515,0 107.23772894160471,11.028764542165515,6042.329652721534</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="37">
+                <styleUrl>#38</styleUrl>
+                <LineString id="36">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.21611014234249,11.021036005189526,0 107.21611014234249,11.021036005189526,6004.723512477368</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="41">
+                <styleUrl>#42</styleUrl>
+                <LineString id="40">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.20149631714288,11.015811686898493,0 107.20149631714288,11.015811686898493,5972.22789363309</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="45">
+                <styleUrl>#46</styleUrl>
+                <LineString id="44">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.17987751788064,11.008083149922504,0 107.17987751788064,11.008083149922504,5911.1261813649635</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="49">
+                <styleUrl>#50</styleUrl>
+                <LineString id="48">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.16526369268104,11.002858831631473,0 107.16526369268104,11.002858831631473,5859.0200119125775</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="53">
+                <styleUrl>#54</styleUrl>
+                <LineString id="52">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.14352411800392,10.995087118471261,0 107.14352411800392,10.995087118471261,5761.428196945046</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="57">
+                <styleUrl>#58</styleUrl>
+                <LineString id="56">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.10729149354209,10.982134263204241,0 107.10729149354209,10.982134263204241,5547.720105632193</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="61">
+                <styleUrl>#62</styleUrl>
+                <LineString id="60">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.07105886908025,10.96918140793722,0 107.07105886908025,10.96918140793722,5294.306574295964</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="65">
+                <styleUrl>#66</styleUrl>
+                <LineString id="64">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>107.0348262446184,10.9562285526702,0 107.0348262446184,10.9562285526702,5006.551965532488</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="69">
+                <styleUrl>#70</styleUrl>
+                <LineString id="68">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.99859362015657,10.94327569740318,0 106.99859362015657,10.94327569740318,4682.441956237714</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="73">
+                <styleUrl>#74</styleUrl>
+                <LineString id="72">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.96236099569472,10.93032284213616,0 106.96236099569472,10.93032284213616,4320.571933995417</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="77">
+                <styleUrl>#78</styleUrl>
+                <LineString id="76">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.92612837123289,10.91736998686914,0 106.92612837123289,10.91736998686914,3924.6099063577462</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="81">
+                <styleUrl>#82</styleUrl>
+                <LineString id="80">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.88989574677105,10.904417131602122,0 106.88989574677105,10.904417131602122,3497.585870759629</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="85">
+                <styleUrl>#86</styleUrl>
+                <LineString id="84">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.8536631223092,10.891464276335102,0 106.8536631223092,10.891464276335102,3042.275708461554</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="89">
+                <styleUrl>#90</styleUrl>
+                <LineString id="88">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.81743049784737,10.878511421068081,0 106.81743049784737,10.878511421068081,2563.8796879159913</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="93">
+                <styleUrl>#94</styleUrl>
+                <LineString id="92">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.78119787338552,10.865558565801061,0 106.78119787338552,10.865558565801061,2066.007333698975</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="97">
+                <styleUrl>#98</styleUrl>
+                <LineString id="96">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.74496524892368,10.852605710534041,0 106.74496524892368,10.852605710534041,1554.285084911941</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="101">
+                <styleUrl>#102</styleUrl>
+                <LineString id="100">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.70873262446185,10.83965285526702,0 106.70873262446185,10.83965285526702,1033.0655060527865</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="105">
+                <styleUrl>#106</styleUrl>
+                <LineString id="104">
+                    <altitudeMode>absolute</altitudeMode>
+                    <coordinates>106.6725,10.8267,0 106.6725,10.8267,508.8533128452361</coordinates>
+                </LineString>
+            </Placemark>
+            <Placemark id="109">
+                <name>SDA Start (FL200)</name>
+                <styleUrl>#110</styleUrl>
+                <Point id="108">
+                    <coordinates>107.29570114074367,11.049489110592749,6093.671712268209</coordinates>
+                    <altitudeMode>absolute</altitudeMode>
+                </Point>
+            </Placemark>
+            <Placemark id="114">
+                <name>SDA End (1500 ft)</name>
+                <styleUrl>#115</styleUrl>
+                <Point id="113">
+                    <coordinates>106.6725,10.8267,508.8533128452361</coordinates>
+                    <altitudeMode>absolute</altitudeMode>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="118">
+            <Style id="121">
+                <IconStyle id="122">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="123">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="126">
+                <IconStyle id="127">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="128">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="131">
+                <IconStyle id="132">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="133">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>SDA Level-off Segments</name>
+            <Placemark id="120">
+                <name>Level-off at 12000 ft</name>
+                <description>Altitude: 12047 ft
+Speed: 415 kts
+Throttle: 0.85
+Time: 28 sec</description>
+                <styleUrl>#121</styleUrl>
+                <Point id="119">
+                    <coordinates>106.90438879655578,10.909598273708928,3671.984954803894</coordinates>
+                    <altitudeMode>absolute</altitudeMode>
+                </Point>
+            </Placemark>
+            <Placemark id="125">
+                <name>Level-off at 9000 ft</name>
+                <description>Altitude: 9048 ft
+Speed: 468 kts
+Throttle: 0.85
+Time: 33 sec</description>
+                <styleUrl>#126</styleUrl>
+                <Point id="124">
+                    <coordinates>106.8319235476321,10.883692563174888,2757.804954078355</coordinates>
+                    <altitudeMode>absolute</altitudeMode>
+                </Point>
+            </Placemark>
+            <Placemark id="130">
+                <name>Level-off at 6000 ft</name>
+                <description>Altitude: 6112 ft
+Speed: 513 kts
+Throttle: 0.65
+Time: 38 sec</description>
+                <styleUrl>#131</styleUrl>
+                <Point id="129">
+                    <coordinates>106.76670482360079,10.860377423694253,1862.8070996999377</coordinates>
+                    <altitudeMode>absolute</altitudeMode>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="134">
+            <Style id="137">
+                <IconStyle id="138">
+                    <colorMode>normal</colorMode>
+                    <scale>2.0</scale>
+                    <heading>0</heading>
+                    <Icon id="139">
+                        <href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Runway 25R</name>
+            <Placemark id="136">
+                <name>VVTS Runway 25R Threshold</name>
+                <styleUrl>#137</styleUrl>
+                <Point id="135">
+                    <coordinates>106.6625,10.8267,10</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

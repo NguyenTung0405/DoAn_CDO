@@ -1,0 +1,9 @@
+﻿Tham số,Giá trị,Đơn vị
+Số chuyến bay hợp lệ,23,flight
+Hold share,30.4,%
+CDO TOD median,63.5,NM
+SDA TOD median,67.8,NM
+CDO time median,14.4,min
+SDA time median,23.1,min
+CDO mean VS median,-944.0,fpm
+FL090 hold median / P75,245 / 351,s

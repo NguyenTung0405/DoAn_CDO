@@ -1,0 +1,18 @@
+﻿category,metric,value,unit,note
+Observed,Valid flights,23,flight,Bộ dữ liệu hiệu chỉnh cuối cùng
+Observed,Hold share,30.4,%,Tỷ lệ chuyến có level-off
+Observed,CDO TOD median,63.5,NM,Từ dữ liệu thực
+Observed,SDA TOD median,67.8,NM,Từ dữ liệu thực
+Observed,CDO time median,14.4,min,Từ dữ liệu thực
+Observed,SDA time median,23.1,min,Từ dữ liệu thực
+Observed,CDO mean VS median,-944.0,fpm,Từ dữ liệu thực
+Observed,FL090 hold median/P75,245/351,s,Từ dữ liệu thực
+Simulation,CDO calibrated fuel index,596.0,lbs,Estimated comparative fuel index
+Simulation,CDO optimized fuel index,580.0,lbs,Estimated comparative fuel index
+Simulation,SDA median delay fuel index,1108.0,lbs,Estimated comparative fuel index
+Simulation,SDA P75 delay fuel index,1166.0,lbs,Estimated comparative fuel index
+Optimization,Optimal TOD,62.0,NM,Nghiệm tối ưu có ràng buộc
+Optimization,Fuel gap vs SDA median,46.2,%,CDO calibrated so với SDA median delay
+Optimization,Gain vs calibrated CDO,2.7,%,CDO optimized so với CDO calibrated
+Optimization,Optimum within observed CDO IQR,0,0/1,1 = nằm trong IQR observed
+Status,REPORT_READY,1,0/1,1 = đủ bộ final Chương 4

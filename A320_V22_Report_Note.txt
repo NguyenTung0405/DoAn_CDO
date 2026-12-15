@@ -1,0 +1,11 @@
+A320 V22 - Gợi ý nội dung đưa vào Chương 4
+====================================================================
+Mô hình V22 kế thừa trực tiếp logic data-calibrated đã được hiệu chỉnh trước đó, sử dụng 23 chuyến bay hợp lệ tại VVTS để hiệu chỉnh các tham số hình học và động học của bài toán tiếp cận.
+Bộ số liệu observed cuối cùng cho ra hold share = 30.4%, CDO TOD median = 63.5 NM, SDA TOD median = 67.8 NM, và FL090 hold median / P75 = 245 / 351 s.
+Bốn profile chính thức của V22 gồm CDO calibrated, CDO optimized, SDA median delay và SDA P75 delay. Trong đó CDO calibrated đạt 63.5 NM | 13.9 min | 596 lbs, còn SDA median delay đạt 67.8 NM | 21.5 min | 1108 lbs.
+Bài toán tối ưu TOD có ràng buộc chọn nghiệm 62.0 NM. Nghiệm này nằm ngoài vùng IQR của observed CDO và cho mức cải thiện estimated comparative fuel index khoảng 2.7% so với CDO calibrated.
+So với SDA median delay, CDO calibrated giảm estimated comparative fuel index khoảng 46.2%. Cần nhấn mạnh đây là chỉ số so sánh tương đối, không phải absolute fuel burn đã được chứng nhận bởi tài liệu khai thác.
+V22 cũng bổ sung lớp hình học mô phỏng với kinh độ, vĩ độ cho cả 4 profile và xuất KML 3D để dùng trực tiếp trên Google Earth, nhằm hỗ trợ phần trực quan hóa quỹ đạo của Chương 4.
+
+Kiểm tra độ khớp mốc chuẩn
+  Các headline numbers hiện khớp với bộ mốc chuẩn đã khóa cho bộ kết quả final.

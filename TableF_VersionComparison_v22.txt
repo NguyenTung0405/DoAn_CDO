@@ -1,0 +1,6 @@
+Bảng F. So sánh V17 - V21 - V22
+===============================
+Version  CDO TOD (NM)  CDO time (min)  CDO fuel index (lbs)  SDA TOD (NM)  SDA time (min)  SDA fuel index (lbs)  Fuel saving CDO vs SDA (%)                                                             Ghi chú
+    V17          57.7            10.7                 494.0          69.8            13.2                 772.0                        36.0                     Baseline đơn giản, chưa hiệu chỉnh dữ liệu thực
+    V21          63.5            13.9                 596.0          67.8            21.5                1108.0                        46.2                  Data-calibrated, chưa có geometry/KML final đầy đủ
+    V22          63.5            13.9                 596.0          67.8            21.5                1108.0                        46.2 Giữ logic V21 và bổ sung geometry/KML cùng bộ output final Chương 4

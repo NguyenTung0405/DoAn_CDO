@@ -1,0 +1,7 @@
+A320 CDO vs SDA Simulation Summary (V17)
+==================================================
+
+CDO: Starts 57.8 NM, 10.7 min, 494.0 lbs fuel
+SDA: Starts 69.8 NM, 13.2 min, 771.7 lbs fuel
+SDA starts 12.1 NM farther than CDO
+Fuel Savings: 36.0%

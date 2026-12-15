@@ -1,0 +1,9 @@
+GỢI Ý NỘI DUNG ĐƯA VÀO BÁO CÁO - V21
+============================================================
+Mô hình V21 được hiệu chỉnh bằng dữ liệu ADS-B thực tế tại VVTS, trích xuất từ 23 chuyến bay hợp lệ.
+Các tham số tiếp cận được suy ra từ dữ liệu thực, gồm TOD trung vị CDO = 63.5 NM, TOD trung vị SDA = 67.8 NM, thời gian giữ FL090 trung vị = 245 s.
+Sau khi hiệu chỉnh, sai lệch giữa mô phỏng và trung vị dữ liệu thực là -0.57 phút đối với CDO và -1.64 phút đối với SDA.
+Trong kịch bản trung vị, CDO cho chỉ số nhiên liệu ước tính thấp hơn SDA khoảng 46.2%.
+Bài toán tối ưu có ràng buộc chọn TOD xấp xỉ 62.0 NM, giúp cải thiện thêm 2.7% so với CDO hiệu chỉnh cơ sở.
+Cần nhấn mạnh trong báo cáo rằng kết quả nhiên liệu là chỉ số ước tính để so sánh tương đối, không phải giá trị nhiên liệu tuyệt đối đã được chứng nhận bởi FCOM/BADA.
+Với mức sai lệch hình học và thời gian nhỏ, mô hình V21 phù hợp để trình bày trong đồ án môn học dưới vai trò mô hình so sánh CDO-SDA đã hiệu chỉnh bằng dữ liệu thực.
